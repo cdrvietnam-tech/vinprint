@@ -1,0 +1,27 @@
+{
+  "390x844": {
+    "closeVisible": true,
+    "sendVisible": true,
+    "backgroundLocked": true
+  },
+  "360x800": {
+    "closeVisible": true,
+    "sendVisible": true,
+    "backgroundLocked": true
+  },
+  "390x430": {
+    "closeVisible": true,
+    "sendVisible": true,
+    "backgroundLocked": true
+  },
+  "1440x900": {
+    "closeVisible": true,
+    "sendVisible": true,
+    "backgroundLocked": true
+  },
+  "copyBeforeChat": true,
+  "denialNoChat": true,
+  "popupFallback": true,
+  "imageAndUseSeparate": true,
+  "pageErrors": []
+}
