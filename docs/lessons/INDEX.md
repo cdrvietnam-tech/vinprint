@@ -1,4 +1,5 @@
 # Bài học VinPrint
+- 2026-11-28 Giữ hành động và thông tin mẫu khi mở Zalo → 2026-11-28-mobile-sample-ordering.md
 - 2026-11-28 Kiểm luồng in và kết quả ảnh sạch → 2026-11-28-postrelease-print-workflow.md
 - 2026-11-28 Kiểm fetch bằng workerd → 2026-11-28-workerd-redirect.md
 - 2026-11-28 Kiểm nguồn chậm có giới hạn → 2026-11-28-external-source-timeout.md

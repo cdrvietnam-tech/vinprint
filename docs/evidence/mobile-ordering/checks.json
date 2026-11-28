@@ -1,0 +1,12 @@
+{
+  "typescriptTests": 94,
+  "htmlFacebookTests": 45,
+  "operatorTests": 6,
+  "reviewGateTests": 4,
+  "build": "pass",
+  "typescript": "pass",
+  "lint": "pass",
+  "contactsSent": 0,
+  "chatAndClipboard": "mocked in browser checks",
+  "physicalPhoneKeyboard": "not tested"
+}
