@@ -1,0 +1,10 @@
+{
+  "homeCards": 4,
+  "homeDialog": true,
+  "libraryCards": 9,
+  "filters": true,
+  "dialogCopyAndEscape": true,
+  "mobile390": true,
+  "emptyAdminPreserved": true,
+  "pageErrors": []
+}

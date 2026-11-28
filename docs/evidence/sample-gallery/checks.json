@@ -1,0 +1,17 @@
+{
+  "build": "pass",
+  "typescript": "pass",
+  "lint": "pass",
+  "typescriptTests": {
+    "pass": 90,
+    "fail": 0
+  },
+  "htmlAndFacebookTests": {
+    "pass": 45,
+    "fail": 0
+  },
+  "operatorTests": 6,
+  "reviewGateTests": 4,
+  "productionWrites": 0,
+  "releasePlan": "12 original entries verified by metadata and image SHA256; nine image replacements; before/after snapshots local only"
+}
