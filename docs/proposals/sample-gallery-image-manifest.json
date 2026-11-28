@@ -1,0 +1,70 @@
+{
+  "status": "local-preview-only",
+  "generation": "built-in image_gen",
+  "style": "Square product mockup; warm ivory, burgundy red, champagne gold; soft studio daylight; no headlines or watermark. AI illustration, not actual production evidence.",
+  "assets": [
+    {
+      "id": "gallery-7",
+      "name": "hologram",
+      "prompt": "A single circular holographic label on a deep burgundy gift box, foil spectrum catching soft light, refined botanical blossom linework, small exact word VINPRINT. Cream background, subtle yellow blossom twig at far edge. Macro three-quarter product shot.",
+      "src": "/images/sample-gallery-ai/hologram.webp",
+      "bytes": 119898
+    },
+    {
+      "id": "gallery-5",
+      "name": "clear-bottle",
+      "prompt": "Three clear glass bottles of pale amber tea and a clear cosmetic jar. Transparent adhesive labels with refined red botanical blossoms and small exact word VINPRINT. Clearly visible transparent label edges, no opaque white rectangle. Warm cream seamless studio surface.",
+      "src": "/images/sample-gallery-ai/clear-bottle.webp",
+      "bytes": 76578
+    },
+    {
+      "id": "media-3652977b-3ec2-41ea-b051-039bb65635de",
+      "name": "kraft-food",
+      "prompt": "Two natural kraft stand-up coffee and tea pouches and a small kraft bakery box, matte cream round and rectangular adhesive labels with burgundy botanical linework and small exact word VINPRINT. A few coffee beans, warm cream studio.",
+      "src": "/images/sample-gallery-ai/kraft-food.webp",
+      "bytes": 107672
+    },
+    {
+      "id": "gallery-6",
+      "name": "logo-stickers",
+      "prompt": "A cream release sheet of circular and rounded rectangle red-and-cream brand logo stickers, one corner peeled naturally to show adhesive and backing, small exact word VINPRINT on each sticker, subtle pink blossom mark. Beside a few individually cut stickers. Top-down cream studio surface.",
+      "src": "/images/sample-gallery-ai/logo-stickers.webp",
+      "bytes": 129342
+    },
+    {
+      "id": "gallery-3",
+      "name": "vehicle-sticker",
+      "prompt": "Close-up of a tasteful burgundy botanical contour-cut decorative vinyl sticker on curved ivory scooter side panel. No full vehicle, no license plate. Small detached matching decal on cream backing in foreground, authentic material and surface curvature. Warm cream studio background.",
+      "src": "/images/sample-gallery-ai/vehicle-sticker.webp",
+      "bytes": 101866
+    },
+    {
+      "id": "gallery-4",
+      "name": "information-label",
+      "prompt": "Two elegant amber pantry bottles, one rotated to show a neatly aligned rectangular cream information label on the back with structured fine text rows and a barcode, another with restrained red botanical front mark VINPRINT. Do not invent regulatory claims; tiny text visually subordinate and not readable. Macro packaging photography on cream surface.",
+      "src": "/images/sample-gallery-ai/information-label.webp",
+      "bytes": 101024
+    },
+    {
+      "id": "gallery-8",
+      "name": "uvdtf-glass",
+      "prompt": "Close view of a transparent drinking glass and ivory ceramic mug bearing a raised glossy red and muted gold floral UV DTF transfer logo, exact small word VINPRINT. No rectangular sticker border, visible direct transfer contours. Clear transfer carrier sample lying flat nearby. Cream studio surface, restrained Tet blossom accent.",
+      "src": "/images/sample-gallery-ai/uvdtf-glass.webp",
+      "bytes": 101410
+    },
+    {
+      "id": "gallery-9",
+      "name": "food-label",
+      "prompt": "Three glass jars filled with dried coconut strips, cashews and tea, realistic metal lids, elegant red round paper labels with cream botanical blossoms and exact word VINPRINT. One loose matching label on cream backing in foreground. Restrained festive Vietnamese Tet look, warm cream studio, no banner text.",
+      "src": "/images/sample-gallery-ai/food-label.webp",
+      "bytes": 149182
+    },
+    {
+      "id": "gallery-10",
+      "name": "uvdtf-surfaces",
+      "prompt": "Curated trio of a small ivory cylindrical cosmetic container, frosted glass perfume bottle and burgundy gift tin, all decorated with coordinated red-and-gold raised floral direct-transfer motifs and small exact word VINPRINT. Clearly distinct materials, glossy transfers without white bounding boxes. Warm cream studio background.",
+      "src": "/images/sample-gallery-ai/uvdtf-surfaces.webp",
+      "bytes": 86902
+    }
+  ]
+}

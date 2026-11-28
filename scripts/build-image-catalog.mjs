@@ -20,6 +20,7 @@ async function walk(directory, pattern) {
 }
 
 function categoryFor(publicPath) {
+  if (publicPath.includes("/sample-gallery-ai/")) return {id:"samples",label:"Mẫu tem tham khảo · Minh họa AI",route:"/mau-tem-moi"};
   if (publicPath.includes("/tet-2027/products/")) return { id:"products", label:"Ảnh sản phẩm Tết", route:"/san-pham" };
   if (publicPath.includes("/tet-2027/")) return { id:"hero", label:"Ảnh giao diện Tết", route:"/" };
   if (/\/(hero-admin|hot-products|products|mockups)\//.test(publicPath) || publicPath.endsWith("/holographic_sticker.webp")) return { id:"archive", label:"Ảnh cũ lưu trữ", route:"/san-pham" };

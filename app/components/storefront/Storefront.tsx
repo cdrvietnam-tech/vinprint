@@ -1,6 +1,7 @@
 "use client";
 
 import {faqStructuredData,safeSchemaJson} from "../../lib/faq-schema";
+import SampleGallery from "../content/SampleGallery";
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useRef, useState, type FormEvent, type MouseEvent } from "react";
@@ -11,7 +12,7 @@ import { CUSTOMER_AVATARS } from "../home/customer-avatars";
 import { SHOPEE_SHOP_URL } from "../../lib/products";
 import { GOOGLE_BUSINESS_PROFILE_EMBED_URL, GOOGLE_BUSINESS_PROFILE_URL } from "../../lib/business-info";
 import { trackEvent } from "../../lib/analytics";
-import { advertisingItems, featuredImage, selectHomepageMedia, buildQuoteMessage, catalogProducts, featuredItems, featuredProduct, filterFeatured, pricingPosterAssets, safePublicHref, storefrontFilters, type QuoteValues, type StorefrontFilter } from "../../lib/storefront";
+import { advertisingItems, featuredImage, buildQuoteMessage, catalogProducts, featuredItems, featuredProduct, filterFeatured, pricingPosterAssets, safePublicHref, storefrontFilters, type QuoteValues, type StorefrontFilter } from "../../lib/storefront";
 import "./storefront.css";
 import "./home-tools.css";
 import "./storefront-polish.css";
@@ -52,7 +53,6 @@ export default function Storefront(){
   const dialogRef=useRef<HTMLDialogElement>(null);
   const requestRef=useRef<HTMLTextAreaElement>(null);
   const visible=filterFeatured(filter);
-  const homepageMedia=selectHomepageMedia([],gallery);
   const zaloUrl=safePublicHref(contact.zaloUrl);
   const callUrl="tel:"+contact.phone.replace(/[^+\d]/g,"");
   const primaryHref=safePublicHref(tetHome.primaryCta.href,"#nhan-bao-gia");
@@ -191,11 +191,7 @@ export default function Storefront(){
           <div className="vp-guide-links"><Link prefetch={false} href="/huong-dan/chon-chat-lieu-tem">Chọn chất liệu tem</Link><Link prefetch={false} href="/huong-dan/chon-kich-thuoc-tem">Đo kích thước tem</Link><Link prefetch={false} href="/huong-dan/ky-thuat-in-tem">Đo tem & so sánh cách cắt</Link></div>
         </section>
 
-        <section className="vp-info-section" id="mau-thuc-te" aria-labelledby="gallery-title">
-          <div className="vp-section-top"><div><h2 id="gallery-title">Kho mẫu tem tham khảo</h2><p>Tham khảo hình thức, cách bố trí logo và ứng dụng trên bao bì.</p></div><Link prefetch={false} href="/mau-tem-moi">Mẫu tem mới →</Link></div>
-          <div className="vp-gallery-grid">{homepageMedia.gallery.map(item=><Link prefetch={false} key={item.id} href={safePublicHref(item.href,"/san-pham")}><Image unoptimized src={safePublicHref(item.src,"/images/hero-products.webp")} alt={item.title} width="320" height="240" loading="lazy"/><span>{item.title}</span></Link>)}</div>
-          {homepageMedia.gallery.length===0&&<div className="vp-sample-directory"><Link prefetch={false} href="/nganh/my-pham"><Icon name="tag"/>Mẫu tem mỹ phẩm →</Link><Link prefetch={false} href="/nganh/thuc-pham"><Icon name="box"/>Mẫu tem thực phẩm →</Link><Link prefetch={false} href="/nganh/do-uong"><Icon name="sticker"/>Mẫu tem đồ uống →</Link></div>}
-        </section>
+        <SampleGallery items={gallery} compact/>
 
         <section className="vp-info-section" id="danh-gia" aria-labelledby="reviews-title">
 <div className="vp-section-top"><div><h2 id="reviews-title">{reviews.title}</h2><p>{reviews.ratingValue} · {reviews.ratingCount}</p></div><Link prefetch={false} href={SHOPEE_SHOP_URL} target="_blank" rel="noreferrer">Xem đánh giá tại shop Shopee →</Link></div>

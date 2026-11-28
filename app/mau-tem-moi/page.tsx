@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Image from "next/image";
 import GuideFrame from "../components/storefront/GuideFrame";
 import "./gallery.css";
@@ -6,12 +7,12 @@ import ManagedSampleGallery from "../components/content/ManagedSampleGallery";
 import { facebookPosts } from "../lib/facebook-posts";
 
 export const metadata: Metadata = {
-  title: "Mẫu tem mới từ xưởng VinPrint",
-  description: "Các mẫu tem, sticker và ứng dụng bao bì mới được đồng bộ từ fanpage chính thức VinPrint.",
+  title: "Mẫu tem tham khảo theo ứng dụng",
+  description: "Chọn mẫu tem cho chai lọ, bao bì thực phẩm, quà tặng và sticker. Xem ảnh lớn, lưu mã mẫu và gửi quy cách để VinPrint tư vấn.",
   alternates: { canonical: "/mau-tem-moi" },
   openGraph: {
-    title: "Mẫu tem mới từ VinPrint",
-    description: "Xem các mẫu tem và ứng dụng bao bì mới tại xưởng VinPrint.",
+    title: "Mẫu tem tham khảo theo ứng dụng | VinPrint",
+    description: "Xem mẫu theo chai lọ, bao bì thực phẩm và nhãn thương hiệu; chọn mẫu để trao đổi theo sản phẩm của bạn.",
     url: "/mau-tem-moi",
     images: [{ url: "/images/hero-products.webp", alt: "Mẫu tem mới từ VinPrint" }],
   },
@@ -21,20 +22,21 @@ function formatDate(value: string) {
   return new Intl.DateTimeFormat("vi-VN", { dateStyle: "long", timeZone: "Asia/Ho_Chi_Minh" }).format(new Date(value));
 }
 
-export default function LatestLabelsPage() {
+export default async function LatestLabelsPage({searchParams}:{searchParams:Promise<{nhom?:string}>}) {
+  const {nhom}=await searchParams;
   return (
     <GuideFrame activePath="/mau-tem-moi">
       <main id="main-content" tabIndex={-1} className="vp-guide-content vp-latest-gallery">
         <section className="mx-auto max-w-[1180px] px-4 py-14 sm:py-20">
-          <p className="mb-3 text-sm font-black uppercase tracking-[0.18em] text-[#D83B00]">Kho mẫu VinPrint</p>
-          <h1 className="max-w-3xl text-4xl font-black tracking-tight sm:text-5xl">Mẫu tem và ý tưởng bao bì</h1>
+          <nav className="vp-sample-breadcrumb" aria-label="Đường dẫn"><Link href="/">Trang chủ</Link><span>/</span><span aria-current="page">Mẫu tem tham khảo</span></nav>
+          <h1 className="max-w-3xl text-4xl font-black tracking-tight sm:text-5xl">Mẫu tem tham khảo</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-gray-700">
-            Chọn mẫu theo loại bao bì và nhu cầu sử dụng. Những bài đã đồng bộ từ fanpage có liên kết đến nguồn gốc để anh chị xem thêm thông tin.
+            Tìm ý tưởng cho chai lọ, bao bì thực phẩm và nhãn thương hiệu. Chọn mẫu bạn thích, xem rõ ảnh và trao đổi theo sản phẩm của mình.
           </p>
 
-          <ManagedSampleGallery/>
+          <ManagedSampleGallery initialGroup={nhom}/>
           {facebookPosts.length ? (
-            <div className="mt-12 grid gap-8 md:grid-cols-2">
+            <details className="vp-facebook-samples"><summary>Xem thêm từ fanpage VinPrint ({facebookPosts.length} bài)</summary><div className="vp-facebook-sample-grid">
               {facebookPosts.map((post) => (
                 <article key={post.postId} className="overflow-hidden rounded-[28px] border border-gray-200 bg-white shadow-sm">
                   <div className="relative aspect-[4/3] bg-gray-100">
@@ -50,7 +52,7 @@ export default function LatestLabelsPage() {
                   </div>
                 </article>
               ))}
-            </div>
+            </div></details>
           ) : null}
         </section>
       </main>

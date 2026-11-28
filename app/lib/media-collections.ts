@@ -1,3 +1,4 @@
+import {SAMPLE_GALLERY_PRESET} from "./sample-gallery-preset";
 export type MediaKind = "image" | "gif" | "video";
 
 export type ManagedMediaItem = {
@@ -15,7 +16,7 @@ export type MediaCollectionId = "hero" | "hot-products" | "gallery" | "ai247";
 export const MEDIA_COLLECTIONS: Array<{ id: MediaCollectionId; title: string; description: string; allowVideo: boolean }> = [
   { id: "hero", title: "Ảnh hero trang chủ", description: "Trình chiếu lớn ở đầu trang", allowVideo: false },
   { id: "hot-products", title: "Sản phẩm đang hot", description: "Dải tự chạy, phóng lớn ảnh, GIF hoặc video ở giữa", allowVideo: true },
-  { id: "gallery", title: "Thành phẩm thực tế", description: "Lưới mẫu sản phẩm trên trang chủ", allowVideo: false },
+  { id: "gallery", title: "Mẫu tem tham khảo", description: "Kho ý tưởng tem nhãn; ảnh AI được ghi nhãn minh họa", allowVideo: false },
   { id: "ai247", title: "Video AI247", description: "Thư viện video marketing tại vinprint.vn/ai247", allowVideo: true },
 ];
 
@@ -34,17 +35,6 @@ export const DEFAULT_MEDIA_COLLECTIONS: Record<MediaCollectionId, ManagedMediaIt
     { id: "hot-5", kind: "image", src: "/images/tet-2027/products/tem-nhua-trong.webp", title: "Hũ mỹ phẩm cao cấp", category: "Tem nhựa", href: "/san-pham/tem-nhua-trong" },
     { id: "hot-6", kind: "image", src: "/images/tet-2027/products/tem-vang.webp", title: "Hũ quà tặng ánh kim", category: "Tem vàng", href: "/san-pham/tem-vang" },
   ],
-  gallery: [
-    { src: "/images/tet-2027/products/tem-nhua-trong.webp", title: "Tem nhãn trên chai serum mỹ phẩm", href: "/nganh/my-pham" },
-    { src: "/images/tet-2027/products/tem-kraft.webp", title: "Tem nhãn trên túi zip đựng trà", href: "/nganh/thuc-pham" },
-    { src: "/images/tet-2027/products/tem-vang.webp", title: "Tem nhãn trên hũ thủy tinh mật ong", href: "/nganh/chai-lo" },
-    { src: "/images/tet-2027/products/tem-giay.webp", title: "Tem giấy dán hộp kraft", href: "/san-pham/tem-giay" },
-    { src: "/images/tet-2027/products/tem-nhua-chong-nuoc.webp", title: "Tem chống nước trên ly nhựa đồ uống", href: "/nganh/do-uong" },
-    { src: "/images/tet-2027/products/tem-phu-san-pham.webp", title: "Tem nhãn trên hộp giấy mỹ phẩm", href: "/nganh/my-pham" },
-    { src: "/images/tet-2027/products/tem-7-mau.webp", title: "Tem hologram 7 màu", href: "/san-pham/tem-7-mau" },
-    { src: "/images/tet-2027/products/tem-uv-dtf.webp", title: "Tem UV DTF nổi", href: "/san-pham/tem-uv-dtf" },
-    { src: "/images/tet-2027/products/tem-giay.webp", title: "Tem nhãn giấy", href: "/san-pham/tem-giay" },
-    { src: "/images/tet-2027/products/tem-vang.webp", title: "Tem vàng ánh kim", href: "/san-pham/tem-vang" },
-  ].map((item, index) => ({ id: `gallery-${index + 1}`, kind: "image" as const, category: "Thành phẩm", ...item })),
+  gallery: SAMPLE_GALLERY_PRESET.map(item => ({...item})),
   ai247: [],
 };

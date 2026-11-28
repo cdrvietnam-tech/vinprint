@@ -1591,6 +1591,141 @@
       ]
     },
     {
+      "path": "/images/sample-gallery-ai/clear-bottle.webp",
+      "title": "Clear Bottle",
+      "category": "samples",
+      "categoryLabel": "Mẫu tem tham khảo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 76578,
+      "usages": [
+        {
+          "href": "/mau-tem-moi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/sample-gallery-ai/food-label.webp",
+      "title": "Food Label",
+      "category": "samples",
+      "categoryLabel": "Mẫu tem tham khảo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 149182,
+      "usages": [
+        {
+          "href": "/mau-tem-moi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/sample-gallery-ai/hologram.webp",
+      "title": "Hologram",
+      "category": "samples",
+      "categoryLabel": "Mẫu tem tham khảo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 119898,
+      "usages": [
+        {
+          "href": "/mau-tem-moi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/sample-gallery-ai/information-label.webp",
+      "title": "Information Label",
+      "category": "samples",
+      "categoryLabel": "Mẫu tem tham khảo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 101024,
+      "usages": [
+        {
+          "href": "/mau-tem-moi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/sample-gallery-ai/kraft-food.webp",
+      "title": "Kraft Food",
+      "category": "samples",
+      "categoryLabel": "Mẫu tem tham khảo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 107672,
+      "usages": [
+        {
+          "href": "/mau-tem-moi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/sample-gallery-ai/logo-stickers.webp",
+      "title": "Logo Stickers",
+      "category": "samples",
+      "categoryLabel": "Mẫu tem tham khảo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 129342,
+      "usages": [
+        {
+          "href": "/mau-tem-moi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/sample-gallery-ai/uvdtf-glass.webp",
+      "title": "Uvdtf Glass",
+      "category": "samples",
+      "categoryLabel": "Mẫu tem tham khảo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 101410,
+      "usages": [
+        {
+          "href": "/mau-tem-moi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/sample-gallery-ai/uvdtf-surfaces.webp",
+      "title": "Uvdtf Surfaces",
+      "category": "samples",
+      "categoryLabel": "Mẫu tem tham khảo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 86902,
+      "usages": [
+        {
+          "href": "/mau-tem-moi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/sample-gallery-ai/vehicle-sticker.webp",
+      "title": "Vehicle Sticker",
+      "category": "samples",
+      "categoryLabel": "Mẫu tem tham khảo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 101866,
+      "usages": [
+        {
+          "href": "/mau-tem-moi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/tet-2027/artwork.png",
       "title": "Nền giao diện Tết đã duyệt — giữ kích thước 1781 × 883",
       "category": "hero",

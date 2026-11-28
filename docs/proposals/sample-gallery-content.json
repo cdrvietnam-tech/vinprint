@@ -1,0 +1,247 @@
+{
+  "status": "local-proposal-not-applied-to-production",
+  "inspectedAt": "2026-11-28",
+  "preserveIdsSourcesOrder": true,
+  "items": [
+    {
+      "id": "gallery-1",
+      "before": {
+        "id": "gallery-1",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-1",
+        "title": "Mẫu tem VinPrint 1",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "e2b2ec0e265935d520dcf66742fe32a169441fe1d9c2dd8ae77206695e4068db",
+      "after": {
+        "id": "gallery-1",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-1",
+        "title": "Voucher quà tặng",
+        "category": "Ấn phẩm khác",
+        "href": "/san-pham"
+      }
+    },
+    {
+      "id": "gallery-2",
+      "before": {
+        "id": "gallery-2",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-2",
+        "title": "Mẫu tem VinPrint 2",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "548322842916e1f8f6295bc0c07c4c9bd7b983bc951603f709fce7e1b1130e35",
+      "after": {
+        "id": "gallery-2",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-2",
+        "title": "Card visit thương hiệu",
+        "category": "Ấn phẩm khác",
+        "href": "/san-pham"
+      }
+    },
+    {
+      "id": "gallery-3",
+      "before": {
+        "id": "gallery-3",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-3",
+        "title": "Mẫu tem VinPrint 3",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "85a200a73144c41e5afddd4ba5fa2743af98616789f5adb661d1c873acec2e95",
+      "after": {
+        "id": "gallery-3",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-3",
+        "title": "Sticker dán xe",
+        "category": "Sticker",
+        "href": "/san-pham/sticker-trang-tri"
+      }
+    },
+    {
+      "id": "gallery-4",
+      "before": {
+        "id": "gallery-4",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-4",
+        "title": "Mẫu tem VinPrint 4",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "24932655ff2e2283cdaa5c6958bf8b4a2f4d29c63ae3030e0e3b4a3328c71353",
+      "after": {
+        "id": "gallery-4",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-4",
+        "title": "Tem thông tin sản phẩm",
+        "category": "Thông tin sản phẩm",
+        "href": "/san-pham/tem-phu-san-pham"
+      }
+    },
+    {
+      "id": "gallery-5",
+      "before": {
+        "id": "gallery-5",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-5",
+        "title": "Mẫu tem VinPrint 5",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "6bcf8eb4e880ff700bf0786c67a5bbe05379ea4669e0a5b22ef61fda73bba12b",
+      "after": {
+        "id": "gallery-5",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-5",
+        "title": "Tem trong cho chai, lọ",
+        "category": "Chai & lọ",
+        "href": "/san-pham/tem-nhua-trong"
+      }
+    },
+    {
+      "id": "gallery-6",
+      "before": {
+        "id": "gallery-6",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-6",
+        "title": "Mẫu tem VinPrint 6",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "ac30b52ee0e379e94e1bb81d1c9c368cbb4470c25b3438bd595b755c51034b29",
+      "after": {
+        "id": "gallery-6",
+        "kind": "image",
+        "src": "/media/collections/gallery/gallery-6",
+        "title": "Sticker logo & tem dán",
+        "category": "Sticker",
+        "href": "/san-pham/sticker-trang-tri"
+      }
+    },
+    {
+      "id": "gallery-7",
+      "before": {
+        "id": "gallery-7",
+        "kind": "image",
+        "src": "/images/holographic_sticker.webp",
+        "title": "Mẫu tem VinPrint 7",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "e843d5b1e382fbd3ec22eb9d594c072c6a73af186a0cec7a4ebaf6e630eb727c",
+      "after": {
+        "id": "gallery-7",
+        "kind": "image",
+        "src": "/images/holographic_sticker.webp",
+        "title": "Tem hologram bắt sáng",
+        "category": "Quà tặng & thương hiệu",
+        "href": "/san-pham/tem-7-mau"
+      }
+    },
+    {
+      "id": "gallery-8",
+      "before": {
+        "id": "gallery-8",
+        "kind": "image",
+        "src": "/images/products/tem-uv-dtf.webp",
+        "title": "Mẫu tem VinPrint 8",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "bb14a8e6f639e0bbd7ef4f66e4ad05991774136ce58bc50045eb945d87c1a16a",
+      "after": {
+        "id": "gallery-8",
+        "kind": "image",
+        "src": "/images/products/tem-uv-dtf.webp",
+        "title": "Tem UV DTF không nền",
+        "category": "Quà tặng & thương hiệu",
+        "href": "/san-pham/tem-uv-dtf"
+      }
+    },
+    {
+      "id": "gallery-9",
+      "before": {
+        "id": "gallery-9",
+        "kind": "image",
+        "src": "/images/products/tem-giay.webp",
+        "title": "Mẫu tem VinPrint 9",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "d510c6fcb5bf9dcea1c440e62f53fb09d7b7ac29b8b6f9dafb30fee8f60b89f5",
+      "after": {
+        "id": "gallery-9",
+        "kind": "image",
+        "src": "/images/products/tem-giay.webp",
+        "title": "Tem nhãn cho bao bì thực phẩm",
+        "category": "Thực phẩm & đồ uống",
+        "href": "/san-pham/tem-giay"
+      }
+    },
+    {
+      "id": "gallery-10",
+      "before": {
+        "id": "gallery-10",
+        "kind": "image",
+        "src": "/images/products/tem-ep-kim.webp",
+        "title": "Mẫu tem VinPrint 10",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "4550d1556ecfd9dec96cfa95e39aa8438f48aa5d119050501f8da14653e6b3ba",
+      "after": {
+        "id": "gallery-10",
+        "kind": "image",
+        "src": "/images/products/tem-ep-kim.webp",
+        "title": "Tem UV DTF trên nhiều bề mặt",
+        "category": "Quà tặng & thương hiệu",
+        "href": "/san-pham/tem-uv-dtf"
+      }
+    },
+    {
+      "id": "media-3652977b-3ec2-41ea-b051-039bb65635de",
+      "before": {
+        "id": "media-3652977b-3ec2-41ea-b051-039bb65635de",
+        "kind": "image",
+        "src": "/media/collections/gallery/media-3652977b-3ec2-41ea-b051-039bb65635de",
+        "title": "Mẫu tem",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "8c92f2ee65687ec3cad27d8e140eb02e43d5aa2ea1792b804d9da2b902491b41",
+      "after": {
+        "id": "media-3652977b-3ec2-41ea-b051-039bb65635de",
+        "kind": "image",
+        "src": "/media/collections/gallery/media-3652977b-3ec2-41ea-b051-039bb65635de",
+        "title": "Tem nhãn cho túi kraft",
+        "category": "Thực phẩm & đồ uống",
+        "href": "/san-pham/tem-giay"
+      }
+    },
+    {
+      "id": "media-260c96ea-4797-4cb9-a4d6-2eb3725ca1ce",
+      "before": {
+        "id": "media-260c96ea-4797-4cb9-a4d6-2eb3725ca1ce",
+        "kind": "image",
+        "src": "/media/collections/gallery/media-260c96ea-4797-4cb9-a4d6-2eb3725ca1ce",
+        "title": "Mẫu tem2",
+        "category": "Thành phẩm",
+        "href": "/san-pham"
+      },
+      "sourceSha256": "0edd7a34a008a22c5b365dea65d8f0f1b7555d07246993639b7b41ebd4997476",
+      "after": {
+        "id": "media-260c96ea-4797-4cb9-a4d6-2eb3725ca1ce",
+        "kind": "image",
+        "src": "/media/collections/gallery/media-260c96ea-4797-4cb9-a4d6-2eb3725ca1ce",
+        "title": "Tờ rơi giới thiệu",
+        "category": "Ấn phẩm khác",
+        "href": "/san-pham"
+      }
+    }
+  ]
+}
