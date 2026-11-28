@@ -1,4 +1,5 @@
 "use client";
+import {MEMBERSHIP_CONFIGURED} from "../../lib/membership/rules";
 
 import {faqStructuredData,safeSchemaJson} from "../../lib/faq-schema";
 import SampleGallery from "../content/SampleGallery";
@@ -114,6 +115,7 @@ export default function Storefront(){
         <button className="vp-nav" onClick={()=>setModal({kind:"order"})}><Icon name="bag"/>Hỗ trợ đơn hàng</button>
         {navLink("Bảng giá tham khảo","file","#bang-gia")}
         {navLink("Liên hệ hỗ trợ","phone","#lien-he-xuong")}
+        {MEMBERSHIP_CONFIGURED&&navLink("Thành viên & VIP","gift","/thanh-vien")}
       </nav>
       <div className="sidebar-art"><Artwork box="0 746 222 137" reference /></div>
     </aside>

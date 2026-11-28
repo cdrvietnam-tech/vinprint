@@ -1,12 +1,12 @@
 import type { LucideIcon } from "lucide-react";
 import {
   BarChart3, ExternalLink, FileText, Gauge, Image as ImageIcon,
-  LayoutDashboard, LayoutTemplate, Map as MapIcon, Search,
+  LayoutDashboard, LayoutTemplate, Map as MapIcon, Search, Users,
 } from "lucide-react";
 
 // Nguồn duy nhất cho menu quản trị: sidebar, Ctrl+K và tiêu đề trang đều đọc từ đây.
 // Thêm khu vực quản trị mới: thêm một dòng ở đây rồi bọc trang bằng <AdminShell active="...">.
-export type AdminKey = "home" | "themes" | "noi-dung" | "hinh-anh" | "bai-viet";
+export type AdminKey = "home" | "themes" | "noi-dung" | "hinh-anh" | "bai-viet" | "thanh-vien";
 
 export type AdminNavItem = {
   id: string;
@@ -34,6 +34,12 @@ export const ADMIN_NAV_GROUPS: AdminNavGroup[] = [
       { id: "noi-dung", title: "Nội dung trang chủ", pageTitle: "Nội dung trang chủ", href: "/admin/noi-dung", icon: LayoutTemplate, keywords: "hero bang gia faq lien he footer menu chu so" },
       { id: "hinh-anh", title: "Hình ảnh & video", pageTitle: "Hình ảnh & video", href: "/admin/hinh-anh", icon: ImageIcon, keywords: "anh video poster mau thuc te thu vien" },
       { id: "bai-viet", title: "Bài viết", pageTitle: "Bài viết (Cẩm nang in ấn)", href: "/admin/bai-viet", icon: FileText, keywords: "blog cam nang bai viet seo" },
+    ],
+  },
+  {
+    group: "Khách hàng",
+    items: [
+      { id: "thanh-vien", title: "Thành viên & ví VIP", pageTitle: "Thành viên & ví VIP", href: "/admin/thanh-vien", icon: Users, keywords: "thanh vien vip vi nap tien voucher sticker diem danh chia se khach hang" },
     ],
   },
   {

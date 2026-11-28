@@ -6,6 +6,7 @@ import { DEFAULT_MEDIA_COLLECTIONS, type ManagedMediaItem, type MediaCollectionI
 import { applyTetProductImages } from "../app/lib/product-theme";
 import {handleLimitedFreeToolRequest} from "../app/lib/free-tools-api";
 import { SITE_CONTENT_KEY, isValidSiteContent } from "../app/lib/site-content";
+import { handleAdminMemberRequest, handleMemberRequest } from "../app/lib/membership/api";
 
 interface Env {
   MUSE_FREE_TOOLS_ORIGIN?: string;
@@ -14,6 +15,7 @@ interface Env {
   DB: D1Database;
   HERO_IMAGES?: R2Bucket;
   ADMIN_EMAIL?: string;
+  GOOGLE_CLIENT_ID?: string;
   IMAGES?: {
     input(stream: ReadableStream): {
       transform(options: Record<string, unknown>): {
@@ -235,6 +237,13 @@ const worker = {
     }
 
     if (url.pathname.startsWith("/api/free-tools/")) return handleLimitedFreeToolRequest(request,{origin:env.MUSE_FREE_TOOLS_ORIGIN,partnerKey:env.MUSE_VINPRINT_KEY},env.HERO_IMAGES);
+
+    if (url.pathname.startsWith("/api/member/")) return handleMemberRequest(request, env);
+
+    if (url.pathname === "/api/admin/members" || url.pathname.startsWith("/api/admin/members/")) {
+      if (!isAdminRequest(request, env)) return Response.json({ error: "unauthorized" }, { status: 401 });
+      return handleAdminMemberRequest(request, env);
+    }
 
     if (url.pathname.startsWith("/admin") && !isAdminRequest(request, env)) {
       return new Response("Khu vực quản trị yêu cầu đăng nhập qua Cloudflare Access.", {
@@ -671,7 +680,7 @@ const worker = {
     headers.set("Permissions-Policy", "camera=(), microphone=(), geolocation=(), payment=(), usb=()");
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
     const contentSecurityPolicy =
-      "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'; worker-src 'self' blob:; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https://www.photopea.com https://www.google.com https://www.google.com.vn https://www.googletagmanager.com; manifest-src 'self' https://vinprint.vn";
+      "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; object-src 'none'; worker-src 'self' blob:; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https://www.photopea.com https://www.google.com https://www.google.com.vn https://www.googletagmanager.com https://accounts.google.com/gsi/; manifest-src 'self' https://vinprint.vn";
     headers.set(
       "Content-Security-Policy",
       url.protocol === "https:"

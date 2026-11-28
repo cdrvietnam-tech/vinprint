@@ -30,6 +30,7 @@ test("every admin page is wrapped in the shared shell with its own nav key", () 
     "app/admin/noi-dung/page.tsx": "noi-dung",
     "app/admin/hinh-anh/page.tsx": "hinh-anh",
     "app/admin/bai-viet/page.tsx": "bai-viet",
+    "app/admin/thanh-vien/page.tsx": "thanh-vien",
   };
   for (const [file, key] of Object.entries(pages)) {
     assert.match(read(file), new RegExp(`<AdminShell active="${key}">`), `${file} must use AdminShell`);

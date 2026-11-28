@@ -12,6 +12,8 @@ import SmoothScroll from "./components/smooth-scroll";
 import GoogleAnalytics from "./components/GoogleAnalytics";
 import MobileActionBar from "./components/home/MobileActionBar";
 import SiteContentProvider from "./components/SiteContentProvider";
+import ShareVisitTracker from "./components/member/ShareVisitTracker";
+import { MEMBERSHIP_CONFIGURED } from "./lib/membership/rules";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://vinprint.vn"),
@@ -96,7 +98,7 @@ export default function RootLayout({
         <a className="skip-link" href="#main-content">Bỏ qua điều hướng</a>
         <SmoothScroll />
         <GoogleAnalytics />
-        <SiteContentProvider>{children}<MobileActionBar /></SiteContentProvider>
+        <SiteContentProvider>{children}<MobileActionBar />{MEMBERSHIP_CONFIGURED ? <ShareVisitTracker /> : null}</SiteContentProvider>
       </body>
     </html>
   );
