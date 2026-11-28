@@ -15,7 +15,7 @@ Bản sửa local và đề xuất PR; chưa thay production/Muse thật. Theme 
 | Ảnh nặng | Crop đúng phần demo, không AI tái tạo; lazy img cho danh mục; ảnh đầu mobile từ1367442 xuống155486 byte (89%) ở390×844, context mới, không cuộn. Đây là dung lượng ảnh trong phép đo, không phải CWV |
 
 ## Bằng chứng
-`docs/evidence/postrelease-quality/` có kết quả UI, ảnh và quota; 82 unit/API,45 HTML/Facebook,6 operator; TypeScript/lint/build đạt. Runtime quota dùng workerd/Miniflare với conditional R2 thật của harness. File ảnh demo là tài sản minh họa công khai, không phải file khách. Số đo tốc độ cold/warm xem cutout-timings.json; cold đầu11.2s, warm0.7s cho384×288. UI/harness khoảng0.9–2.8s tách nền,1.1s nền trắng,5.6s làm nét ở lượt đo; chưa phải production.
+`docs/evidence/postrelease-quality/` có kết quả UI, ảnh và quota; 84 unit/API,45 HTML/Facebook,6 operator; TypeScript/lint/build đạt. Runtime quota dùng workerd/Miniflare với conditional R2 thật của harness. File ảnh demo là tài sản minh họa công khai, không phải file khách. Số đo tốc độ cold/warm xem cutout-timings.json; cold đầu11.2s, warm0.7s cho384×288. UI/harness khoảng0.9–2.8s tách nền,1.1s nền trắng,5.6s làm nét ở lượt đo; chưa phải production.
 
 ## Cổng trước merge/publish
 1. Chủ duyệt exact head PR và phạm vi bridge Muse, secret server-only, restart có kiểm soát + xuất bản VinPrint. Thiếu bridge key thì API bản mới cố ý trả503; không merge trước khi làm xong phụ thuộc này.

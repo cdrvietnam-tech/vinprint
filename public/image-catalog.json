@@ -303,6 +303,21 @@
       ]
     },
     {
+      "path": "/images/blog/chia-file-tem-tet-nhieu-mau.webp",
+      "title": "Chia File Tem Tet Nhieu Mau",
+      "category": "blog",
+      "categoryLabel": "Ảnh bài viết",
+      "width": 800,
+      "height": 600,
+      "bytes": 62694,
+      "usages": [
+        {
+          "href": "/blog",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/blog/chuan-bi-file-in-tem.webp",
       "title": "Chuan Bi File In Tem",
       "category": "blog",
@@ -558,6 +573,21 @@
       ]
     },
     {
+      "path": "/images/blog/tem-hop-mut-tet-2027.webp",
+      "title": "Tem Hop Mut Tet 2027",
+      "category": "blog",
+      "categoryLabel": "Ảnh bài viết",
+      "width": 800,
+      "height": 600,
+      "bytes": 59634,
+      "usages": [
+        {
+          "href": "/blog",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/blog/tem-logo-cho-tui-giay.webp",
       "title": "Tem Logo Cho Tui Giay",
       "category": "blog",
@@ -655,6 +685,21 @@
       "width": 1254,
       "height": 1254,
       "bytes": 165382,
+      "usages": [
+        {
+          "href": "/blog",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/blog/tem-tet-chai-do-uong-lanh.webp",
+      "title": "Tem Tet Chai Do Uong Lanh",
+      "category": "blog",
+      "categoryLabel": "Ảnh bài viết",
+      "width": 800,
+      "height": 600,
+      "bytes": 72450,
       "usages": [
         {
           "href": "/blog",
@@ -1583,6 +1628,306 @@
       "width": 1536,
       "height": 1024,
       "bytes": 288992,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/catalog-1207-147-305-262.webp",
+      "title": "Catalog 1207 147 305 262",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 305,
+      "height": 262,
+      "bytes": 14364,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/catalog-1207-530-305-254.webp",
+      "title": "Catalog 1207 530 305 254",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 305,
+      "height": 254,
+      "bytes": 11836,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/catalog-24-147-534-577.webp",
+      "title": "Catalog 24 147 534 577",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 534,
+      "height": 577,
+      "bytes": 71346,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/catalog-574-147-301-262.webp",
+      "title": "Catalog 574 147 301 262",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 301,
+      "height": 262,
+      "bytes": 12588,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/catalog-574-530-301-254.webp",
+      "title": "Catalog 574 530 301 254",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 301,
+      "height": 254,
+      "bytes": 18434,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/catalog-890-147-303-262.webp",
+      "title": "Catalog 890 147 303 262",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 303,
+      "height": 262,
+      "bytes": 9774,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/catalog-890-530-303-254.webp",
+      "title": "Catalog 890 530 303 254",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 303,
+      "height": 254,
+      "bytes": 12990,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/gift.webp",
+      "title": "Gift",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 222,
+      "height": 137,
+      "bytes": 4856,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/hero.webp",
+      "title": "Hero",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 1516,
+      "height": 335,
+      "bytes": 91534,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/home-tem-giay.webp",
+      "title": "Home Tem Giay",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 300,
+      "height": 191,
+      "bytes": 10744,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/home-tem-nhua-chong-nuoc.webp",
+      "title": "Home Tem Nhua Chong Nuoc",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 299,
+      "height": 191,
+      "bytes": 8794,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/home-tem-nhua-trong.webp",
+      "title": "Home Tem Nhua Trong",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 298,
+      "height": 191,
+      "bytes": 5802,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/home-tem-vang.webp",
+      "title": "Home Tem Vang",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 300,
+      "height": 191,
+      "bytes": 12560,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/logo.webp",
+      "title": "Logo",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 178,
+      "height": 77,
+      "bytes": 3614,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/peach.webp",
+      "title": "Peach",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 230,
+      "height": 70,
+      "bytes": 4184,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/tool-compress.webp",
+      "title": "Tool Compress",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 217,
+      "height": 80,
+      "bytes": 3602,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/tool-enhance.webp",
+      "title": "Tool Enhance",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 207,
+      "height": 80,
+      "bytes": 3136,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/tool-heic.webp",
+      "title": "Tool Heic",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 155,
+      "height": 80,
+      "bytes": 1522,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/tool-pdf.webp",
+      "title": "Tool Pdf",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 151,
+      "height": 80,
+      "bytes": 1934,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/crops/tool-remove-bg.webp",
+      "title": "Tool Remove Bg",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 201,
+      "height": 80,
+      "bytes": 3204,
       "usages": [
         {
           "href": "/",

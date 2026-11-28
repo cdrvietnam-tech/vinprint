@@ -58,6 +58,8 @@ async function getOverridePaths(bucket: R2Bucket, force = false) {
 
 async function getManagedImageOverride(pathname: string, bucket?: R2Bucket) {
   if (!bucket) return null;
+  // Derived previews always follow the source poster when an admin replaces it.
+  if (pathname.startsWith("/images/pricing/thumbs/")) pathname = pathname.replace("/pricing/thumbs/", "/pricing/");
   const objectKey = `overrides${pathname}`;
   const overridePaths = await getOverridePaths(bucket);
   if (!overridePaths.has(objectKey)) return null;

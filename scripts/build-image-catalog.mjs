@@ -63,6 +63,8 @@ const items = [];
 for (const file of imageFiles.sort((a, b) => a.localeCompare(b))) {
   const relative = path.relative(path.join(root, "public"), file).replaceAll("\\", "/");
   const publicPath = `/${relative}`;
+  // Derived previews are not independent editable price posters.
+  if (publicPath.startsWith("/images/pricing/thumbs/")) continue;
   const category = categoryFor(publicPath);
   const buffer = await readFile(file);
   const dimensions = imageSize(buffer);
