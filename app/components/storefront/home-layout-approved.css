@@ -51,3 +51,19 @@
  .vinprint-storefront.vp-home-rearranged .vp-process-grid li p{font-size:12px;margin:2px 0 0}
  .vinprint-storefront.vp-home-rearranged #bang-gia .vp-section-top p{display:none}
 }
+/* Tính nhanh giá tem tròn */
+.vinprint-storefront .vp-round-calc{margin:14px 0;padding:16px;border:1px solid #f0d4cb;border-radius:16px;background:#fffaf6;display:grid;gap:10px;max-width:520px}
+.vinprint-storefront .vp-round-calc h3{margin:0;font-size:16px;color:#7a1220}
+.vinprint-storefront .vp-round-calc-row{display:flex;gap:8px;flex-wrap:wrap}
+.vinprint-storefront .vp-round-calc-row button{min-height:40px;min-width:62px;border:1px solid #efc9c2;border-radius:999px;background:#fff;color:#7a2a33;font-weight:700;padding:0 14px;cursor:pointer}
+.vinprint-storefront .vp-round-calc-row button[aria-pressed="true"]{background:#bd0011;border-color:#bd0011;color:#fff}
+.vinprint-storefront .vp-round-calc-qty{display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;font-size:14px}
+.vinprint-storefront .vp-round-calc-qty span{display:flex;align-items:center;gap:8px}
+.vinprint-storefront .vp-round-calc-qty button{width:40px;height:40px;min-height:40px;padding:0;border-radius:50%;border:1px solid #efc9c2;background:#fff;color:#7a2a33;font-size:20px;cursor:pointer}
+.vinprint-storefront .vp-round-calc-qty output{min-width:96px;text-align:center;font-weight:800}
+.vinprint-storefront .vp-round-calc-total{margin:0;font-size:15px}
+.vinprint-storefront .vp-round-calc-total strong{font-size:24px;color:#bd0011;margin-left:6px}
+.vinprint-storefront .vp-round-calc-perks{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#8b7276}
+.vinprint-storefront .vp-round-calc-perks li.on{color:#0a7a3b;font-weight:700}
+.vinprint-storefront .vp-round-calc-send{min-height:46px;border:0;border-radius:999px;background:linear-gradient(180deg,#d4001a,#a30012);color:#fff;font-weight:800;cursor:pointer}
+.vinprint-storefront .vp-round-calc small{font-size:11px;color:#7d6b70;line-height:1.5}

@@ -352,14 +352,17 @@ test("homepage publishes four detailed pricing posters with a wholesale path", a
   assert.match(html, /Tờ A5: 25\.000đ/);
   assert.match(html, /5 mét: 185\.000đ\/m/);
   assert.match(html, /Đơn giá chưa bao gồm VAT và phí vận chuyển/);
-  assert.match(html, /Hỗ trợ thiết kế miễn phí cho đơn từ 1 mét trở lên/);
+  assert.match(html, /Miễn phí thiết kế đơn từ 200\.000đ\./);
   assert.match(html, /Giá và ưu đãi được xác nhận lại theo vật liệu, quy cách, số lượng và thời điểm đặt in/i);
   assert.match(html, /Nhận báo giá sỉ/i);
   assert.match(html, /id="nhan-bao-gia"/);
   assert.doesNotMatch(html, /Tròn 3 cm \(đường kính\)|Tròn 4 cm \(đường kính\)|Tròn 5 cm \(đường kính\)|Tròn 6 cm \(đường kính\)/);
   assert.doesNotMatch(html, /Giá demo/);
   assert.doesNotMatch(html, /Gợi ý combo để anh xem trước bố cục/i);
-  assert.match(html, /Hỗ trợ thiết kế đơn từ 200\.000đ/);
+  assert.match(html, /Miễn phí thiết kế đơn từ 200\.000đ/);
+  assert.match(html, /Freeship toàn quốc đơn từ 500\.000đ/);
+  assert.match(html, /trong giờ làm việc 09:00–17:30/);
+  assert.doesNotMatch(html, /trong 5 phút|chỉ sau vài phút|cho đơn từ 1 mét/);
   assert.match(html, /tối đa 3 lần chỉnh sửa/);
   assert.doesNotMatch(html, /id="ai-thiet-ke"/);
   assert.doesNotMatch(html, /data-ai-design-showcases/);
@@ -728,4 +731,24 @@ test("permanently redirects the verified WordPress sticker URL in one hop", asyn
     assert.equal(response.status, 301, source);
     assert.equal(response.headers.get("location"), target, source);
   }
+});
+
+test("Tết season: deadline strip, round-label calculator, six Tết pages, retired WordPress URLs return 410", async () => {
+  const html = await (await render()).text();
+  assert.match(html, /data-tet-deadline/);
+  assert.match(html, /29\/01\/2027 \(22 tháng Chạp\)/);
+  assert.match(html, /data-round-calculator/);
+  for (const guide of ["tem-hop-mut-tet-2027", "chia-file-tem-tet-nhieu-mau", "tem-tet-chai-do-uong-lanh"]) assert.match(html, new RegExp(`href="/blog/${guide}"`));
+  for (const slug of ["tem-nhan-tet", "tem-banh-mut-tet", "sticker-hop-qua-tet", "tem-qua-tet-doanh-nghiep", "tem-tra-ca-phe-tet", "tem-chai-hu-qua-tet"]) {
+    assert.match(html, new RegExp(`href="/nganh/${slug}"`), slug);
+    const page = await render(`/nganh/${slug}`);
+    assert.equal(page.status, 200, slug);
+    const body = await page.text();
+    assert.match(body, /data-tet-deadline/, slug);
+    assert.equal((body.match(/<h1[ >]/g) || []).length, 1, slug);
+  }
+  const sitemap = await (await render("/sitemap.xml")).text();
+  assert.match(sitemap, /\/nganh\/tem-qua-tet-doanh-nghiep/);
+  const retired = await render("/shop/page/2/");
+  assert.equal(retired.status, 410);
 });
