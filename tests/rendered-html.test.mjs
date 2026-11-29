@@ -368,9 +368,21 @@ test("homepage publishes four detailed pricing posters with a wholesale path", a
   assert.doesNotMatch(html, /Trước khi dán tem/i);
   assert.doesNotMatch(html, /Các loại tem nhãn phổ biến/i);
   assert.doesNotMatch(html, /id="(?:hot-title|san-pham-noi-bat)"/);
-  assert.equal((html.match(/data-catalog-product=/g) || []).length, 10);
-  assert.equal((html.match(/class="vp-catalog-photo"/g) || []).length, 7);
-  assert.match(html, /Xem tất cả sản phẩm/i);
+  // Một khối chọn chất liệu: 4 thẻ có ảnh và 6 nút gọn cho các loại còn lại.
+  assert.equal((html.match(/data-catalog-product=/g) || []).length, 6);
+  assert.doesNotMatch(html, /id="danh-muc-san-pham"/);
+  assert.match(html, /So sánh cả 10 loại/);
+});
+
+test("mobile-first homepage order: samples, then pricing, then materials; one shared quote form", async () => {
+  const html = await (await render()).text();
+  const at = (pattern) => html.search(pattern);
+  assert.ok(at(/id="mau-thuc-te"/) > 0 && at(/id="mau-thuc-te"/) < at(/id="bang-gia"/));
+  assert.ok(at(/id="bang-gia"/) < at(/id="san-pham-tet"/));
+  assert.ok(at(/id="san-pham-tet"/) < at(/id="cong-cu-mien-phi"/));
+  assert.equal((html.match(/role="tabpanel"/g) || []).length, 4);
+  assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
+  assert.match(html, /<h1[^>]*><span class="eyebrow">[^<]+<\/span><span class="vp-hero-headline">/);
 });
 
 test("final quote CTA renders customer avatars instead of numeric placeholders", async () => {

@@ -15,3 +15,39 @@
 .vp-home-material-photo>img{width:100%;height:100%;object-fit:cover}.vp-price-text h4{font-size:12px;margin:12px 0 6px}
 .vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-home-tool.vp-home-tool-cta{background:var(--red,#b80f24);border-color:var(--red,#b80f24)}.vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-home-tool-cta h3,.vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-home-tool-cta p,.vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-home-tool-cta .vp-tool-bottom,.vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-home-tool-cta .vp-tool-bottom span{color:#fff}.vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-home-tool-cta:hover{background:#9f0c1e}
 @media(min-width:1001px) and (max-width:1300px){.vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-home-tool-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* Bố cục trang chủ ngắn (29/11/2026): dòng nhỏ trong H1, bảng giá dạng thẻ, kho mẫu vuốt ngang trên điện thoại. */
+.vinprint-storefront .hero h1{margin-top:0}
+.vinprint-storefront .hero h1 .eyebrow{font-style:normal;letter-spacing:0;color:#fff;line-height:1.35}
+.vinprint-storefront .hero h1 .vp-hero-headline{display:block;margin-top:12px}
+.vinprint-storefront .vp-price-tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:14px 0 12px;padding-bottom:2px}
+.vinprint-storefront .vp-price-tabs::-webkit-scrollbar{display:none}
+.vinprint-storefront .vp-price-tabs button{flex:none;min-height:40px;border:1px solid #efc9c2;border-radius:999px;background:#fff;color:#7a2a33;padding:0 16px;font:700 13px "Be Vietnam Pro",Arial,sans-serif;cursor:pointer;white-space:nowrap}
+.vinprint-storefront .vp-price-tabs button[aria-selected="true"]{background:#bd0011;border-color:#bd0011;color:#fff}
+.vinprint-storefront .vp-price-panel:not([hidden]){display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:22px;align-items:start}
+.vinprint-storefront .vp-price-panel .vp-poster{max-width:260px}
+.vinprint-storefront .vp-price-body h3{margin-top:0}
+.vinprint-storefront .vp-price-quote{margin-top:12px;min-height:44px;border:0;border-radius:999px;background:#bd0011;color:#fff;padding:0 20px;font:800 14px "Be Vietnam Pro",Arial,sans-serif;cursor:pointer}
+.vinprint-storefront .vp-home-material-more-list{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.vinprint-storefront .vp-home-material-more-list a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border:1px solid #efc9c2;border-radius:999px;background:#fff;color:#7a2a33;font-size:13px;font-weight:700;text-decoration:none}
+.vinprint-storefront .vp-home-material-more-list a.vp-home-material-all{background:#fff4f1;color:#bd0011;border-color:#e7a9a9}
+@media(max-width:700px){
+ .vinprint-storefront .vp-price-panel:not([hidden]){grid-template-columns:110px minmax(0,1fr);gap:12px}
+ .vinprint-storefront .vp-price-panel .vp-poster span{font-size:10px;padding:4px 8px}
+ .vinprint-storefront .vp-price-body h3{font-size:16px}
+ .vinprint-storefront .vp-price-body .vp-price-text li{font-size:13px}
+ .vinprint-storefront .vp-price-quote{width:100%}
+ .vinprint-storefront #bang-gia .vp-benefit-list{gap:4px 12px}
+ .vinprint-storefront .vp-home-material-more-list{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}
+ .vinprint-storefront .vp-home-material-more-list a{flex:none}
+ .vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-home-tool-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-home-tool{padding:8px 6px;gap:4px}
+ .vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-tool-preview{height:48px}
+ .vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-tool-copy h3{font-size:11px;text-align:center;margin:0}
+ .vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-tool-copy p{display:none}
+ .vinprint-storefront.vp-home-rearranged .vp-process-grid{gap:6px}
+ .vinprint-storefront.vp-home-rearranged .vp-process-grid li{padding:9px 12px 9px 50px}
+ .vinprint-storefront.vp-home-rearranged .vp-process-grid li>span{top:9px;left:12px;width:26px;height:26px}
+ .vinprint-storefront.vp-home-rearranged .vp-process-grid li h3{font-size:14px;margin:0}
+ .vinprint-storefront.vp-home-rearranged .vp-process-grid li p{font-size:12px;margin:2px 0 0}
+ .vinprint-storefront.vp-home-rearranged #bang-gia .vp-section-top p{display:none}
+}

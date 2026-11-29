@@ -1,15 +1,13 @@
 "use client";
-import Image from "next/image";import Link from "next/link";import {useId,useRef,useState,useEffect} from "react";import {ArrowUpRight,ZoomIn,X,Copy,ArrowRight} from "lucide-react";
-import {useSiteContent} from "../SiteContentProvider";import {safePublicHref} from "../../lib/storefront";import {sampleGroups,labelSamples,homepageSamples,sampleBrief,type SampleGroup,type LabelSample} from "../../lib/sample-gallery";import type {ManagedMediaItem} from "../../lib/media-collections";import "./sample-gallery.css";
-import {copySampleAndOpenChat,sampleChatUrl} from "../../lib/sample-chat";
+import Image from "next/image";import Link from "next/link";import {useId,useRef,useState,useEffect} from "react";import {ArrowUpRight,ZoomIn,X,ArrowRight} from "lucide-react";
+import {useSiteContent} from "../SiteContentProvider";import {safePublicHref} from "../../lib/storefront";import {sampleGroups,labelSamples,homepageSamples,sampleImageUrl,type SampleGroup,type LabelSample} from "../../lib/sample-gallery";import type {ManagedMediaItem} from "../../lib/media-collections";import "./sample-gallery.css";
+import QuoteRequestForm from "../storefront/QuoteRequestForm";
 export default function SampleGallery({items,compact=false,initialGroup="all"}:{items:ManagedMediaItem[];compact?:boolean;initialGroup?:string}){
  const {contact}=useSiteContent(),id=useId(),dialog=useRef<HTMLDialogElement>(null);
  const [group,setGroup]=useState<SampleGroup>(()=>sampleGroups.some(g=>g.id===initialGroup)?initialGroup as SampleGroup:"all");
  const [selected,setSelected]=useState<LabelSample|null>(null),[mode,setMode]=useState<"image"|"choose">("choose");
- const [size,setSize]=useState(""),[quantity,setQuantity]=useState(""),[busy,setBusy]=useState(false);
- const [chatResult,setChatResult]=useState<"opened"|"copied"|"copy-failed"|"invalid-chat"|null>(null);
- const brief=useRef<HTMLTextAreaElement>(null),body=useRef<HTMLDivElement>(null),pending=useRef(false);
- const chatUrl=sampleChatUrl(contact.zaloUrl),copyError=chatResult==="copy-failed";
+ const [busy,setBusy]=useState(false);
+ const body=useRef<HTMLDivElement>(null);
  const all=labelSamples(items),filtered=all.filter(i=>group==="all"||i.group===group),visible=group==="all"?homepageSamples(filtered,compact?4:filtered.length):compact?filtered.slice(0,4):filtered;
  const groups=sampleGroups.filter(g=>g.id==="all"||g.id===group||all.some(i=>i.group===g.id));
  useEffect(()=>{
@@ -19,27 +17,11 @@ export default function SampleGallery({items,compact=false,initialGroup="all"}:{
   if(!dialog.current?.open)dialog.current?.showModal();
   return ()=>{root.style.overflow=rootOverflow;document.body.style.overflow=bodyOverflow;};
  },[selected]);
- useEffect(()=>{if(copyError){brief.current?.focus();brief.current?.select();}},[copyError]);
  function open(sample:LabelSample,nextMode:"image"|"choose"="choose"){
-  setSelected(sample);setMode(nextMode);setSize("");setQuantity("");setChatResult(null);
+  setSelected(sample);setMode(nextMode);
  }
  function changeMode(nextMode:"image"|"choose"){
   setMode(nextMode);body.current?.scrollTo({top:0});
- }
- async function send(){
-  if(!selected||pending.current)return;
-  pending.current=true;setBusy(true);setChatResult(null);
-  try{
-   const result=await copySampleAndOpenChat(sampleBrief(selected,size,quantity),contact.zaloUrl,{
-    open:()=>{
-     const popup=window.open("about:blank","_blank");if(!popup)return null;
-     popup.opener=null;
-     return {navigate:url=>{if(popup.closed)throw Error("closed");popup.location.replace(url);},close:()=>popup.close()};
-    },
-    copy:text=>navigator.clipboard.writeText(text),
-   });
-   setChatResult(result);
-  }finally{pending.current=false;setBusy(false);}
  }
  return <section className={"vp-samples "+(compact?"vp-samples-home":"vp-samples-page")} id={compact?"mau-thuc-te":undefined} aria-labelledby={id+"-heading"}>
  <div className="vp-samples-heading"><div><h2 id={id+"-heading"}>{compact?"Mẫu tem tham khảo":"Chọn theo ứng dụng"}</h2><p>{compact?"Từ một ý tưởng đẹp đến chiếc tem mang dấu ấn riêng của bạn.":"Chọn nhóm phù hợp, xem rõ mẫu rồi trao đổi theo bao bì thực tế."}</p></div>{compact&&<Link prefetch={false} href="/mau-tem-moi">Xem toàn bộ kho mẫu <ArrowUpRight size={18}/></Link>}</div>
@@ -59,22 +41,13 @@ export default function SampleGallery({items,compact=false,initialGroup="all"}:{
    <div className="vp-sample-full-image"><Image unoptimized src={safePublicHref(selected.src,"/images/hero-products.webp")} alt={selected.title} width={1000} height={1000}/>{mode==="choose"&&<button className="vp-sample-preview-zoom" onClick={()=>changeMode("image")}><ZoomIn size={16}/> Xem ảnh lớn</button>}</div>
    {mode==="choose"&&<div className="vp-sample-dialog-copy">
     <p className="vp-sample-intro">Điền thông số nếu đã biết, hoặc để trống để xưởng tư vấn.</p>
-    <div className="vp-sample-fields">
-     <label>Kích thước dự kiến<input disabled={busy} value={size} onChange={e=>{setSize(e.target.value);setChatResult(null);}} maxLength={80} placeholder="Ví dụ: tròn 4 cm"/></label>
-     <label>Số lượng dự kiến<input disabled={busy} value={quantity} onChange={e=>{setQuantity(e.target.value);setChatResult(null);}} maxLength={40} inputMode="numeric" placeholder="Ví dụ: 500 tem"/></label>
-    </div>
-    <details className="vp-sample-request" open={copyError||undefined}><summary>Xem nội dung gửi xưởng</summary><textarea ref={brief} className="vp-sample-brief" aria-label="Nội dung tư vấn theo mẫu" readOnly value={sampleBrief(selected,size,quantity)} rows={5}/></details>
+    <QuoteRequestForm key={selected.id} idPrefix="sample-" showSample={false} source="sample_gallery" zaloUrl={contact.zaloUrl} onBusyChange={setBusy} initial={{product:selected.title,sampleCode:selected.code,sampleTitle:selected.title,sampleImage:sampleImageUrl(selected)}}/>
     <Link className="vp-sample-product" href={safePublicHref(selected.href,"/san-pham")}>Xem chất liệu và quy cách in <ArrowUpRight size={16}/></Link>
    </div>}
   </div>
-  <footer className="vp-sample-dialog-footer">
-   {mode==="image"?<button className="vp-sample-primary" onClick={()=>changeMode("choose")}>Dùng mẫu này <ArrowRight size={18}/></button>:<>
-    <p className="vp-sample-chat-status" role="status">{copyError?"Chưa sao chép được. Hãy sao chép nội dung trong ô trên, rồi mở Zalo để dán và gửi.":(!chatUrl||chatResult==="invalid-chat")?"Liên kết tư vấn đang cập nhật. Vui lòng xem thông tin liên hệ của xưởng.":chatResult==="copied"?"Đã sao chép. Bấm Mở Zalo bên dưới, rồi dán nội dung để gửi.":chatResult==="opened"?"Đã sao chép. Dán nội dung vào chat Zalo để gửi.":"Mã mẫu, ảnh và thông số sẽ được sao chép cùng nhau."}</p>
-    <button className="vp-sample-primary" disabled={busy||!chatUrl} onClick={()=>void send()}><Copy size={18}/>{busy?"Đang sao chép…":copyError?"Thử sao chép & mở Zalo":"Sao chép & mở Zalo"}</button>
-    {(copyError||chatResult==="copied")&&chatUrl&&<a className="vp-sample-zalo" href={chatUrl} target="_blank" rel="noopener noreferrer">Mở Zalo để dán yêu cầu <ArrowUpRight size={18}/></a>}
-    <small>Sau khi mở Zalo, dán nội dung để gửi. Chưa tạo đơn hàng.</small>
-   </>}
-  </footer>
+  {mode==="image"&&<footer className="vp-sample-dialog-footer">
+   {mode==="image"&&<button className="vp-sample-primary" onClick={()=>changeMode("choose")}>Dùng mẫu này <ArrowRight size={18}/></button>}
+  </footer>}
  </>}
  </dialog>
  </section>;
