@@ -1,0 +1,79 @@
+[
+  {
+    "width": 360,
+    "scroll": 360,
+    "pricingTop": 88.03125,
+    "headerBottom": 64,
+    "theme": "tet",
+    "groupGrid": true,
+    "processDirection": "vertical",
+    "adminCopyRetained": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "pricingTop": 87.9375,
+    "headerBottom": 64,
+    "theme": "tet",
+    "groupGrid": true,
+    "processDirection": "vertical",
+    "adminCopyRetained": true,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "scroll": 430,
+    "pricingTop": 87.5,
+    "headerBottom": 64,
+    "theme": "tet",
+    "groupGrid": true,
+    "processDirection": "vertical",
+    "adminCopyRetained": true,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "scroll": 768,
+    "pricingTop": 88.34375,
+    "headerBottom": 70,
+    "theme": "tet",
+    "groupGrid": true,
+    "processDirection": "vertical",
+    "adminCopyRetained": true,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "scroll": 1024,
+    "pricingTop": 87.90625,
+    "headerBottom": 70,
+    "theme": "tet",
+    "groupGrid": true,
+    "processDirection": "horizontal",
+    "adminCopyRetained": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "pricingTop": 87.734375,
+    "headerBottom": 70,
+    "theme": "tet",
+    "groupGrid": true,
+    "processDirection": "horizontal",
+    "adminCopyRetained": true,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "scroll": 1920,
+    "pricingTop": 87.796875,
+    "headerBottom": 70,
+    "theme": "tet",
+    "groupGrid": true,
+    "processDirection": "horizontal",
+    "adminCopyRetained": true,
+    "errors": []
+  }
+]

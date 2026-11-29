@@ -32,3 +32,9 @@
 ## 29/11/2026 — header cố định và lối vào công cụ (Issue182)
 - Sticky trước đây chỉ nằm trong media query <=700px nên desktop mất menu khi cuộn. Khi thêm nút phải kiểm breakpoint theo số phần tử, vì selector nth-child có thể ẩn nhầm lối vào mới.
 - Chặn bằng scripts/verify-header-tools.cjs: nút visible đúng một, hit-test không bị che, header top=0 sau scroll, scrollWidth đúng viewport; kiểm trên Storefront và StorefrontFrame ở 4 trang ×7 kích thước. Menu và dialog báo giá vẫn thao tác được. Baseline online đỏ, bản demo đạt28 trường hợp.
+
+
+## 29/11/2026 — chuyển demo bảng giá/quy trình thành giao diện thật (Issue183)
+- Thêm ảnh và vẫn giữ toàn bộ panel giá mở khiến khối vượt1000px, không đạt chuẩn850px desktop. Đặt chi tiết trong details mở khi chọn nhóm theo demo, giữ nguyên dữ liệu giá, điều kiện và href ảnh gốc; giảm khoảng cách thay vì nới chuẩn test.
+- Chặn bằng verify-pricing-process.cjs và verify-home-layout.cjs: lưới2×2, timeline dọc/ngang, giữ nội dung quản trị, ảnhlazy tải được, mở đúng bảng gốc/CTA; đủ6vật liệu gửi đúng giá và context; cuối cùng desktop845/827px và7viewport không tràn ngang.
+- Khi bỏ thumbnail phải đổi assertionalt sang href và tên truy cập liên kết; không gắn alt sai lên anchor để chiều test cũ, không bỏ kiểm giá/điều kiện của4bảng.

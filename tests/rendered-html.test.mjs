@@ -344,8 +344,8 @@ test("homepage publishes four detailed pricing posters with a wholesale path", a
   assert.match(html, /bang-gia-tem-nhan-tham-khao\.webp/);
   assert.match(html, /bang-gia-tem-tron\.webp/);
   assert.match(html, /bang-gia-sticker-uv-dtf\.webp/);
-  assert.match(html, /alt="Bảng giá tem nhãn tổng hợp"/);
-  assert.match(html, /alt="Bảng giá sticker UV DTF"/);
+  assert.match(html, /href="\/images\/pricing\/bang-gia-tem-nhan-tong-hop\.webp"/);
+  assert.match(html, /aria-label="Xem rõ Bảng giá sticker UV DTF"/);
   assert.match(html, /aria-label="Xem rõ Bảng giá tem nhãn tổng hợp"/);
   assert.match(html, /1\.000 tem tròn 3 cm: 99\.000đ/);
   assert.match(html, /1\.000 tem tròn 6 cm: 320\.000đ/);

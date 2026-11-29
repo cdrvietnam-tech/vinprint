@@ -7,7 +7,7 @@ Base: PR42 đã xuất bản, merge86816d0b79002ecf2381c1623f5ac96532066ec3. Đ�
 - Thêm một lối vào /cong-cu-mien-phi ở thanh tiện ích desktop và nút “Công cụ” ở mobile; tên truy cập đầy đủ “Công cụ xử lý file”. Nút desktop/mobile loại trừ nhau theo breakpoint, không tạo hai điểm dừng tab đang hiển thị.
 - Header giữ ở top=0 khi cuộn trên trang chủ, sản phẩm, kho mẫu và trang dịch vụ. Trước đây chỉ có sticky ở <=700px, desktop chưa có.
 - Đồng bộ component ở Storefront và StorefrontFrame; thu gọn các tiện ích phụ tại breakpoint để không tràn ngang. Giữ Đặt in ngay và lối mở danh mục mobile. Hoa Tết vẫn ở màn hình rộng; không thay theme, ảnh bìa, sidebar, giá hoặc dữ liệu quản trị.
-- Bản demo thiết kế lại bảng giá/quy trình là ảnh đề xuất riêng, không có thay đổi code hai phần đó trong PR này.
+- Theo yêu cầu tiếp theo của chủ, PR43 đã bổ sung bố cục bảng giá/quy trình được chọn. Xem pricing-process-review.md; cần duyệt đúng head mới cho toàn bộ phạm vi.
 
 ## Nghiệm thu
 - Browser trước sửa trên vinprint.vn đỏ: không có nút Công cụ ở header.
