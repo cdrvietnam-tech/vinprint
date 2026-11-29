@@ -2221,6 +2221,21 @@
       ]
     },
     {
+      "path": "/images/tet-2027/pricing/peel-label.webp",
+      "title": "Peel Label",
+      "category": "hero",
+      "categoryLabel": "Ảnh giao diện Tết",
+      "width": 1200,
+      "height": 400,
+      "bytes": 50224,
+      "usages": [
+        {
+          "href": "/",
+          "label": "Trang chủ"
+        }
+      ]
+    },
+    {
       "path": "/images/tet-2027/products/sticker-trang-tri.webp",
       "title": "Sticker Trang Tri",
       "category": "products",

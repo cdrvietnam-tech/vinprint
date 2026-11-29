@@ -1,0 +1,146 @@
+[
+  {
+    "width": 360,
+    "hero": {
+      "height": 477.875,
+      "titleFont": 29,
+      "cta": [
+        44,
+        44
+      ],
+      "gap": 169,
+      "photo": "/images/tet-2027/crops/hero.webp"
+    },
+    "toolsNavigation": true,
+    "toolsSticky": true,
+    "compressionAndDownload": false,
+    "noAiCalls": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "hero": {
+      "height": 477.875,
+      "titleFont": 29,
+      "cta": [
+        44,
+        44
+      ],
+      "gap": 169,
+      "photo": "/images/tet-2027/crops/hero.webp"
+    },
+    "toolsNavigation": true,
+    "toolsSticky": true,
+    "compressionAndDownload": true,
+    "noAiCalls": true,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "hero": {
+      "height": 477.875,
+      "titleFont": 29,
+      "cta": [
+        44,
+        44
+      ],
+      "gap": 169,
+      "photo": "/images/tet-2027/crops/hero.webp"
+    },
+    "toolsNavigation": true,
+    "toolsSticky": true,
+    "compressionAndDownload": false,
+    "noAiCalls": true,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "hero": {
+      "height": 500.625,
+      "titleFont": 34,
+      "cta": [
+        44,
+        44
+      ],
+      "gap": 201,
+      "photo": "/images/tet-2027/crops/hero.webp"
+    },
+    "toolsNavigation": true,
+    "toolsSticky": true,
+    "compressionAndDownload": false,
+    "noAiCalls": true,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "hero": {
+      "height": 300,
+      "titleFont": 30,
+      "cta": [
+        44,
+        44
+      ],
+      "gap": 67.796875,
+      "photo": "/images/tet-2027/crops/hero.webp"
+    },
+    "toolsNavigation": true,
+    "toolsSticky": true,
+    "compressionAndDownload": false,
+    "noAiCalls": true,
+    "errors": []
+  },
+  {
+    "width": 1280,
+    "hero": {
+      "height": 300,
+      "titleFont": 31.465,
+      "cta": [
+        44,
+        44
+      ],
+      "gap": 59.6875,
+      "photo": "/images/tet-2027/crops/hero.webp"
+    },
+    "toolsNavigation": true,
+    "toolsSticky": true,
+    "compressionAndDownload": false,
+    "noAiCalls": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "hero": {
+      "height": 300,
+      "titleFont": 36.425,
+      "cta": [
+        44,
+        44
+      ],
+      "gap": 40.40625,
+      "photo": "/images/tet-2027/crops/hero.webp"
+    },
+    "toolsNavigation": true,
+    "toolsSticky": true,
+    "compressionAndDownload": true,
+    "noAiCalls": true,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "hero": {
+      "height": 365.703125,
+      "titleFont": 51.305,
+      "cta": [
+        44,
+        44
+      ],
+      "gap": 44.703125,
+      "photo": "/images/tet-2027/crops/hero.webp"
+    },
+    "toolsNavigation": true,
+    "toolsSticky": true,
+    "compressionAndDownload": false,
+    "noAiCalls": true,
+    "errors": []
+  }
+]

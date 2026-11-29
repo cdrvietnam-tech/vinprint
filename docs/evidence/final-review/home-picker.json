@@ -1,0 +1,146 @@
+[
+  {
+    "width": 360,
+    "scroll": 360,
+    "height": 7301,
+    "picker": {
+      "y": 955.515625,
+      "h": 1185.765625
+    },
+    "grid": {
+      "y": 1105.703125,
+      "h": 752.890625
+    },
+    "pricing": {
+      "y": 2163.28125,
+      "h": 1441.640625
+    },
+    "theme": "tet",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "height": 7154,
+    "picker": {
+      "y": 927.328125,
+      "h": 1195.46875
+    },
+    "grid": {
+      "y": 1077.515625,
+      "h": 762.59375
+    },
+    "pricing": {
+      "y": 2144.796875,
+      "h": 1374.0625
+    },
+    "theme": "tet",
+    "shortViewport": true,
+    "directQuoteAllFour": true,
+    "previewQuote": true,
+    "advertising": true,
+    "noBackgroundScroll": true,
+    "fullGalleryRetained": true,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "scroll": 430,
+    "height": 6954,
+    "picker": {
+      "y": 916.734375,
+      "h": 1235.46875
+    },
+    "grid": {
+      "y": 1066.921875,
+      "h": 802.59375
+    },
+    "pricing": {
+      "y": 2174.203125,
+      "h": 1334.859375
+    },
+    "theme": "tet",
+    "errors": []
+  },
+  {
+    "width": 768,
+    "scroll": 768,
+    "height": 7276,
+    "picker": {
+      "y": 1017.28125,
+      "h": 1313.65625
+    },
+    "grid": {
+      "y": 1176.375,
+      "h": 946.5625
+    },
+    "pricing": {
+      "y": 2362.9375,
+      "h": 1311.9375
+    },
+    "theme": "tet",
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "scroll": 1024,
+    "height": 5740,
+    "picker": {
+      "y": 783.96875,
+      "h": 669.8125
+    },
+    "grid": {
+      "y": 881.0625,
+      "h": 416.71875
+    },
+    "pricing": {
+      "y": 1485.78125,
+      "h": 1319.046875
+    },
+    "theme": "tet",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "height": 4584,
+    "picker": {
+      "y": 731.96875,
+      "h": 697.03125
+    },
+    "grid": {
+      "y": 829.0625,
+      "h": 495.9375
+    },
+    "pricing": {
+      "y": 1461,
+      "h": 827.046875
+    },
+    "theme": "tet",
+    "directQuoteAllFour": true,
+    "previewQuote": true,
+    "advertising": true,
+    "noBackgroundScroll": true,
+    "fullGalleryRetained": true,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "scroll": 1920,
+    "height": 4734,
+    "picker": {
+      "y": 797.671875,
+      "h": 817.03125
+    },
+    "grid": {
+      "y": 894.765625,
+      "h": 615.9375
+    },
+    "pricing": {
+      "y": 1646.703125,
+      "h": 827.046875
+    },
+    "theme": "tet",
+    "errors": []
+  }
+]

@@ -1,4 +1,6 @@
 "use client";
+import HeaderToolsLink from "./HeaderToolsLink";
+import "./audit-polish.css";
 
 import {faqStructuredData,safeSchemaJson} from "../../lib/faq-schema";
 import {homeLabelQuote,homeLabelImage,type HomeLabelPick} from "../../lib/home-label-picker";
@@ -6,7 +8,7 @@ import type {QuoteDraft} from "../../lib/quote-request";
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useRef, useState, type MouseEvent } from "react";
-import { Home, Tag, Sticker, CircleDot, BadgeCheck, FileText, Gift, Image as ImageIcon, Upload, HelpCircle, ShoppingBag, Phone, Package, Headphones, Grid2X2, Flower2, Archive, Smartphone, Scissors, Sparkles, Eraser, Images, Video, Menu, BookOpen, X, MapPin, type LucideIcon } from "lucide-react";
+import { Home, Tag, Sticker, CircleDot, BadgeCheck, FileText, Gift, Image as ImageIcon, Upload, HelpCircle, ShoppingBag, Phone, Package, Headphones, Grid2X2, Flower2, Archive, Smartphone, Scissors, Sparkles, Eraser, Images, Video, Menu, BookOpen, X, MapPin, Printer, MessageCircle, type LucideIcon } from "lucide-react";
 import { useSiteContent } from "../SiteContentProvider";
 import { CUSTOMER_AVATARS } from "../home/customer-avatars";
 import { SHOPEE_SHOP_URL } from "../../lib/products";
@@ -24,13 +26,14 @@ import {freeTools} from "../../lib/free-tools";
 import ToolPreview from "./ToolPreview";
 import HomeMaterialOverview from "./HomeMaterialOverview";
 import "./home-layout-approved.css";
+import "./pricing-process.css";
 import { productThemeImage } from "../../lib/product-theme";
 
 import {seasonalArtwork,croppedSeasonalArtwork} from "../../lib/seasonal-themes";
 // Mười một công cụ và ô "Gửi file in" lấp kín lưới 6, 3 và 2 cột; thêm bớt công cụ thì giữ tổng số ô chia hết cho 6.
 const HOME_TOOL_ORDER=["compress","remove-bg","pdf","heic","enhance","white-bg","pts","cdr","erase","album","video"] as const;
 
-const iconMap: Record<string,LucideIcon> = {archive:Archive,smartphone:Smartphone,cut:Scissors,sparkles:Sparkles,eraser:Eraser,images:Images,video:Video,home:Home,tag:Tag,sticker:Sticker,roll:CircleDot,badge:BadgeCheck,file:FileText,gift:Gift,image:ImageIcon,upload:Upload,help:HelpCircle,bag:ShoppingBag,phone:Phone,box:Package,headset:Headphones,grid:Grid2X2,flower:Flower2,menu:Menu,book:BookOpen,map:MapPin};
+const iconMap: Record<string,LucideIcon> = {archive:Archive,smartphone:Smartphone,cut:Scissors,sparkles:Sparkles,eraser:Eraser,images:Images,video:Video,home:Home,tag:Tag,sticker:Sticker,roll:CircleDot,badge:BadgeCheck,file:FileText,gift:Gift,image:ImageIcon,upload:Upload,help:HelpCircle,bag:ShoppingBag,phone:Phone,box:Package,headset:Headphones,grid:Grid2X2,flower:Flower2,menu:Menu,book:BookOpen,map:MapPin,printer:Printer,chat:MessageCircle};
 function priceTabLabel(title:string){const rest=title.replace(/^Bảng giá\s*/i,"").trim();return rest?rest.charAt(0).toUpperCase()+rest.slice(1):title;}
 function Icon({name}:{name:string}) { const Component=iconMap[name]||Tag;return <i aria-hidden="true"><Component /></i>; }
 function Artwork({box,reference=false,label}:{box:string;reference?:boolean;label?:string}) {
@@ -54,6 +57,7 @@ export default function Storefront(){
   const [quoteExtra,setQuoteExtra]=useState<Partial<QuoteDraft>>({});
   const [showMap,setShowMap]=useState(false);
   const [priceTab,setPriceTab]=useState(0);
+  const [priceDetailsOpen,setPriceDetailsOpen]=useState(false);
   const dialogRef=useRef<HTMLDialogElement>(null);
   const zaloUrl=safePublicHref(contact.zaloUrl);
   const callUrl="tel:"+contact.phone.replace(/[^+\d]/g,"");
@@ -114,8 +118,10 @@ export default function Storefront(){
       <header>
         <button id="menu" aria-label={menuOpen?"Đóng danh mục":"Mở danh mục"} aria-expanded={menuOpen} aria-controls="sidebar" onClick={()=>setMenuOpen(v=>!v)}><Icon name="menu"/></button>
         <Link prefetch={false} className="vp-mobile-logo" href="/" aria-label="VinPrint"><Artwork box="18 0 178 77" reference /></Link>
+        <HeaderToolsLink mobile/>
         <div className="peach" aria-hidden="true"><Artwork box="223 0 230 70" reference /></div>
         <nav aria-label="Tiện ích nhanh" className="toplinks">
+          <HeaderToolsLink/>
           <button onClick={()=>openQuote("In tem nhãn")}><Icon name="file"/>Báo giá nhanh</button>
           <button onClick={()=>setModal({kind:"upload"})}><Icon name="upload"/>Gửi file in</button>
           <Link prefetch={false} className="vp-action" href="/mau-tem-moi"><Icon name="image"/>Kho mẫu</Link>
@@ -147,7 +153,7 @@ export default function Storefront(){
 
         <div className="vp-home-service-strip" aria-label="Dịch vụ VinPrint">{[{icon:"headset",title:"Tư vấn chất liệu",detail:"Gợi ý đúng nhu cầu sử dụng"},{icon:"image",title:"Duyệt mẫu trước in",detail:"Xác nhận nội dung và quy cách"},{icon:"grid",title:"Linh hoạt số lượng",detail:"Trao đổi theo từng mẫu in"},{icon:"box",title:"Giao hàng toàn quốc",detail:"Xác nhận lịch và vận chuyển"}].map(item=><div key={item.title}><Icon name={item.icon}/><div><strong>{item.title}</strong><span>{item.detail}</span></div></div>)}</div>
 
-        <TetDeadlineBanner guides compact/>
+        <TetDeadlineBanner guides compact countdown={content.seasonalThemes.activeId==="tet"}/>
         <section id="san-pham-tet" aria-labelledby="product-title">
           <span className="vp-picker-anchor" id="mau-thuc-te" aria-hidden="true"/>
           <div className="vp-home-products-heading"><h2 id="product-title">{filter==="print"?"Ấn phẩm quảng cáo":"Chọn mẫu tem phù hợp"}</h2><nav aria-label="Lọc sản phẩm">{([{id:"all",label:"Mẫu & chất liệu"},{id:"print",label:"Quảng cáo"}] as const).map(item=><button key={item.id} aria-pressed={item.id==="all"?filter!=="print":filter==="print"} onClick={()=>chooseFilter(item.id)}>{item.label}</button>)}</nav><Link href="/san-pham">Xem tất cả →</Link></div>
@@ -155,19 +161,22 @@ export default function Storefront(){
           {filter==="print"&&<div className="vp-advertising" aria-label="Danh mục ấn phẩm quảng cáo"><div className="vp-advertising-intro"><Image unoptimized src={productThemeImage("to-roi")} alt="Mẫu thiết kế tờ rơi và ấn phẩm quảng cáo Tết" width={400} height={300}/><div><h3>Ấn phẩm cho cửa hàng & sự kiện</h3><p>Chọn loại ấn phẩm để chuẩn bị yêu cầu in. Xưởng xác nhận chất liệu, kích thước, số lượng và thời gian trước khi báo giá.</p></div></div><div className="vp-advertising-grid">{advertisingItems.map(item=><article key={item.name}><Icon name={item.icon}/><h3>{item.name}</h3><p>{item.description}</p><button onClick={()=>openQuote(item.name)} aria-label={"Yêu cầu báo giá "+item.name}>Yêu cầu báo giá →</button></article>)}</div></div>}
         </section>
 
-        <section className="vp-info-section" id="bang-gia" aria-labelledby="pricing-title">
+        <section className="vp-info-section vp-pricing-redesign" id="bang-gia" aria-labelledby="pricing-title">
           <div className="vp-section-top"><div><h2 id="pricing-title">{pricing.title}</h2><p>{pricing.subtitle}</p></div><button onClick={()=>openQuote("In tem nhãn theo quy cách")}>{pricing.quoteCtaLabel} →</button></div>
-          <p className="vp-notice">{pricing.disclaimer}</p>
-          <Link prefetch={false} className="vp-inline-link" href="/blog/gia-in-tem-so-luong-it-phu-thuoc-gi">Giá thay đổi theo kích thước, số mẫu và gia công như thế nào? →</Link>
           <div className="vp-pricing-options">
           {roundPrices.length>0&&<RoundLabelCalculator prices={roundPrices} onQuote={(product,quantity,note,material)=>openQuote(product,{quantity,note,material})}/>}
           <div className="vp-pricing-reference">
-          <div className="vp-price-tabs" role="tablist" aria-label="Chọn bảng giá">{pricing.posters.map((poster,index)=><button key={index} role="tab" id={"price-tab-"+index} aria-controls={"price-panel-"+index} aria-selected={priceTab===index} tabIndex={priceTab===index?0:-1} onClick={()=>setPriceTab(index)} onKeyDown={e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const next=(index+(e.key==="ArrowRight"?1:pricing.posters.length-1))%pricing.posters.length;setPriceTab(next);document.getElementById("price-tab-"+next)?.focus();}}}>{priceTabLabel(poster.title)}</button>)}</div>
+          <figure className="vp-pricing-photo"><Image unoptimized src={content.seasonalThemes.activeId==="tet"?"/images/tet-2027/pricing/peel-label.webp":"/images/tet-2027/crops/home-tem-giay.webp"} alt="Bóc tem tròn từ lớp đế chung — ảnh minh họa" width={1200} height={400} loading="lazy"/><figcaption>Ảnh minh họa AI · Xưởng xác nhận mẫu trước khi in.</figcaption></figure>
+          <h3 className="vp-pricing-reference-title">Xem bảng giá theo sản phẩm</h3>
+          <div className="vp-price-tabs" role="tablist" aria-label="Chọn bảng giá">{pricing.posters.map((poster,index)=><button key={index} role="tab" id={"price-tab-"+index} aria-controls={"price-panel-"+index} aria-selected={priceTab===index} tabIndex={priceTab===index?0:-1} onClick={()=>{setPriceTab(index);setPriceDetailsOpen(true);}} onKeyDown={e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const next=(index+(e.key==="ArrowRight"?1:pricing.posters.length-1))%pricing.posters.length;setPriceTab(next);setPriceDetailsOpen(true);document.getElementById("price-tab-"+next)?.focus();}}}><Icon name="file"/><span>{priceTabLabel(poster.title)}</span><span aria-hidden="true">→</span></button>)}</div>
           {pricing.posters.map((poster,index)=><article className="vp-price-item vp-price-panel" key={index} role="tabpanel" id={"price-panel-"+index} aria-labelledby={"price-tab-"+index} hidden={priceTab!==index}>
-            {pricingPosterAssets[index]&&<button data-pricing-poster className="vp-poster" onClick={()=>setModal({kind:"poster",index})} aria-label={"Xem rõ "+poster.title}><Image unoptimized src={pricingPosterAssets[index].src.replace("/pricing/","/pricing/thumbs/")} alt={poster.title} width={pricingPosterAssets[index].width} height={pricingPosterAssets[index].height} loading="lazy"/><span>Xem rõ bảng giá</span></button>}
+            <details className="vp-pricing-details" open={priceTab===index&&priceDetailsOpen} onToggle={e=>{if(priceTab===index)setPriceDetailsOpen(e.currentTarget.open);}}><summary>Giá và điều kiện · {priceTabLabel(poster.title)}</summary>
+            {pricingPosterAssets[index]&&<a data-pricing-poster className="vp-pricing-view-poster vp-action" href={pricingPosterAssets[index].src} onClick={e=>{e.preventDefault();setModal({kind:"poster",index});}} aria-label={"Xem rõ "+poster.title}><Icon name="image"/>Xem ảnh bảng giá ↗</a>}
             <div className="vp-price-body"><h3>{poster.title}</h3><p>{poster.note}</p><div className="vp-price-text"><h4>Giá và điều kiện</h4><ul>{poster.details.map((line,i)=><li key={i}>{line}</li>)}</ul></div><button className="vp-price-quote" onClick={()=>openQuote(priceTabLabel(poster.title)+" (theo bảng giá)")}>Báo giá theo bảng này →</button></div>
-          </article>)}
+          </details></article>)}
           </div></div>
+          <div className="vp-pricing-consult"><Icon name="chat"/><p>Chưa rõ chất liệu? Gửi ảnh sản phẩm để được tư vấn.</p><button onClick={()=>openQuote("Tư vấn chất liệu tem")}>Nhận tư vấn →</button></div>
+          <p className="vp-pricing-disclaimer">{pricing.disclaimer} <Link prefetch={false} href="/blog/gia-in-tem-so-luong-it-phu-thuoc-gi">Tìm hiểu cách tính giá →</Link></p>
           <ul className="vp-benefit-list">{pricing.benefits.map((text,i)=><li key={i}>✓ {text}</li>)}</ul>
         </section>
 
@@ -175,9 +184,10 @@ export default function Storefront(){
 
 
 
-        <section className="vp-info-section" id="quy-trinh" aria-labelledby="process-title">
+        <section className="vp-info-section vp-process-redesign" id="quy-trinh" aria-labelledby="process-title">
           <h2 id="process-title">{process.title}</h2><p>{process.subtitle}</p>
-          <ol className="vp-process-grid">{process.steps.map((step,index)=><li key={index}><span>{index+1}</span><h3>{step.title}</h3><p>{step.desc}</p></li>)}</ol>
+          <ol className="vp-process-grid">{process.steps.map((step,index)=><li key={index}><div className="vp-process-symbol"><Icon name={["upload","file","image","printer","box"][index]||"file"}/></div><h3><span>{index+1}</span>{step.title}</h3><p>{step.desc}</p></li>)}</ol>
+          <div className="vp-process-consult"><Icon name="chat"/><p>Chưa có file? VinPrint tư vấn từ ý tưởng của bạn.</p><button className="red" onClick={()=>openQuote("Tư vấn thiết kế và in tem nhãn")}>Gửi yêu cầu in →</button></div>
           <div className="vp-guide-links"><Link prefetch={false} href="/huong-dan/chon-chat-lieu-tem">Chọn chất liệu tem</Link><Link prefetch={false} href="/huong-dan/chon-kich-thuoc-tem">Đo kích thước tem</Link><Link prefetch={false} href="/huong-dan/ky-thuat-in-tem">Đo tem & so sánh cách cắt</Link></div>
         </section>
 

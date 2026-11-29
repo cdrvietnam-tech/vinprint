@@ -1,0 +1,81 @@
+/* Approved pricing/process composition; values and copy remain in site content. */
+.vinprint-storefront #bang-gia.vp-pricing-redesign,.vinprint-storefront #quy-trinh.vp-process-redesign{background:linear-gradient(145deg,#fffdfb,#fffaf5);border-color:#efd7c6;padding:26px;scroll-margin-top:88px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-section-top{margin-bottom:20px;align-items:center}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-section-top h2{font-size:30px;line-height:1.35;letter-spacing:-.6px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-section-top p{display:block;font-size:13px;line-height:1.7;margin-top:8px;max-width:70ch}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-options{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:stretch;margin:0}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc{max-width:none;padding:20px;gap:11px;background:linear-gradient(135deg,#fffaf6,#fffdfb);border-color:#e8c8b4;align-content:start}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc h3{font-size:21px;line-height:1.5;padding:10px 12px;margin:-6px -6px 2px;background:#fcece4;border-radius:10px;color:var(--red)}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-material{font-size:13px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-material select{border-color:#decbbf;min-height:46px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-size{display:grid;gap:8px;font-size:13px;font-weight:700}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-row button{min-width:0;min-height:44px;border-radius:12px;border-color:#deccbf;padding:7px 8px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-row [aria-pressed=true]{border-color:var(--red);background:linear-gradient(#d31224,#ad0011)}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-qty{font-size:13px;margin:0}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-qty span{gap:0;border:1px solid #decbbf;border-radius:12px;overflow:hidden;background:#fff}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-qty button{min-height:44px;height:44px;border:0;border-radius:0;background:#fff8f1}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-qty output{min-width:106px;padding:0 8px;font-size:13px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-total{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;background:#fceee2;border-radius:12px;padding:12px 14px;margin:0}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-total strong{font-size:34px;line-height:1.2;letter-spacing:-1px;margin:0;color:var(--red)}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-total>span{font-size:12px;color:#78636b}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-total>.vp-round-calc-advice{color:var(--red);font-size:17px;line-height:1.5}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-send{border-radius:12px;min-height:48px;font-size:13px;margin:0}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-perks{font-size:11px;line-height:1.6;gap:5px 10px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc small{font-size:11px;line-height:1.65}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-reference{min-width:0}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-photo{margin:0 0 12px;position:relative}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-photo img{width:100%;height:auto;aspect-ratio:3;object-fit:cover;border-radius:14px;display:block}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-photo figcaption{font-size:10px;line-height:1.5;color:#79666f;margin-top:5px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-reference-title{font-size:18px;color:var(--red);line-height:1.5;margin:0 0 10px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:8px;margin:0 0 12px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-tabs button{display:flex;align-items:center;justify-content:flex-start;min-height:46px;padding:8px 10px;border-radius:10px;font-size:11px;white-space:normal;gap:7px;text-align:left;border-color:#e5cfc0;background:#fffdfb;color:#623d37;box-shadow:none}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-tabs button>span:last-child{margin-left:auto;font-size:16px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-tabs i{width:17px;height:17px;color:var(--red)}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-tabs [aria-selected=true]{background:#bd0011;color:#fff;border-color:#bd0011}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-tabs [aria-selected=true] i{color:inherit}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-panel:not([hidden]){display:flex;flex-direction:column;gap:8px;padding:12px 14px;background:#fff;border:1px solid #efdfd2;border-radius:12px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-body{display:block}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-body h3{font-size:13px;line-height:1.5;margin:0 0 4px;color:var(--red)}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-body>p{font-size:11px;line-height:1.6;margin:0 0 5px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-text h4{font-size:11px;font-weight:700;margin:4px 0}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-text ul{font-size:11px;line-height:1.6;padding-left:16px;margin:0}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-quote,.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-view-poster{min-height:44px;font-size:11px;align-self:flex-start;padding:7px 10px;border-radius:10px;margin:6px 0 0}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-view-poster{order:2;background:none;border:0;box-shadow:none;margin:0;padding:0;color:var(--red)}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-view-poster i{width:16px;height:16px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-consult{display:flex;align-items:center;justify-content:center;gap:12px;margin:16px 0 8px;border-bottom:1px solid #efddce;padding:0 0 10px;color:#633e37}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-consult p{font-size:12px;line-height:1.6;margin:0}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-consult button{border:0;background:none;font-size:12px;min-height:44px;white-space:nowrap;padding:8px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-disclaimer{font-size:10px;line-height:1.7;color:#79666f;margin:0 0 8px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-disclaimer a{color:var(--red);display:inline-flex;align-items:center;min-height:44px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-benefit-list{font-size:10px;line-height:1.6;gap:5px 16px;margin:0}
+.vinprint-storefront #quy-trinh.vp-process-redesign h2{text-align:center;font-size:28px;line-height:1.4;letter-spacing:-.5px;margin-bottom:8px}
+.vinprint-storefront #quy-trinh.vp-process-redesign>p{text-align:center;font-size:13px;line-height:1.6;margin:0}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:26px 0 24px}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid li{padding:0;background:none;border:0;position:relative;text-align:center;border-radius:0;min-width:0}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid li:not(:last-child)::after{content:"";position:absolute;top:32px;left:calc(50% + 35px);width:calc(100% - 52px);height:1px;background:#d5ad65}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-symbol{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:66px;height:66px;border:1px solid #d4af70;border-radius:50%;background:#fffaf2;margin:0 auto 12px;color:var(--red)}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-symbol i{width:31px;height:31px}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid h3{display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;line-height:1.6;margin:0 0 5px}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid h3>span{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;flex:0 0 22px;font-size:11px;color:#fff;background:var(--red);border-radius:50%}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid p{font-size:11px;line-height:1.7;margin:0;color:#79666f}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-consult{display:flex;align-items:center;gap:15px;justify-content:center;background:#fbe6e3;border-radius:14px;padding:14px 20px;margin-top:22px}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-consult>i{width:30px;height:30px}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-consult p{font-size:14px;line-height:1.7;font-weight:600;margin:0;flex:1}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-consult button{min-height:46px;font-size:13px;white-space:nowrap;border-radius:12px}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-guide-links{justify-content:center;gap:8px 24px;flex-wrap:wrap;margin:14px 0 0}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-guide-links a{display:inline-flex;align-items:center;min-height:44px;font-size:11px}
+@media(max-width:1100px){.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-options{grid-template-columns:1fr}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-photo img{max-height:220px}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid{gap:12px}}
+@media(max-width:700px){.vinprint-storefront #bang-gia.vp-pricing-redesign,.vinprint-storefront #quy-trinh.vp-process-redesign{padding:18px 14px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-section-top{gap:8px;margin-bottom:16px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-section-top h2,.vinprint-storefront #quy-trinh.vp-process-redesign h2{font-size:22px;letter-spacing:-.4px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-section-top p{font-size:12px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc{padding:14px;gap:13px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc h3{font-size:17px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-total strong{font-size:31px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-total{gap:6px 12px;padding:12px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-row{gap:6px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-round-calc-qty output{min-width:90px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-reference-title{font-size:17px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-photo img{aspect-ratio:2.6;max-height:none}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-tabs button{font-size:11px;min-height:54px;padding:8px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-consult{flex-wrap:wrap;gap:6px 8px;justify-content:flex-start}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-consult p{flex:1;min-width:180px}.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-consult button{margin-left:25px}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid{grid-template-columns:1fr;gap:0;margin:22px 0}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid li{display:grid;grid-template-columns:54px minmax(0,1fr);column-gap:14px;text-align:left;padding:0 0 22px}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-symbol{grid-column:1;grid-row:1/span 2;width:54px;height:54px;margin:0}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-symbol i{width:26px;height:26px}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid li:not(:last-child)::after{left:26px;top:54px;width:1px;height:calc(100% - 54px)}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid h3{justify-content:flex-start;font-size:14px;margin:0 0 4px}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid p{font-size:12px}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-consult{flex-wrap:wrap;padding:15px;gap:10px}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-consult p{font-size:13px;min-width:180px}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-consult button{width:100%}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-guide-links{display:flex;gap:2px 18px}}
+
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-price-panel:not([hidden]){padding:0;border:0;background:none}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-details{border:1px solid #efdfd2;border-radius:12px;background:#fff;padding:0 14px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-details>summary{font-size:12px;line-height:1.6;min-height:44px;display:list-item;align-content:center;padding:10px 0;cursor:pointer;color:var(--red);font-weight:600}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-details[open]{padding-bottom:12px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-consult{margin-top:12px;padding-bottom:4px;margin-bottom:4px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-disclaimer{margin-bottom:4px}
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-disclaimer a{min-height:0;display:inline;text-decoration:underline}
+
+.vinprint-storefront #bang-gia.vp-pricing-redesign .vp-pricing-details{width:100%}
+.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-consult>i{color:var(--red)}
+@media(min-width:701px) and (max-width:1000px){.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid{grid-template-columns:1fr;gap:0}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid li{display:grid;grid-template-columns:54px minmax(0,1fr);column-gap:14px;text-align:left;padding:0 0 22px}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-symbol{grid-column:1;grid-row:1/span 2;width:54px;height:54px;margin:0}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid li:not(:last-child)::after{left:26px;top:54px;width:1px;height:calc(100% - 54px)}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid h3{justify-content:flex-start}.vinprint-storefront #quy-trinh.vp-process-redesign .vp-process-grid p{font-size:12px}}

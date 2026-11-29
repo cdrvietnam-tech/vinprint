@@ -1,0 +1,11 @@
+.vp-tet-countdown{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,auto);align-items:center;gap:18px;padding:0 0 12px;margin-bottom:12px;border-bottom:1px solid #e4c281;color:#8a1d12}
+.vp-tet-countdown-heading h3{font-size:17px;line-height:1.5;margin:0 0 4px;font-weight:800;color:#a10018}
+.vp-tet-countdown-heading h3 span{display:block}
+.vp-tet-countdown-heading time{display:block;font-size:11px;line-height:1.6;color:#775124}
+.vp-tet-clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;min-width:0}
+.vp-tet-clock>div{display:grid;place-items:center;gap:2px;min-width:0;border:1px solid #eec77e;border-radius:10px;padding:7px 12px;background:#fffaf0}
+.vp-tet-clock strong{font-size:27px;line-height:1.1;font-variant-numeric:tabular-nums;font-weight:800;color:#b1001a}
+.vp-tet-clock span{font-size:10px;line-height:1.4;color:#785328}
+.vp-tet-greeting{display:flex;flex-wrap:wrap;justify-content:center;background:#fff0df;border:1px solid #e4c281;border-radius:14px;padding:16px;margin:14px 0}
+.vp-tet-greeting strong{font-size:20px;color:#b1001a}.vp-tet-greeting>span{font-size:13px;line-height:1.7}
+@media(max-width:700px){.vp-tet-countdown{grid-template-columns:minmax(0,1fr) minmax(180px,1.7fr);gap:8px;padding-bottom:10px;margin-bottom:10px}.vp-tet-countdown-heading h3{font-size:12px;line-height:1.4;margin-bottom:4px}.vp-tet-countdown-heading time{font-size:9px;line-height:1.5}.vp-tet-clock{gap:4px}.vp-tet-clock>div{padding:7px 3px;border-radius:8px}.vp-tet-clock strong{font-size:23px}.vp-tet-clock span{font-size:10px}.vp-tet-greeting{display:flex}.vp-tet-greeting strong{font-size:18px}.vp-tet-deadline[data-countdown=true] .vp-tet-deadline-main p{font-size:12px;line-height:1.6}}

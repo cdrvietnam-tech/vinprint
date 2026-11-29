@@ -1,0 +1,158 @@
+[
+  {
+    "width": 360,
+    "scroll": 360,
+    "picker": 955.515625,
+    "clock": [
+      {
+        "left": 144.84375,
+        "right": 189.375
+      },
+      {
+        "left": 193.375,
+        "right": 237.921875
+      },
+      {
+        "left": 241.921875,
+        "right": 286.453125
+      },
+      {
+        "left": 290.453125,
+        "right": 335
+      }
+    ],
+    "secondsTick": true,
+    "vnMidnightGreeting": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "picker": 927.328125,
+    "clock": [
+      {
+        "left": 155.953125,
+        "right": 205.203125
+      },
+      {
+        "left": 209.203125,
+        "right": 258.46875
+      },
+      {
+        "left": 262.46875,
+        "right": 311.734375
+      },
+      {
+        "left": 315.734375,
+        "right": 365
+      }
+    ],
+    "secondsTick": true,
+    "vnMidnightGreeting": true,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "scroll": 430,
+    "picker": 916.734375,
+    "clock": [
+      {
+        "left": 170.765625,
+        "right": 226.3125
+      },
+      {
+        "left": 230.3125,
+        "right": 285.875
+      },
+      {
+        "left": 289.875,
+        "right": 345.421875
+      },
+      {
+        "left": 349.421875,
+        "right": 404.984375
+      }
+    ],
+    "secondsTick": true,
+    "vnMidnightGreeting": true,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "scroll": 768,
+    "picker": 1017.28125,
+    "clock": [
+      {
+        "left": 454.75,
+        "right": 518.3125
+      },
+      {
+        "left": 525.3125,
+        "right": 588.875
+      },
+      {
+        "left": 595.875,
+        "right": 659.4375
+      },
+      {
+        "left": 666.4375,
+        "right": 730
+      }
+    ],
+    "secondsTick": true,
+    "vnMidnightGreeting": true,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "scroll": 1024,
+    "picker": 783.96875,
+    "clock": [
+      {
+        "left": 710.75,
+        "right": 774.3125
+      },
+      {
+        "left": 781.3125,
+        "right": 844.875
+      },
+      {
+        "left": 851.875,
+        "right": 915.4375
+      },
+      {
+        "left": 922.4375,
+        "right": 986
+      }
+    ],
+    "secondsTick": true,
+    "vnMidnightGreeting": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "scroll": 1440,
+    "picker": 731.96875,
+    "clock": [
+      {
+        "left": 1126.75,
+        "right": 1190.3125
+      },
+      {
+        "left": 1197.3125,
+        "right": 1260.875
+      },
+      {
+        "left": 1267.875,
+        "right": 1331.4375
+      },
+      {
+        "left": 1338.4375,
+        "right": 1402
+      }
+    ],
+    "secondsTick": true,
+    "vnMidnightGreeting": true,
+    "errors": []
+  }
+]

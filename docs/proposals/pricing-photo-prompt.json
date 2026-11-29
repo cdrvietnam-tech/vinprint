@@ -1,0 +1,9 @@
+{
+  "tool": "builtin image_gen",
+  "prompt": "Create a realistic premium commercial photograph for VinPrint label printing, wide landscape 3:1 composition, NO WEBSITE UI and NO captions. Close-up of a real human hand delicately peeling one flexible round red paper sticker from a cream release liner sheet containing several identical red circle stickers. The sticker bends slightly as it separates, liner remains intact flat, photograph clearly shows kiss-cut sticker peeling from shared backing rather than cutting loose whole backing. Labels feature simple tasteful gold flat printed VINPRINT and TẾT SUM VẦY typography and tiny apricot blossoms. Elegant natural Vietnamese Tet scene, warm ivory tabletop, soft bright daylight, ruby red #bd0011, restrained champagne gold print, no dark background or neon glare. A very small soft blurred yellow apricot blossom detail at left edge, red cord out of focus. Main peeling hand and round sticker occupy center-right; full circle visible and physically plausible fingers. Real paper texture, no thick metal disc, no rigid plastic, no fake embossing, no exaggerated gold shine. Same polished natural product photography aesthetic as an elegant VinPrint Tet website. Leave space around main sticker for responsive cover crop, absolutely no price, phone, watermark, mockup frame or extra objects. Image is for the photo above a pricing category selector, must read clearly at 500px wide.",
+  "source": "exec-20405967-22cb-4bcb-97b9-64a36bae7fb9.png",
+  "output": "/images/tet-2027/pricing/peel-label.webp",
+  "width": 1200,
+  "height": 400,
+  "bytes": 50224
+}
