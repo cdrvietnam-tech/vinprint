@@ -261,7 +261,8 @@ test("homepage includes JSON-LD structured data", async () => {
   const map = new URL(business.hasMap);
   assert.equal(map.protocol, "https:");
   assert.equal(map.hostname, "www.google.com");
-  assert.ok(map.searchParams.get("query").includes(business.address.streetAddress));
+  // Trỏ thẳng hồ sơ Google Maps đã xác minh (CID), không còn là link tìm theo địa chỉ.
+  assert.match(map.searchParams.get("cid") || "", /^\d{15,20}$/);
   assert.ok(business.sameAs.includes(business.hasMap));
   assert.match(html, /"areaServed"/);
 });
@@ -773,6 +774,8 @@ test("industry and guide pages carry enriched content: comparison table, FAQ sch
     assert.equal((html.match(/<h1[ >]/g) || []).length, 1, path);
     if (path !== "/nganh/my-pham") assert.match(html, /<table/, path);
   }
+});
+
 test("Meta: fanpage and Messenger links, Facebook in LocalBusiness sameAs, no Pixel until an ID is set", async () => {
   const html = await (await render()).text();
   assert.match(html, /href="https:\/\/m\.me\/105514821740093"/);
