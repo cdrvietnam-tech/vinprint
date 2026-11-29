@@ -44,3 +44,11 @@ export function tetDeadlineState(now: number): TetDeadlineState {
   const todayStart = vnMidnight(new Date(now + 7 * 3_600_000).toISOString().slice(0, 10));
   return { phase: "open", daysLeft: Math.round((closed - todayStart) / DAY) };
 }
+
+/** Bài cẩm nang mùa Tết được trỏ từ trang chủ và các trang Tết, để Google tìm thấy và lập chỉ mục. */
+export const TET_GUIDES = [
+  { label: "Tem hộp mứt Tết 2027: đồng bộ nhãn cho cả bộ quà", href: "/blog/tem-hop-mut-tet-2027" },
+  { label: "Đặt tem Tết nhiều mẫu: chia file và số lượng", href: "/blog/chia-file-tem-tet-nhieu-mau" },
+  { label: "Tem Tết cho chai đồ uống lạnh", href: "/blog/tem-tet-chai-do-uong-lanh" },
+  { label: "Giá in tem số lượng ít phụ thuộc gì?", href: "/blog/gia-in-tem-so-luong-it-phu-thuoc-gi" },
+] as const;

@@ -55,7 +55,7 @@ export default function ContentPage({ data, canonicalPath }: ContentPageProps) {
         {photoGuide&&<GuidePhotoShowcase/>}
         {<nav className="vp-guide-toc" aria-label={isGuide?"Mục lục hướng dẫn":"Mục lục nội dung"}><span>{isGuide?"Trong hướng dẫn này":"Nội dung trang"}</span>{data.sections.map((section,index)=><a key={section.heading} href={"#guide-section-"+(index+1)}>{section.heading}</a>)}</nav>}
         <article className="mx-auto max-w-5xl space-y-8 px-4 py-12">
-          {TET_PAGES.some((page)=>page.href===canonicalPath)&&<TetDeadlineBanner/>}
+          {TET_PAGES.some((page)=>page.href===canonicalPath)&&<TetDeadlineBanner guides/>}
           {data.updatedAt && <p className="text-sm text-gray-600">Nội dung: VinPrint · Cập nhật <time dateTime={data.updatedAt}>{data.updatedAt.split("-").reverse().join("/")}</time></p>}
           {data.sections.map((section,index) => (
             <section id={"guide-section-"+(index+1)} key={section.heading} className="rounded-3xl border border-gray-100 bg-white p-6 shadow-sm sm:p-10">

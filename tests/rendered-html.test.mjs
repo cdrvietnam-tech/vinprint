@@ -738,6 +738,7 @@ test("Tết season: deadline strip, round-label calculator, six Tết pages, ret
   assert.match(html, /data-tet-deadline/);
   assert.match(html, /29\/01\/2027 \(22 tháng Chạp\)/);
   assert.match(html, /data-round-calculator/);
+  for (const guide of ["tem-hop-mut-tet-2027", "chia-file-tem-tet-nhieu-mau", "tem-tet-chai-do-uong-lanh"]) assert.match(html, new RegExp(`href="/blog/${guide}"`));
   for (const slug of ["tem-nhan-tet", "tem-banh-mut-tet", "sticker-hop-qua-tet", "tem-qua-tet-doanh-nghiep", "tem-tra-ca-phe-tet", "tem-chai-hu-qua-tet"]) {
     assert.match(html, new RegExp(`href="/nganh/${slug}"`), slug);
     const page = await render(`/nganh/${slug}`);
