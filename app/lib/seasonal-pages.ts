@@ -78,7 +78,7 @@ export const seasonalPages: Record<string, ContentPageData> = {
     faqs: [
       { q: "Có in tem Tết lấy liền trong ngày được không?", a: "Tùy quy cách. Đơn có file sẵn, chất liệu thông dụng và không gia công đặc biệt dễ xử lý nhanh nhất. Hãy nhắn Zalo 0844 998 499 kèm file, kích thước và số lượng để xưởng xác nhận giờ nhận hàng trước khi bạn qua lấy." },
       { q: "Có nhận in tem Tết số lượng ít không?", a: "Có. VinPrint nhận số lượng ít để thử mẫu trước khi đặt nhiều, và có thể gom nhiều mẫu tem trên cùng một khổ in." },
-      { q: "Chưa có file thiết kế tem Tết thì làm thế nào?", a: "Gửi logo, nội dung và phong cách mong muốn qua Zalo. Xưởng hỗ trợ thiết kế và gửi mẫu để bạn duyệt trước khi in; điều kiện hỗ trợ thiết kế được xác nhận khi báo giá." },
+      { q: "Chưa có file thiết kế tem Tết thì làm thế nào?", a: "Gửi logo, nội dung và phong cách mong muốn qua Zalo. Xưởng miễn phí thiết kế cho đơn từ 200.000đ và gửi mẫu để bạn duyệt trước khi in." },
       { q: "Hũ mứt để tủ lạnh nên dùng tem gì?", a: "Nên dùng tem nhựa chống nước thay cho tem giấy, và thử dán trên đúng hũ sau khi làm lạnh để kiểm tra độ bám trước khi in số lượng lớn." },
       { q: "Giá in tem Tết được tính thế nào?", a: "Giá phụ thuộc kích thước, số lượng, chất liệu và kỹ thuật gia công. Bạn có thể xem bảng giá tham khảo trên trang chủ; giá cuối cùng được xác nhận sau khi xưởng kiểm tra file và quy cách." },
     ],
