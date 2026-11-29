@@ -1,4 +1,5 @@
 "use client";
+import HeaderToolsLink from "./HeaderToolsLink";
 
 import {faqStructuredData,safeSchemaJson} from "../../lib/faq-schema";
 import {homeLabelQuote,homeLabelImage,type HomeLabelPick} from "../../lib/home-label-picker";
@@ -114,8 +115,10 @@ export default function Storefront(){
       <header>
         <button id="menu" aria-label={menuOpen?"Đóng danh mục":"Mở danh mục"} aria-expanded={menuOpen} aria-controls="sidebar" onClick={()=>setMenuOpen(v=>!v)}><Icon name="menu"/></button>
         <Link prefetch={false} className="vp-mobile-logo" href="/" aria-label="VinPrint"><Artwork box="18 0 178 77" reference /></Link>
+        <HeaderToolsLink mobile/>
         <div className="peach" aria-hidden="true"><Artwork box="223 0 230 70" reference /></div>
         <nav aria-label="Tiện ích nhanh" className="toplinks">
+          <HeaderToolsLink/>
           <button onClick={()=>openQuote("In tem nhãn")}><Icon name="file"/>Báo giá nhanh</button>
           <button onClick={()=>setModal({kind:"upload"})}><Icon name="upload"/>Gửi file in</button>
           <Link prefetch={false} className="vp-action" href="/mau-tem-moi"><Icon name="image"/>Kho mẫu</Link>

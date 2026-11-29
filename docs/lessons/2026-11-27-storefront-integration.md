@@ -27,3 +27,8 @@
 - Gallery một cột ảnh cao và hàng chip dài làm khách cuộn nhiều; breakpoint topbar của trang chủ chưa áp dụng cho GuideFrame nên 1024px tràn 62px. Đổi hai cột mobile, lọc select, dùng cùng breakpoint header.
 - Chặn bằng scripts/verify-catalog-mobile.cjs: baseline online đỏ, local đạt 6 viewport, kiểm đúng vật liệu/mã ảnh mẫu, kích thước không bắt buộc, số lượng trống, khóa cuộn và đóng ở 390×430. tests/large-format.test.ts kiểm lookup lạ, tìm không dấu, quote context và ảnh; rendered-html giữ liên kết so sánh chất liệu (đã bắt được liên kết bị mất khi viết lại danh mục).
 - Chụp dài cần decode ảnh lazy trước và ẩn lớp header/contact cố định trong bản chụp; không hiểu ảnh trắng do chưa tải là ảnh nguồn hỏng.
+
+
+## 29/11/2026 — header cố định và lối vào công cụ (Issue182)
+- Sticky trước đây chỉ nằm trong media query <=700px nên desktop mất menu khi cuộn. Khi thêm nút phải kiểm breakpoint theo số phần tử, vì selector nth-child có thể ẩn nhầm lối vào mới.
+- Chặn bằng scripts/verify-header-tools.cjs: nút visible đúng một, hit-test không bị che, header top=0 sau scroll, scrollWidth đúng viewport; kiểm trên Storefront và StorefrontFrame ở 4 trang ×7 kích thước. Menu và dialog báo giá vẫn thao tác được. Baseline online đỏ, bản demo đạt28 trường hợp.
