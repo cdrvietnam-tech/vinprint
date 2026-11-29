@@ -156,12 +156,15 @@ export default function Storefront(){
           <div className="vp-section-top"><div><h2 id="pricing-title">{pricing.title}</h2><p>{pricing.subtitle}</p></div><button onClick={()=>openQuote("In tem nhãn theo quy cách")}>{pricing.quoteCtaLabel} →</button></div>
           <p className="vp-notice">{pricing.disclaimer}</p>
           <Link prefetch={false} className="vp-inline-link" href="/blog/gia-in-tem-so-luong-it-phu-thuoc-gi">Giá thay đổi theo kích thước, số mẫu và gia công như thế nào? →</Link>
+          <div className="vp-pricing-options">
           {roundPrices.length>0&&<RoundLabelCalculator prices={roundPrices} onQuote={(product,quantity,note)=>openQuote(product,{quantity,note})}/>}
+          <div className="vp-pricing-reference">
           <div className="vp-price-tabs" role="tablist" aria-label="Chọn bảng giá">{pricing.posters.map((poster,index)=><button key={index} role="tab" id={"price-tab-"+index} aria-controls={"price-panel-"+index} aria-selected={priceTab===index} tabIndex={priceTab===index?0:-1} onClick={()=>setPriceTab(index)} onKeyDown={e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const next=(index+(e.key==="ArrowRight"?1:pricing.posters.length-1))%pricing.posters.length;setPriceTab(next);document.getElementById("price-tab-"+next)?.focus();}}}>{priceTabLabel(poster.title)}</button>)}</div>
           {pricing.posters.map((poster,index)=><article className="vp-price-item vp-price-panel" key={index} role="tabpanel" id={"price-panel-"+index} aria-labelledby={"price-tab-"+index} hidden={priceTab!==index}>
             {pricingPosterAssets[index]&&<button data-pricing-poster className="vp-poster" onClick={()=>setModal({kind:"poster",index})} aria-label={"Xem rõ "+poster.title}><Image unoptimized src={pricingPosterAssets[index].src.replace("/pricing/","/pricing/thumbs/")} alt={poster.title} width={pricingPosterAssets[index].width} height={pricingPosterAssets[index].height} loading="lazy"/><span>Xem rõ bảng giá</span></button>}
             <div className="vp-price-body"><h3>{poster.title}</h3><p>{poster.note}</p><div className="vp-price-text"><h4>Giá và điều kiện</h4><ul>{poster.details.map((line,i)=><li key={i}>{line}</li>)}</ul></div><button className="vp-price-quote" onClick={()=>openQuote(priceTabLabel(poster.title)+" (theo bảng giá)")}>Báo giá theo bảng này →</button></div>
           </article>)}
+          </div></div>
           <ul className="vp-benefit-list">{pricing.benefits.map((text,i)=><li key={i}>✓ {text}</li>)}</ul>
         </section>
 
