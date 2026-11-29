@@ -1,5 +1,6 @@
 "use client";
 import HeaderToolsLink from "./HeaderToolsLink";
+import "./audit-polish.css";
 import Link from "next/link";
 import {useEffect,useState,type ReactNode} from "react";
 import {Home,Tag,Sticker,Droplets,BadgeCheck,FileText,Gift,Image as ImageIcon,Upload,HelpCircle,ShoppingBag,Phone,Package,Headphones,Menu,BookOpen,Layers,Sparkles,type LucideIcon} from "lucide-react";

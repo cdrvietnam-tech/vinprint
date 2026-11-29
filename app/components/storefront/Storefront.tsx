@@ -1,5 +1,6 @@
 "use client";
 import HeaderToolsLink from "./HeaderToolsLink";
+import "./audit-polish.css";
 
 import {faqStructuredData,safeSchemaJson} from "../../lib/faq-schema";
 import {homeLabelQuote,homeLabelImage,type HomeLabelPick} from "../../lib/home-label-picker";
@@ -152,7 +153,7 @@ export default function Storefront(){
 
         <div className="vp-home-service-strip" aria-label="Dịch vụ VinPrint">{[{icon:"headset",title:"Tư vấn chất liệu",detail:"Gợi ý đúng nhu cầu sử dụng"},{icon:"image",title:"Duyệt mẫu trước in",detail:"Xác nhận nội dung và quy cách"},{icon:"grid",title:"Linh hoạt số lượng",detail:"Trao đổi theo từng mẫu in"},{icon:"box",title:"Giao hàng toàn quốc",detail:"Xác nhận lịch và vận chuyển"}].map(item=><div key={item.title}><Icon name={item.icon}/><div><strong>{item.title}</strong><span>{item.detail}</span></div></div>)}</div>
 
-        <TetDeadlineBanner guides compact/>
+        <TetDeadlineBanner guides compact countdown={content.seasonalThemes.activeId==="tet"}/>
         <section id="san-pham-tet" aria-labelledby="product-title">
           <span className="vp-picker-anchor" id="mau-thuc-te" aria-hidden="true"/>
           <div className="vp-home-products-heading"><h2 id="product-title">{filter==="print"?"Ấn phẩm quảng cáo":"Chọn mẫu tem phù hợp"}</h2><nav aria-label="Lọc sản phẩm">{([{id:"all",label:"Mẫu & chất liệu"},{id:"print",label:"Quảng cáo"}] as const).map(item=><button key={item.id} aria-pressed={item.id==="all"?filter!=="print":filter==="print"} onClick={()=>chooseFilter(item.id)}>{item.label}</button>)}</nav><Link href="/san-pham">Xem tất cả →</Link></div>

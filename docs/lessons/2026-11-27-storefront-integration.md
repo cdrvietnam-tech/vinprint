@@ -38,3 +38,9 @@
 - Thêm ảnh và vẫn giữ toàn bộ panel giá mở khiến khối vượt1000px, không đạt chuẩn850px desktop. Đặt chi tiết trong details mở khi chọn nhóm theo demo, giữ nguyên dữ liệu giá, điều kiện và href ảnh gốc; giảm khoảng cách thay vì nới chuẩn test.
 - Chặn bằng verify-pricing-process.cjs và verify-home-layout.cjs: lưới2×2, timeline dọc/ngang, giữ nội dung quản trị, ảnhlazy tải được, mở đúng bảng gốc/CTA; đủ6vật liệu gửi đúng giá và context; cuối cùng desktop845/827px và7viewport không tràn ngang.
 - Khi bỏ thumbnail phải đổi assertionalt sang href và tên truy cập liên kết; không gắn alt sai lên anchor để chiều test cũ, không bỏ kiểm giá/điều kiện của4bảng.
+
+
+## 29/11/2026 — rà tổng thể và đồng hồ Tết (Issue184–185)
+- Nút banner dùng chiều rộng/cỡ chữcqw nên ở1024px chỉ24pxcao; khi tăng min-height mà giữaspect-ratio tự động, browser đẩy cả banner rộng1358px. Dùng chiều rộng100% +aspect-ratio:auto +chiều cao hữu hạn, nútwidthauto/nowrap/min44; xem ảnh để bắt đường tiếp nền trước khi chốt số đo.
+- Công cụ mobile kéo ngang11nút làm các mục ở xa khó tìm; đổi select có nhóm, giữ sidebar desktop và thêm đường đặtin ngay kết quả. verify-final-review.cjs baseline đỏ, sau đạt8viewport và tải fileWebPthật320×240; metadatafile là bằng chứng, naturalWidth có thể bịsrcset điều chỉnh mậtđộ.
+- Đồng hồ thêm vào đẩy kho mẫu quá1000px tại360; thu gọn mô tả lợi ích lặp thay vì nới chuẩn. verify-tet-countdown.cjs kiểm cùng mốc#san-pham-tet với verifiergốc (không nhầm vịtrí lưới con), cuối955/927/917px. Một nhịp giờ cho lịch hạnin và đồnghồ, không dùng bộ đếm hạnin thay đếmTết; tests/tet-countdown.test.ts khóa00:00+07,giao thừa,hếtmùa,1mscuối.
