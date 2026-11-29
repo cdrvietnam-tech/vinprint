@@ -1,0 +1,42 @@
+{
+  "tool": "builtin imagegen, generation with style reference",
+  "reference": "/images/tet-2027/crops/hero.webp",
+  "assets": [
+    {
+      "id": "banner",
+      "file": "exec-b2f3f934-f460-4eba-b50b-17008aa04578.png",
+      "prompt": "Premium realistic commercial photograph for Vietnamese print studio VINPRINT, square composition. Use attached VinPrint homepage Tet banner as STYLE REFERENCE only: balanced ruby red, soft gold printed details, small yellow apricot blossoms, warm ivory interior, soft fresh morning daylight. Elegant and cheerful Tet atmosphere without neon oversaturation, no brown cast or harsh glare. Physical print material must look believable, flat ink, correct supports and proportions, no CGI bevels or fantasy metal letters. Product is clear and fills most frame, subtle background blur, high-end natural product photography. Only short readable printed wording VINPRINT and TẾT SUM VẦY or CHÚC MỪNG NĂM MỚI, no printing prices, discounts, contact information or watermarks. No website UI, no collage. SUBJECT: a real large HORIZONTAL FLEXIBLE VINYL ADVERTISING BANNER, landscape aspect about 2.5:1, hung taut with metal eyelets and cords on a simple black display frame in a bright Vietnamese shop entrance. Show the full banner, its reinforced edge and small metal eyelets, naturally flexible vinyl not a rigid board. Ruby red printed backdrop with refined gold Vietnamese lettering CHÚC MỪNG NĂM MỚI, small VINPRINT wordmark, restrained apricot blossoms. Camera three-quarter view, enough surrounding neutral cream wall and light floor to understand scale. One softly blurred small peach blossom vase far to side. No people, no standee, no paper business cards.",
+      "src": "/images/large-format-tet/banner.webp",
+      "bytes": 59072,
+      "width": 900,
+      "height": 600
+    },
+    {
+      "id": "standee",
+      "file": "exec-bbf947d9-faf6-4ee3-af63-1ae1a0cf43cf.png",
+      "prompt": "Premium realistic commercial photograph for Vietnamese print studio VINPRINT, square composition. Use attached VinPrint homepage Tet banner as STYLE REFERENCE only: balanced ruby red, soft gold printed details, small yellow apricot blossoms, warm ivory interior, soft fresh morning daylight. Elegant and cheerful Tet atmosphere without neon oversaturation, no brown cast or harsh glare. Physical print material must look believable, flat ink, correct supports and proportions, no CGI bevels or fantasy metal letters. Product is clear and fills most frame, subtle background blur, high-end natural product photography. Only short readable printed wording VINPRINT and TẾT SUM VẦY or CHÚC MỪNG NĂM MỚI, no printing prices, discounts, contact information or watermarks. No website UI, no collage. SUBJECT: a single full-height ROLL-UP STANDEE at a refined Vietnamese shop entrance, tall vertical rectangular printed sheet held on a real silver aluminum retractable base with two stabilizing feet. Show entire standee including top rail, straight taut vertical sheet and base, realistic construction, no distortion. The printed design has VINPRINT upper third and TẾT SUM VẦY in the center with restrained gold line art, ruby red with yellow apricot blossom branches, a small tasteful cream information panel near bottom with simple icons but no fake text. Camera straight-on at a subtle angle, soft natural shadows on a pale floor, a small Tet blossom vase softly blurred well to side. Product occupies 85 percent of image height; square overall photograph with neutral ivory breathing space, not a paper poster stuck to wall, no people.",
+      "src": "/images/large-format-tet/standee.webp",
+      "bytes": 68444,
+      "width": 900,
+      "height": 900
+    },
+    {
+      "id": "menu-formex",
+      "file": "exec-e9c0da11-a901-405b-b6f2-c35e8ea2ed10.png",
+      "prompt": "Premium realistic commercial photograph for Vietnamese print studio VINPRINT, square composition. Use attached VinPrint homepage Tet banner as STYLE REFERENCE only: balanced ruby red, soft gold printed details, small yellow apricot blossoms, warm ivory interior, soft fresh morning daylight. Elegant and cheerful Tet atmosphere without neon oversaturation, no brown cast or harsh glare. Physical print material must look believable, flat ink, correct supports and proportions, no CGI bevels or fantasy metal letters. Product is clear and fills most frame, subtle background blur, high-end natural product photography. Only short readable printed wording VINPRINT and TẾT SUM VẦY or CHÚC MỪNG NĂM MỚI, no printing prices, discounts, contact information or watermarks. No website UI, no collage. SUBJECT: a real RIGID FOAM PVC MENU BOARD (Vietnamese menu formex), approximately A3 portrait format, held naturally by one hand at the lower right edge. The board is slightly tilted so its straight slim WHITE FOAM CORE edge is visible, several millimeters thick, smooth flat printed face, rounded corners. NOT a folded booklet, not a flexible paper sheet, no metal plaque. Ruby-red menu layout with gold heading THỰC ĐƠN TẾT and small VINPRINT wordmark, three clean sections headed CÀ PHÊ, TRÀ, NƯỚC ÉP with a small appetizing drink photograph beside each section, fine gold divider lines and subtle apricot blossom corners. No prices, no illegible filler paragraphs. Light oak cafe counter and blurred Tet apricot vase behind, soft natural morning light, natural skin and correct hand anatomy. Product fills 75 percent of square frame, clearly demonstrate a sturdy flat printed menu board with real white PVC foam edge.",
+      "src": "/images/large-format-tet/menu-formex.webp",
+      "bytes": 87316,
+      "width": 900,
+      "height": 900
+    },
+    {
+      "id": "hashtag",
+      "file": "exec-1e54dab7-6bf3-4a5f-869f-9f341a090f32.png",
+      "prompt": "Premium realistic commercial photograph for Vietnamese print studio VINPRINT, square composition. Use attached VinPrint homepage Tet banner as STYLE REFERENCE only: balanced ruby red, soft gold printed details, small yellow apricot blossoms, warm ivory interior, soft fresh morning daylight. Elegant and cheerful Tet atmosphere without neon oversaturation, no brown cast or harsh glare. Physical print material must look believable, flat ink, correct supports and proportions, no CGI bevels or fantasy metal letters. Product is clear and fills most frame, subtle background blur, high-end natural product photography. Only short readable printed wording VINPRINT and TẾT SUM VẦY or CHÚC MỪNG NĂM MỚI, no printing prices, discounts, contact information or watermarks. No website UI, no collage. SUBJECT: realistic Vietnamese HANDHELD HASHTAG PHOTO PROPS made from flat printed foam PVC, die-cut with white edges and an integrated short handle. A natural hand holds one cheerful connected horizontal red-and-gold prop reading '#TẾT SUM VẦY', outlined by a narrow white die-cut border; the short white foam handle is visible below and held naturally. Two other matching flat props lie on a pale wood table, one reading VINPRINT and the other CHÚC MỪNG NĂM MỚI. Lettering is printed flat on a continuous shaped board, not individual floating letters or metal sculptures. Visible thin white foam core edge and realistic hand scale. Small yellow apricot blossom drawings integrated into the printed design, softly blurred Tet tea corner behind. Close-up square product photography; main handheld prop occupies 70 percent frame width, all wording readable, physically plausible fingers, no wedding decorations or glitter.",
+      "src": "/images/large-format-tet/hashtag.webp",
+      "bytes": 102764,
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

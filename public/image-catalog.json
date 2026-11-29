@@ -1035,6 +1035,66 @@
       ]
     },
     {
+      "path": "/images/large-format-tet/banner.webp",
+      "title": "Banner",
+      "category": "large-format",
+      "categoryLabel": "In khổ lớn · Minh họa AI",
+      "width": 900,
+      "height": 600,
+      "bytes": 59072,
+      "usages": [
+        {
+          "href": "/in-kho-lon",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/large-format-tet/hashtag.webp",
+      "title": "Hashtag",
+      "category": "large-format",
+      "categoryLabel": "In khổ lớn · Minh họa AI",
+      "width": 900,
+      "height": 900,
+      "bytes": 102764,
+      "usages": [
+        {
+          "href": "/in-kho-lon",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/large-format-tet/menu-formex.webp",
+      "title": "Menu Formex",
+      "category": "large-format",
+      "categoryLabel": "In khổ lớn · Minh họa AI",
+      "width": 900,
+      "height": 900,
+      "bytes": 87316,
+      "usages": [
+        {
+          "href": "/in-kho-lon",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/large-format-tet/standee.webp",
+      "title": "Standee",
+      "category": "large-format",
+      "categoryLabel": "In khổ lớn · Minh họa AI",
+      "width": 900,
+      "height": 900,
+      "bytes": 68444,
+      "usages": [
+        {
+          "href": "/in-kho-lon",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/materials-flatlay.webp",
       "title": "Materials Flatlay",
       "category": "products",

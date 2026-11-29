@@ -93,6 +93,7 @@ export default function Storefront(){
         {navFilter("Tem nhãn chống nước","roll","water")}
         {navFilter("Tem bạc, tem ánh kim","badge","metal")}
         {navFilter("Ấn phẩm quảng cáo","file","print")}
+        {navLink("In khổ lớn & sự kiện","box","/in-kho-lon")}
         {navFilter("Tem dán hộp & túi giấy","gift","pack")}
         {navLink("Kho mẫu tham khảo","image","/mau-tem-moi")}
         <p>Công cụ và tiện ích</p>

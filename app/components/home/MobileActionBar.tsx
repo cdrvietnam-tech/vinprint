@@ -13,6 +13,7 @@ export default function MobileActionBar() {
   const pathname = usePathname();
   const zaloUrl = contact.zaloUrl;
   if (pathname?.startsWith("/admin")) return null;
+  const isLarge=pathname?.startsWith("/in-kho-lon");
   const phoneHref = `tel:${contact.phone}`;
   return (
     <nav
@@ -30,13 +31,13 @@ export default function MobileActionBar() {
           Gọi ngay
         </a>
         <Link
-          href="/#bang-gia"
-          aria-label="Xem giá in tham khảo"
-          onClick={() => trackEvent("view_pricing", { position: "mobile_bar" })}
+          href={isLarge?"#quy-cach-in":"/#bang-gia"}
+          aria-label={isLarge?"Xem quy cách in khổ lớn":"Xem giá in tham khảo"}
+          onClick={() => {if(!isLarge)trackEvent("view_pricing", { position: "mobile_bar" });}}
           className="flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl text-indigo-700 font-bold text-xs hover:bg-indigo-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600"
         >
           <Tag className="w-5 h-5" aria-hidden="true" />
-          Giá in
+          {isLarge?"Quy cách":"Giá in"}
         </Link>
         <a
           href={zaloUrl}
