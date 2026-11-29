@@ -1,0 +1,116 @@
+[
+  {
+    "width": 360,
+    "catalog": {
+      "scroll": 360,
+      "height": 4214,
+      "firstY": 566.6875
+    },
+    "gallery": {
+      "scroll": 360,
+      "height": 2736,
+      "firstY": 530.109375
+    },
+    "labelQuoteOptional": true,
+    "menuQuoteCorrect": true,
+    "sampleMaterialCorrect": true,
+    "hashtagSampleCorrect": true,
+    "standeeCorrect": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "catalog": {
+      "scroll": 390,
+      "height": 4295,
+      "firstY": 566.6875
+    },
+    "gallery": {
+      "scroll": 390,
+      "height": 2783,
+      "firstY": 530.109375
+    },
+    "labelQuoteOptional": true,
+    "menuQuoteCorrect": true,
+    "sampleMaterialCorrect": true,
+    "hashtagSampleCorrect": true,
+    "standeeCorrect": true,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "catalog": {
+      "scroll": 430,
+      "height": 4404,
+      "firstY": 566.6875
+    },
+    "gallery": {
+      "scroll": 430,
+      "height": 2828,
+      "firstY": 530.109375
+    },
+    "labelQuoteOptional": true,
+    "menuQuoteCorrect": true,
+    "sampleMaterialCorrect": true,
+    "hashtagSampleCorrect": true,
+    "standeeCorrect": true,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "catalog": {
+      "scroll": 768,
+      "height": 4796,
+      "firstY": 573.953125
+    },
+    "gallery": {
+      "scroll": 768,
+      "height": 4028,
+      "firstY": 666.328125
+    },
+    "labelQuoteOptional": true,
+    "menuQuoteCorrect": true,
+    "sampleMaterialCorrect": true,
+    "hashtagSampleCorrect": true,
+    "standeeCorrect": true,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "catalog": {
+      "scroll": 1024,
+      "height": 4335,
+      "firstY": 548.765625
+    },
+    "gallery": {
+      "scroll": 1024,
+      "height": 2824,
+      "firstY": 637.828125
+    },
+    "labelQuoteOptional": true,
+    "menuQuoteCorrect": true,
+    "sampleMaterialCorrect": true,
+    "hashtagSampleCorrect": true,
+    "standeeCorrect": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "catalog": {
+      "scroll": 1440,
+      "height": 3205,
+      "firstY": 553.96875
+    },
+    "gallery": {
+      "scroll": 1440,
+      "height": 2663,
+      "firstY": 585.828125
+    },
+    "labelQuoteOptional": true,
+    "menuQuoteCorrect": true,
+    "sampleMaterialCorrect": true,
+    "hashtagSampleCorrect": true,
+    "standeeCorrect": true,
+    "errors": []
+  }
+]

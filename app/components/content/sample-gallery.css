@@ -47,3 +47,25 @@
  .vinprint-storefront .vp-samples-home .vp-samples-note p{display:none}
 }
 .vp-sample-dialog-copy .vp-quote-form{margin-top:4px}
+
+.vinprint-storefront .vp-library-controls{display:flex;align-items:flex-end;gap:12px;margin:12px 0}
+.vinprint-storefront .vp-sample-search{display:block;width:min(100%,420px)}
+.vinprint-storefront .vp-sample-search input{min-height:44px;width:100%;min-width:0;border:1px solid #e8c9bc;background:#fff;border-radius:10px;padding:9px 12px;font-size:16px;color:var(--ink)}
+.vinprint-storefront .vp-sample-mobile-filter{display:none}
+@media(max-width:600px){
+ .vinprint-storefront .vp-samples-page .vp-sample-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}
+ .vinprint-storefront .vp-samples-page .vp-sample-visual{height:auto;aspect-ratio:1;padding:7px}
+ .vinprint-storefront .vp-samples-page .vp-sample-copy{padding:10px}
+ .vinprint-storefront .vp-samples-page .vp-sample-copy h3{font-size:14px;line-height:1.45;min-height:41px;letter-spacing:0}
+ .vinprint-storefront .vp-samples-page .vp-sample-copy>p{display:none}
+ .vinprint-storefront .vp-samples-page .vp-sample-meta{flex-wrap:wrap;font-size:9px;gap:3px 6px;overflow-wrap:anywhere}
+ .vinprint-storefront .vp-samples-page .vp-sample-select{font-size:11px;min-height:44px;padding-top:8px;line-height:1.5}
+ .vinprint-storefront .vp-samples-page .vp-sample-zoom{font-size:9px;padding:5px 7px;bottom:7px;gap:3px}
+ .vinprint-storefront .vp-samples-page .vp-sample-zoom svg{width:14px;height:14px;max-width:14px;max-height:14px;flex-basis:14px}
+ .vinprint-storefront .vp-samples-page .vp-sample-filters{display:none}
+ .vinprint-storefront .vp-samples-page .vp-library-controls{display:grid;grid-template-columns:1fr;gap:10px}
+ .vinprint-storefront .vp-sample-search{width:100%}
+ .vinprint-storefront .vp-sample-mobile-filter{display:grid;gap:5px;font-size:12px;color:#79666f}
+ .vinprint-storefront .vp-sample-mobile-filter select{width:100%;min-width:0;min-height:44px;padding:9px 12px;font-size:16px;background:#fff;border:1px solid #e8c9bc;border-radius:10px;color:var(--ink)}
+ .vinprint-storefront .vp-samples-page .vp-samples-heading p{display:none}
+}

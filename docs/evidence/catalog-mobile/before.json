@@ -1,0 +1,34 @@
+[
+  {
+    "path": "/san-pham",
+    "width": 390,
+    "scroll": 390,
+    "height": 3055,
+    "cards": 10,
+    "firstY": 662.78125
+  },
+  {
+    "path": "/mau-tem-moi",
+    "width": 390,
+    "scroll": 390,
+    "height": 6489,
+    "cards": 9,
+    "firstY": 594.171875
+  },
+  {
+    "path": "/san-pham",
+    "width": 1024,
+    "scroll": 1086,
+    "height": 2517,
+    "cards": 10,
+    "firstY": 498.953125
+  },
+  {
+    "path": "/mau-tem-moi",
+    "width": 1024,
+    "scroll": 1086,
+    "height": 2733,
+    "cards": 9,
+    "firstY": 546.328125
+  }
+]

@@ -20,3 +20,10 @@
 - Nền đen quanh hologram do .vp-sample-feature .vp-sample-visual có màu riêng #1b2023, ảnh gốc đã có nền ngà. Bỏ nền riêng, thống nhất #fff5ed và assert computed background của toàn bộ thẻ mẫu trong browser verifier.
 - Tính giá trước đây chỉ theo kích thước, không phân biệt vật liệu. Khi thêm lựa chọn không được lấy giá giấy nhân hệ số cho vật liệu khác. Chỉ giấy hiển thị giá; lựa chọn khác gửi báo giá theo file.
 - Chặn bằng tests/round-label-materials.test.ts và scripts/verify-home-layout.cjs: giá khác vật liệu là null, không có số giá giấy trong ghi chú, chọn chất liệu đi đúng vào form, đổi lại giấy khôi phục giá. 105 unit và browser 7 viewport đạt.
+
+
+## 29/11/2026 — danh mục và kho mẫu mobile (Issue181)
+- Form sản phẩm cũ vẫn dùng luồng bắt buộc kích thước và mặc định 500, khác form chọn mẫu mới; trạng thái vật liệu không gắn rõ với dịch vụ. Dùng chung QuoteRequestDialog/QuoteRequestForm, truyền product/material/sample theo dữ liệu thẻ, để trống số lượng.
+- Gallery một cột ảnh cao và hàng chip dài làm khách cuộn nhiều; breakpoint topbar của trang chủ chưa áp dụng cho GuideFrame nên 1024px tràn 62px. Đổi hai cột mobile, lọc select, dùng cùng breakpoint header.
+- Chặn bằng scripts/verify-catalog-mobile.cjs: baseline online đỏ, local đạt 6 viewport, kiểm đúng vật liệu/mã ảnh mẫu, kích thước không bắt buộc, số lượng trống, khóa cuộn và đóng ở 390×430. tests/large-format.test.ts kiểm lookup lạ, tìm không dấu, quote context và ảnh; rendered-html giữ liên kết so sánh chất liệu (đã bắt được liên kết bị mất khi viết lại danh mục).
+- Chụp dài cần decode ảnh lazy trước và ẩn lớp header/contact cố định trong bản chụp; không hiểu ảnh trắng do chưa tải là ảnh nguồn hỏng.

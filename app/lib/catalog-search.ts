@@ -1,0 +1,2 @@
+export function normalizeCatalogText(value:string){return value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").trim();}
+export function matchesCatalogText(text:string,query:string){const haystack=normalizeCatalogText(text),compact=haystack.replace(/[\s-]+/g,"");return normalizeCatalogText(query).split(/\s+/).filter(Boolean).every(word=>haystack.includes(word)||compact.includes(word.replace(/-/g,"")));}

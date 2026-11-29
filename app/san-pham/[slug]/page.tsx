@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import {catalogProductImage} from "../../lib/catalog-order";
 import ProductDetail from "../../components/storefront/ProductDetail";
 import { productBySlug, products } from "../../lib/products";
 import { productGuides } from "../../lib/product-guides";
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
       title: `${product.name} | VinPrint`,
       description: product.description,
       url: `/san-pham/${product.slug}`,
-      images: [{ url: product.image, alt: product.name }],
+      images: [{ url: catalogProductImage(product,true), alt: product.name }],
     },
   };
 }
@@ -55,7 +56,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
     "@type": product.price ? "Product" : "Service",
     name: product.name,
     description: product.description,
-    image: new URL(product.image, "https://vinprint.vn").href,
+    image: new URL(catalogProductImage(product,true), "https://vinprint.vn").href,
     brand: { "@type": "Brand", name: "VinPrint" },
     category: "Tem nhãn in theo yêu cầu",
     url: `https://vinprint.vn/san-pham/${product.slug}`,

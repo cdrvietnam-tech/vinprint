@@ -3,16 +3,16 @@ import Link from "next/link";
 import Image from "next/image";
 import GuideFrame from "../components/storefront/GuideFrame";
 import "./gallery.css";
-import ManagedSampleGallery from "../components/content/ManagedSampleGallery";
+import SampleLibraryHub from "../components/content/SampleLibraryHub";
 import { facebookPosts } from "../lib/facebook-posts";
 
 export const metadata: Metadata = {
-  title: "Mẫu tem tham khảo theo ứng dụng",
-  description: "Chọn mẫu tem cho chai lọ, bao bì thực phẩm, quà tặng và sticker. Xem ảnh lớn, lưu mã mẫu và gửi quy cách để VinPrint tư vấn.",
+  title: "Kho mẫu tem nhãn & ấn phẩm khổ lớn",
+  description: "Kho mẫu VinPrint: tem nhãn, banner, standee, menu formex và hashtag cầm tay. Tìm mẫu, chọn chất liệu và gửi yêu cầu báo giá theo quy cách.",
   alternates: { canonical: "/mau-tem-moi" },
   openGraph: {
-    title: "Mẫu tem tham khảo theo ứng dụng | VinPrint",
-    description: "Xem mẫu theo chai lọ, bao bì thực phẩm và nhãn thương hiệu; chọn mẫu để trao đổi theo sản phẩm của bạn.",
+    title: "Kho mẫu tem nhãn & ấn phẩm khổ lớn | VinPrint",
+    description: "Chọn mẫu tem, banner, standee, menu formex và hashtag cầm tay; gửi mẫu kèm yêu cầu báo giá theo quy cách.",
     url: "/mau-tem-moi",
     images: [{ url: "/images/hero-products.webp", alt: "Mẫu tem mới từ VinPrint" }],
   },
@@ -22,19 +22,19 @@ function formatDate(value: string) {
   return new Intl.DateTimeFormat("vi-VN", { dateStyle: "long", timeZone: "Asia/Ho_Chi_Minh" }).format(new Date(value));
 }
 
-export default async function LatestLabelsPage({searchParams}:{searchParams:Promise<{nhom?:string}>}) {
-  const {nhom}=await searchParams;
+export default async function LatestLabelsPage({searchParams}:{searchParams:Promise<{nhom?:string;loai?:string}>}) {
+  const {nhom,loai}=await searchParams;
   return (
-    <GuideFrame activePath="/mau-tem-moi">
+    <GuideFrame activePath="/mau-tem-moi" quoteName="Tư vấn mẫu in">
       <main id="main-content" tabIndex={-1} className="vp-guide-content vp-latest-gallery">
         <section className="mx-auto max-w-[1180px] px-4 py-14 sm:py-20">
-          <nav className="vp-sample-breadcrumb" aria-label="Đường dẫn"><Link href="/">Trang chủ</Link><span>/</span><span aria-current="page">Mẫu tem tham khảo</span></nav>
-          <h1 className="max-w-3xl text-4xl font-black tracking-tight sm:text-5xl">Mẫu tem tham khảo</h1>
+          <nav className="vp-sample-breadcrumb" aria-label="Đường dẫn"><Link href="/">Trang chủ</Link><span>/</span><span aria-current="page">Kho mẫu</span></nav>
+          <h1 className="max-w-3xl text-4xl font-black tracking-tight sm:text-5xl">Kho mẫu VinPrint</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-gray-700">
-            Tìm ý tưởng cho chai lọ, bao bì thực phẩm và nhãn thương hiệu. Chọn mẫu bạn thích, xem rõ ảnh và trao đổi theo sản phẩm của mình.
+            Chọn mẫu tem hoặc ấn phẩm trưng bày. Xem ảnh lớn, lưu mẫu và nhận báo giá theo nhu cầu.
           </p>
 
-          <ManagedSampleGallery initialGroup={nhom}/>
+          <SampleLibraryHub initialGroup={nhom} initialKind={loai}/>
           {facebookPosts.length ? (
             <details className="vp-facebook-samples"><summary>Xem thêm từ fanpage VinPrint ({facebookPosts.length} bài)</summary><div className="vp-facebook-sample-grid">
               {facebookPosts.map((post) => (

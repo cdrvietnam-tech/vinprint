@@ -755,3 +755,10 @@ test("Tết season: deadline strip, round-label calculator, six Tết pages, ret
   const retired = await render("/shop/page/2/");
   assert.equal(retired.status, 410);
 });
+
+test("large format service routes expose real content and Service schema without invented offers",async()=>{
+ for(const slug of ["banner-bang-ron","standee","menu-formex","hashtag-cam-tay"]){
+  const response=await render("/in-kho-lon/"+slug);assert.equal(response.status,200);const html=await response.text();assert.match(html,new RegExp('https://vinprint.vn/in-kho-lon/'+slug));assert.match(html,/Chuẩn bị yêu cầu để báo đúng giá/);assert.match(html,/Báo giá theo quy cách/);const schemas=[...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));const schema=schemas.find(s=>s["@type"]==="Service");assert.ok(schema);assert.equal(schema.offers,undefined);
+ }
+ assert.equal((await render("/in-kho-lon/khong-co")).status,404);
+});

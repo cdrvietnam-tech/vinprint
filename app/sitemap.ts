@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { products } from "./lib/products";
+import {LARGE_FORMAT_SERVICES} from "./lib/large-format";
 import { companyPages, guidePages, industryPages } from "./lib/content-pages";
 import { blogCategories, blogPosts } from "./lib/blog-posts";
 import { facebookPosts } from "./lib/facebook-posts";
@@ -32,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {url:`${baseUrl}/cong-cu-mien-phi`,lastModified:new Date("2026-11-27T00:00:00+07:00"),changeFrequency:"monthly",priority:0.7},
+    ...["/in-kho-lon",...LARGE_FORMAT_SERVICES.map(s=>"/in-kho-lon/"+s.slug)].map(route=>({url:baseUrl+route,lastModified:new Date("2026-11-29T00:00:00+07:00"),changeFrequency:"monthly" as const,priority:.75})),
     ...products.map((product) => ({
       url: `${baseUrl}/san-pham/${product.slug}`,
       lastModified: productOrderContext[product.slug] ? new Date(`${productOrderUpdatedAt}T00:00:00+07:00`) : lastModified,

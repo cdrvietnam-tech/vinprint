@@ -3,8 +3,8 @@ import ProductCatalog from "../components/storefront/ProductCatalog";
 import { products } from "../lib/products";
 
 export const metadata: Metadata = {
-  title: "Các loại tem nhãn | Chất liệu, mẫu và giá tham khảo",
-  description: "Danh mục tem nhãn VinPrint: tem giấy, tem nhựa chống nước, tem trong, tem ánh kim, UV DTF và sticker. Xem trang riêng, quy cách và giá tham khảo từng loại.",
+  title: "Tem nhãn & in khổ lớn | Mẫu, quy cách và báo giá",
+  description: "Sản phẩm VinPrint: tem giấy, tem nhựa, UV DTF và in khổ lớn gồm banner, standee, menu formex, hashtag cầm tay. Chọn mẫu và gửi yêu cầu báo giá.",
   alternates: { canonical: "/san-pham" },
   openGraph: {
     title: "Tất cả sản phẩm in ấn | VinPrint",
