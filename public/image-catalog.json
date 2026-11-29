@@ -2101,6 +2101,66 @@
       ]
     },
     {
+      "path": "/images/tet-2027/materials/clear.webp",
+      "title": "Clear",
+      "category": "products",
+      "categoryLabel": "Ảnh sản phẩm · Minh họa AI",
+      "width": 750,
+      "height": 750,
+      "bytes": 51260,
+      "usages": [
+        {
+          "href": "/#san-pham-tet",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/materials/metal.webp",
+      "title": "Metal",
+      "category": "products",
+      "categoryLabel": "Ảnh sản phẩm · Minh họa AI",
+      "width": 750,
+      "height": 750,
+      "bytes": 62976,
+      "usages": [
+        {
+          "href": "/#san-pham-tet",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/materials/paper.webp",
+      "title": "Paper",
+      "category": "products",
+      "categoryLabel": "Ảnh sản phẩm · Minh họa AI",
+      "width": 750,
+      "height": 750,
+      "bytes": 82360,
+      "usages": [
+        {
+          "href": "/#san-pham-tet",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/tet-2027/materials/plastic.webp",
+      "title": "Plastic",
+      "category": "products",
+      "categoryLabel": "Ảnh sản phẩm · Minh họa AI",
+      "width": 750,
+      "height": 750,
+      "bytes": 61556,
+      "usages": [
+        {
+          "href": "/#san-pham-tet",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/tet-2027/products/sticker-trang-tri.webp",
       "title": "Sticker Trang Tri",
       "category": "products",

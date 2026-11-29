@@ -22,3 +22,8 @@ Dùng đúng nội dung API công khai online để render bản sửa. Đạt 3
 ## Xuất bản và hoàn tác
 
 Chưa merge/xuất bản. Main tự deploy sau merge; cần owner approval gắn exact head PR. Hoàn tác bằng revert commit sửa bố cục qua PR; không phải đổi dữ liệu/theme hay secrets.
+
+
+## Bổ sung theo chủ duyệt giao việc sau bản sửa ban đầu
+
+Chọn chất liệu tính giá, mẫu hot, nền hologram, typography sidebar và 4 ảnh vật liệu theme Tết được mô tả trong [home-materials-review.md](home-materials-review.md). Kiểm thử cuối 105 unit, 47 HTML; số đo/ảnh cập nhật ở docs/evidence/home-materials. Bảng giá desktop sau bổ sung chọn chất liệu: 765–782px (vẫn dưới ngưỡng hồi quy 850px). Duyệt cũ không áp dụng cho head mới.

@@ -1,0 +1,31 @@
+{
+  "tool": "builtin imagegen; generate from homepage hero style reference",
+  "reference": "/images/tet-2027/crops/hero.webp",
+  "direction": "Ảnh vật liệu cận cảnh thực tế, đỏ ruby, vàng, hoa mai nhỏ, nền ngà/gỗ sáng; ánh sáng ban mai tự nhiên, không chói hay hiệu ứng kim loại 3D. Giữ rõ tính chất từng vật liệu, chỉ chữ VINPRINT và TẾT SUM VẦY. Minh họa AI.",
+  "assets": [
+    {
+      "src": "/images/tet-2027/materials/paper.webp",
+      "original": "exec-ad63e19d-7972-44be-9384-995e21d1dcbf.png",
+      "subject": "Tem giấy bóc từ tờ đế, dán hộp quà ngà",
+      "bytes": 82360
+    },
+    {
+      "src": "/images/tet-2027/materials/plastic.webp",
+      "original": "exec-638fe5d4-ebb9-42df-ae77-a639110217ba.png",
+      "subject": "Chai trà lạnh, nhãn nhựa có giọt nước",
+      "bytes": 61556
+    },
+    {
+      "src": "/images/tet-2027/materials/clear.webp",
+      "original": "exec-90b9648c-1a31-48c5-ae63-a2560402c809.png",
+      "subject": "Hũ mật ong và màng tem trong cầm trên tay",
+      "bytes": 51260
+    },
+    {
+      "src": "/images/tet-2027/materials/metal.webp",
+      "original": "exec-42d90574-5c6c-44d6-8751-11471b3b0ee8.png",
+      "subject": "Tem vàng kim mỏng trên hộp quà đỏ",
+      "bytes": 62976
+    }
+  ]
+}

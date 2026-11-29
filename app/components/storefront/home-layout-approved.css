@@ -98,3 +98,13 @@
 }
 
 @media(min-width:1001px) and (max-width:1200px){.vinprint-storefront.vp-home-rearranged .toplinks :where(button,a.vp-action):nth-child(n+4){display:none}}
+
+.vinprint-storefront .vp-round-calc-material{display:grid;gap:7px;font-size:13px;font-weight:700;color:var(--ink)}
+.vinprint-storefront .vp-round-calc-material select{width:100%;min-width:0;min-height:44px;padding:9px 12px;border:1px solid #e6b9af;border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:16px;font-weight:600}
+.vinprint-storefront #bang-gia .vp-round-calc-hint{font-size:12px;line-height:1.6;margin:0;color:#78636b}
+.vinprint-storefront .vp-round-calc-advice{font-size:16px;font-weight:700;color:var(--red)}
+.vinprint-storefront .vp-sample-feature .vp-sample-visual{background:#fff5ed}
+
+.vinprint-storefront.vp-home-rearranged .vp-home-material-photo{aspect-ratio:1;background:#fff5ed}.vinprint-storefront.vp-home-rearranged .vp-home-material-photo>img{display:block;object-fit:contain}
+
+@media(max-width:700px){.vinprint-storefront .vp-round-calc-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.vinprint-storefront .vp-round-calc-row button{min-width:0;padding-inline:6px}}

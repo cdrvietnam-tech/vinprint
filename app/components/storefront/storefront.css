@@ -412,3 +412,5 @@
 .vinprint-storefront #sidebar .vp-nav{min-width:0;max-width:100%;padding:8px 10px;gap:9px;font-size:13px;line-height:1.5;white-space:normal;overflow-wrap:break-word}
 .vinprint-storefront #sidebar .vp-nav i{width:18px;height:18px;flex:0 0 18px}
 @media(max-width:700px){.vinprint-storefront #sidebar .vp-nav{min-height:44px}}
+
+.vinprint-storefront aside nav>p{font-weight:800;color:#6d2028;line-height:1.6;letter-spacing:.1px}
