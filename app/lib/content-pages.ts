@@ -1,4 +1,5 @@
 import { seasonalPages } from "./seasonal-pages";
+import { META_PIXEL_ENABLED } from "./meta";
 import { materialComparison, materialTrial, cutComparison } from "./material-comparison";
 
 export type ContentSection = {
@@ -59,6 +60,7 @@ export const companyPages: Record<string, ContentPageData> = {
     sections: [
       { heading: "Xác nhận đơn hàng", paragraphs: ["Đơn hàng chỉ được đưa vào sản xuất sau khi khách hàng xác nhận nội dung, kích thước, chất liệu, số lượng, giá và thời gian dự kiến."], bullets: ["Màu trên màn hình có thể khác nhẹ so với bản in", "Nội dung do khách duyệt là căn cứ sản xuất", "Thay đổi sau khi đã in có thể phát sinh chi phí"] },
       { heading: "Thanh toán và giao nhận", paragraphs: ["Mức đặt cọc và phương thức thanh toán được xác nhận theo từng đơn. Phí vận chuyển và thời gian giao phụ thuộc địa chỉ, đơn vị vận chuyển và tình trạng thực tế."], bullets: ["Kiểm tra thông tin nhận hàng trước khi gửi", "Quay video khi mở kiện nếu phát hiện hư hỏng", "Liên hệ ngay khi kiện hàng có dấu hiệu bất thường"] },
+      { heading: "Công cụ đo lường", paragraphs: ["Web dùng Google Analytics để biết trang và nút nào được khách dùng nhiều" + (META_PIXEL_ENABLED ? ", và Meta Pixel để đo hiệu quả quảng cáo Facebook, Instagram" : "") + ". Các công cụ này ghi nhận lượt xem trang và lượt bấm liên hệ, không ghi nội dung bạn nhập vào form báo giá."] },
       { heading: "Bảo mật file", paragraphs: ["VinPrint sử dụng file khách gửi để tư vấn, thiết kế và sản xuất đơn hàng. File không được công khai làm mẫu nếu chưa có sự đồng ý của khách hàng."] },
     ],
   },

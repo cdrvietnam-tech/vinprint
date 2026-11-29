@@ -773,4 +773,11 @@ test("industry and guide pages carry enriched content: comparison table, FAQ sch
     assert.equal((html.match(/<h1[ >]/g) || []).length, 1, path);
     if (path !== "/nganh/my-pham") assert.match(html, /<table/, path);
   }
+test("Meta: fanpage and Messenger links, Facebook in LocalBusiness sameAs, no Pixel until an ID is set", async () => {
+  const html = await (await render()).text();
+  assert.match(html, /href="https:\/\/m\.me\/105514821740093"/);
+  assert.match(html, /"sameAs":\[[^\]]*"https:\/\/www\.facebook\.com\/105514821740093"/);
+  assert.doesNotMatch(html, /fbevents\.js/);
+  const contact = await (await render("/lien-he")).text();
+  assert.match(contact, /Nhắn Messenger/);
 });

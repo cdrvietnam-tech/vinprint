@@ -15,6 +15,7 @@ import { SHOPEE_SHOP_URL } from "../../lib/products";
 import { GOOGLE_BUSINESS_PROFILE_EMBED_URL, GOOGLE_BUSINESS_PROFILE_URL } from "../../lib/business-info";
 import { trackEvent } from "../../lib/analytics";
 import QuoteRequestForm from "./QuoteRequestForm";
+import { FACEBOOK_PAGE_URL, MESSENGER_URL } from "../../lib/meta";
 import TetDeadlineBanner from "./TetDeadlineBanner";
 import RoundLabelCalculator from "./RoundLabelCalculator";
 import { parseRoundLabelPrices } from "../../lib/round-label-prices";
@@ -217,7 +218,7 @@ export default function Storefront(){
         <footer className="vp-footer">
           <div><h2>VinPrint</h2><p>{footer.about}</p></div>
           <nav aria-label="Liên kết pháp lý">{footer.companyLinks.map(item=><Link prefetch={false} key={item.href} href={safePublicHref(item.href)}>{item.label}</Link>)}</nav>
-          <nav className="vp-site-links" aria-label="Điều hướng VinPrint">{content.header.menu.map(item=><Link prefetch={false} key={item.href} href={safePublicHref(item.href)}>{item.label}</Link>)}</nav><div className="vp-footer-bottom"><span>{footer.copyright}</span><Link prefetch={false} href="/san-pham">Tất cả sản phẩm</Link><Link prefetch={false} href={callUrl}>{contact.phoneDisplay}</Link></div>
+          <nav className="vp-site-links" aria-label="Điều hướng VinPrint">{content.header.menu.map(item=><Link prefetch={false} key={item.href} href={safePublicHref(item.href)}>{item.label}</Link>)}</nav><nav className="vp-footer-social" aria-label="Mạng xã hội VinPrint"><a href={FACEBOOK_PAGE_URL} target="_blank" rel="noreferrer">Fanpage Facebook</a><a href={MESSENGER_URL} target="_blank" rel="noreferrer" onClick={()=>trackEvent("click_messenger",{position:"footer"})}>Nhắn Messenger</a><a href={SHOPEE_SHOP_URL} target="_blank" rel="noreferrer">Shop Shopee</a></nav><div className="vp-footer-bottom"><span>{footer.copyright}</span><Link prefetch={false} href="/san-pham">Tất cả sản phẩm</Link><Link prefetch={false} href={callUrl}>{contact.phoneDisplay}</Link></div>
         </footer>
       </main>
     </div>

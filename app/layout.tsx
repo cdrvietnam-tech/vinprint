@@ -10,6 +10,7 @@ import "@fontsource/inter/700.css";
 import "./globals.css";
 import SmoothScroll from "./components/smooth-scroll";
 import GoogleAnalytics from "./components/GoogleAnalytics";
+import MetaPixel from "./components/MetaPixel";
 import MobileActionBar from "./components/home/MobileActionBar";
 import SiteContentProvider from "./components/SiteContentProvider";
 
@@ -96,6 +97,7 @@ export default function RootLayout({
         <a className="skip-link" href="#main-content">Bỏ qua điều hướng</a>
         <SmoothScroll />
         <GoogleAnalytics />
+        <MetaPixel />
         <SiteContentProvider>{children}<MobileActionBar /></SiteContentProvider>
       </body>
     </html>

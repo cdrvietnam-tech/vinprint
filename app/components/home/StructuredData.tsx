@@ -1,4 +1,5 @@
 import { products, SHOPEE_SHOP_URL } from "../../lib/products";
+import { FACEBOOK_PAGE_URL } from "../../lib/meta";
 import { GOOGLE_BUSINESS_PROFILE_URL } from "../../lib/business-info";
 
 const localBusinessSchema = {
@@ -35,7 +36,7 @@ const localBusinessSchema = {
       closes: "17:30",
     },
   ],
-  sameAs: [SHOPEE_SHOP_URL, GOOGLE_BUSINESS_PROFILE_URL],
+  sameAs: [SHOPEE_SHOP_URL, GOOGLE_BUSINESS_PROFILE_URL, FACEBOOK_PAGE_URL],
 };
 
 const itemListSchema = {
