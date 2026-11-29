@@ -1,7 +1,6 @@
 "use client";
 import HeaderToolsLink from "./HeaderToolsLink";
 import "./audit-polish.css";
-import "./mai-decor.css";
 
 import {faqStructuredData,safeSchemaJson} from "../../lib/faq-schema";
 import {homeLabelQuote,homeLabelImage,type HomeLabelPick} from "../../lib/home-label-picker";

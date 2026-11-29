@@ -44,3 +44,9 @@
 - Nút banner dùng chiều rộng/cỡ chữcqw nên ở1024px chỉ24pxcao; khi tăng min-height mà giữaspect-ratio tự động, browser đẩy cả banner rộng1358px. Dùng chiều rộng100% +aspect-ratio:auto +chiều cao hữu hạn, nútwidthauto/nowrap/min44; xem ảnh để bắt đường tiếp nền trước khi chốt số đo.
 - Công cụ mobile kéo ngang11nút làm các mục ở xa khó tìm; đổi select có nhóm, giữ sidebar desktop và thêm đường đặtin ngay kết quả. verify-final-review.cjs baseline đỏ, sau đạt8viewport và tải fileWebPthật320×240; metadatafile là bằng chứng, naturalWidth có thể bịsrcset điều chỉnh mậtđộ.
 - Đồng hồ thêm vào đẩy kho mẫu quá1000px tại360; thu gọn mô tả lợi ích lặp thay vì nới chuẩn. verify-tet-countdown.cjs kiểm cùng mốc#san-pham-tet với verifiergốc (không nhầm vịtrí lưới con), cuối955/927/917px. Một nhịp giờ cho lịch hạnin và đồnghồ, không dùng bộ đếm hạnin thay đếmTết; tests/tet-countdown.test.ts khóa00:00+07,giao thừa,hếtmùa,1mscuối.
+
+
+## 29/11/2026 — hoàn tác cành mai lặp ở mọi khối (Issue186)
+- Chủ không đạt nghiệm thu thị giác: cành mai nhô viền lặp ở9khối làm bố cục rối, không hợp tổng thể dù kiểm chức năng đạt. Đã hoàn tác riêng commit757e1cd, giữ bảng giá/quy trình/header/công cụ/đếm ngược trước đó.
+- Không áp lại mẫu này nếu chưa có lựa chọn mới. Kiểm trước hoàn tất: app và public phải khớp tree5156d31, browser không tải mai-branch.webp và không có pseudo hoa ở các khối, vẫn có themeTết/đồnghồ/CTA.
+- Bài học: đạt viewport/nút bấm không thay thế duyệt thị giác; khi nhân họa tiết lặp lại, cần xem toàn trang trong ngữ cảnh thay vì chỉ nhìn từng khối hoặc ảnh tham chiếu.

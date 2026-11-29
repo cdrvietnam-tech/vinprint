@@ -2131,21 +2131,6 @@
       ]
     },
     {
-      "path": "/images/tet-2027/decor/mai-branch.webp",
-      "title": "Mai Branch",
-      "category": "hero",
-      "categoryLabel": "Ảnh giao diện Tết",
-      "width": 600,
-      "height": 200,
-      "bytes": 29894,
-      "usages": [
-        {
-          "href": "/",
-          "label": "Trang chủ"
-        }
-      ]
-    },
-    {
       "path": "/images/tet-2027/home-layout-approved.webp",
       "title": "Home Layout Approved",
       "category": "hero",
