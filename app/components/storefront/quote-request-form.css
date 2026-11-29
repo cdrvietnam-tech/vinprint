@@ -1,0 +1,32 @@
+body .vp-quote-form{display:grid;gap:12px;font-family:"Be Vietnam Pro",Arial,sans-serif;color:#201b27}
+body .vp-quote-form .vp-quote-field{display:grid;gap:6px;font-size:13px;font-weight:700;color:#4d3b40}
+body .vp-quote-form input,body .vp-quote-form select,body .vp-quote-form textarea{width:100%;min-height:46px;border:1px solid #e6cfc7;border-radius:12px;padding:10px 12px;background:#fff;color:#201b27;font:400 16px/1.4 "Be Vietnam Pro",Arial,sans-serif;box-sizing:border-box}
+body .vp-quote-form textarea{min-height:0;font-size:14px;line-height:1.6;resize:vertical}
+body .vp-quote-form input:disabled{background:#f6f0ee;color:#8b7b7f}
+body .vp-quote-form input:focus-visible,body .vp-quote-form select:focus-visible,body .vp-quote-form textarea:focus-visible{outline:3px solid rgba(189,0,17,.25);border-color:#bd0011}
+body .vp-quote-form .vp-quote-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+body .vp-quote-form .vp-quote-check{display:flex;gap:8px;align-items:center;font-size:13px;color:#4d3b40}
+body .vp-quote-form .vp-quote-check input{width:20px;height:20px;min-height:0;accent-color:#bd0011;flex:none}
+body .vp-quote-form .vp-quote-sample{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff4f1;border:1px dashed #e7a9a9;border-radius:12px;padding:9px 12px;font-size:13px}
+body .vp-quote-form .vp-quote-sample strong{color:#bd0011}
+body .vp-quote-form .vp-quote-sample button{display:grid;place-items:center;width:32px;height:32px;border:0;border-radius:50%;background:#fff;color:#7a2a33;cursor:pointer;flex:none}
+body .vp-quote-form .vp-quote-more,body .vp-quote-form .vp-quote-preview{border-top:1px solid #f0ddd2;padding-top:10px}
+body .vp-quote-form .vp-quote-more summary,body .vp-quote-form .vp-quote-preview summary{cursor:pointer;font-size:13px;font-weight:700;color:#ae0017;list-style-position:inside}
+body .vp-quote-form .vp-quote-more[open]{display:grid;gap:10px}
+body .vp-quote-form .vp-quote-more[open] summary{margin-bottom:2px}
+body .vp-quote-form .vp-quote-preview textarea{margin-top:8px;font-size:12px}
+body .vp-quote-form .vp-quote-actions{display:grid;gap:8px;position:sticky;bottom:-1px;background:linear-gradient(180deg,rgba(255,255,255,0),#fff 18%);padding-top:12px}
+body .vp-quote-form .vp-quote-submit{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border:0;border-radius:999px;background:linear-gradient(180deg,#d4001a,#a30012);color:#fff;font:800 15px "Be Vietnam Pro",Arial,sans-serif;cursor:pointer;box-shadow:0 8px 18px rgba(163,0,18,.22)}
+body .vp-quote-form .vp-quote-submit:disabled{opacity:.6;cursor:not-allowed}
+body .vp-quote-form .vp-quote-zalo{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border:2px solid #0068ff;border-radius:999px;color:#0068ff;font-weight:800;text-decoration:none;background:#fff}
+body .vp-quote-form .vp-quote-status{margin:0;font-size:13px;line-height:1.5;background:#fff8e1;border-radius:10px;padding:8px 10px}
+body .vp-quote-form .vp-quote-actions small{font-size:11px;color:#7d6b70;text-align:center}
+@media(max-width:420px){body .vp-quote-form .vp-quote-row{grid-template-columns:1fr 1fr;gap:8px}}
+body .vp-quote-form label{margin:0}
+body .vp-quote-form .vp-quote-check{display:flex;margin:0;font-weight:500}
+body .vp-quote-form svg{display:inline-block;width:18px;height:18px;flex:none}
+body .vp-quote-form .vp-quote-sample button svg{width:16px;height:16px}
+body .vp-quote-form .vp-quote-sample button{padding:0;min-height:0;gap:0}
+body .vp-quote-form .vp-quote-submit{width:100%;margin:0;padding:0 18px;gap:8px}
+body .vp-quote-form .vp-quote-zalo svg{width:16px;height:16px}
+

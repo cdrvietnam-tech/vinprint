@@ -4,7 +4,7 @@ import type {FreeToolId} from "../../lib/free-tools";
 import "./tool-preview.css";
 function Photo({x=0,y=0,width=44,height=34}:{x?:number;y?:number;width?:number;height?:number}){return <svg x={x} y={y} width={width} height={height} viewBox="0 0 44 34"><rect width="44" height="34" rx="4" fill="#e6eef0"/><circle cx="32" cy="9" r="4" fill="#e8ad40"/><path d="m0 30 13-17 10 12 7-7 14 16H0Z" fill="#71948a"/><path d="m0 34 17-15 16 15Z" fill="#a9c4b4"/></svg>;}
 function Bottle(){return <g><rect x="45" y="20" width="14" height="7" rx="2" fill="#bb853a"/><rect x="41" y="26" width="22" height="30" rx="5" fill="#b95638"/><rect x="43" y="35" width="18" height="13" rx="2" fill="#fff3dd"/><path d="M48 38h8m-8 4h6" stroke="#b7323c" strokeWidth="2" strokeLinecap="round"/></g>;}
-const layoutCrops:Partial<Record<FreeToolId,string>>={compress:"272 850 217 80","remove-bg":"531 850 201 80",pdf:"796 850 151 80",heic:"1050 850 155 80",enhance:"1287 850 207 80"};
+const layoutCrops:Partial<Record<FreeToolId,string>>={compress:"272 850 217 80","remove-bg":"531 850 201 80",pdf:"796 850 151 80",heic:"1044 850 198 80",enhance:"1287 850 207 80"};
 export default function ToolPreview({tool,layoutPreview=false}:{tool:FreeToolId;layoutPreview?:boolean}){
  const ref=useRef<HTMLSpanElement>(null);
  useEffect(()=>{const node=ref.current;if(!node)return;let visible=false;const update=()=>{node.dataset.playing=String(visible&&!document.hidden);};const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;update();},{threshold:.15});observer.observe(node);document.addEventListener("visibilitychange",update);return ()=>{observer.disconnect();document.removeEventListener("visibilitychange",update);};},[]);
