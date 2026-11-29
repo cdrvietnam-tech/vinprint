@@ -2,6 +2,7 @@
 import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } from "vinext/server/image-optimization";
 import handler from "vinext/server/app-router-entry";
 import { isRetiredLegacyPath, resolveLegacyRedirect } from "../app/lib/legacy-redirects";
+import { accessTokenFrom, verifyAccessJwt } from "../app/lib/access-jwt";
 import { DEFAULT_MEDIA_COLLECTIONS, type ManagedMediaItem, type MediaCollectionId } from "../app/lib/media-collections";
 import { applyTetProductImages } from "../app/lib/product-theme";
 import {handleLimitedFreeToolRequest} from "../app/lib/free-tools-api";
@@ -23,11 +24,12 @@ interface Env {
   };
 }
 
-function isAdminRequest(request: Request, env: Env) {
+async function isAdminRequest(request: Request, env: Env) {
   const url = new URL(request.url);
   if (url.hostname === "127.0.0.1" || url.hostname === "localhost") return true;
 
-  const email = (request.headers.get("cf-access-authenticated-user-email") || request.headers.get("oai-authenticated-user-email") || "").trim().toLowerCase();
+  // Chỉ tin email nằm trong JWT do Cloudflare Access ký đúng ứng dụng "VinPrint Admin".
+  const email = await verifyAccessJwt(accessTokenFrom(request));
   const allowedEmail = env.ADMIN_EMAIL?.trim().toLowerCase();
   return Boolean(email && (!allowedEmail || email === allowedEmail));
 }
@@ -243,7 +245,7 @@ const worker = {
 
     if (url.pathname.startsWith("/api/free-tools/")) return handleLimitedFreeToolRequest(request,{origin:env.MUSE_FREE_TOOLS_ORIGIN,partnerKey:env.MUSE_VINPRINT_KEY},env.HERO_IMAGES);
 
-    if (url.pathname.startsWith("/admin") && !isAdminRequest(request, env)) {
+    if (url.pathname.startsWith("/admin") && !(await isAdminRequest(request, env))) {
       return new Response("Khu vực quản trị yêu cầu đăng nhập qua Cloudflare Access.", {
         status: 401,
         headers: { "cache-control": "no-store", "content-type": "text/plain; charset=utf-8" },
@@ -251,7 +253,7 @@ const worker = {
     }
 
     if (url.pathname === "/api/admin/images") {
-      if (!isAdminRequest(request, env)) {
+      if (!(await isAdminRequest(request, env))) {
         return Response.json({ error: "unauthorized" }, { status: 401 });
       }
 
@@ -344,7 +346,7 @@ const worker = {
     }
 
     if (url.pathname === "/api/admin/site-content") {
-      if (!isAdminRequest(request, env)) {
+      if (!(await isAdminRequest(request, env))) {
         return Response.json({ error: "unauthorized" }, { status: 401 });
       }
       if (!env.HERO_IMAGES) {
@@ -396,7 +398,7 @@ const worker = {
     }
 
     if (url.pathname === "/api/admin/media-collections") {
-      if (!isAdminRequest(request, env)) return Response.json({ error: "unauthorized" }, { status: 401 });
+      if (!(await isAdminRequest(request, env))) return Response.json({ error: "unauthorized" }, { status: 401 });
       if (!env.HERO_IMAGES) return Response.json({ error: "storage_unavailable" }, { status: 503 });
 
       const collection = normalizeMediaCollection(url.searchParams.get("collection"));
@@ -516,7 +518,7 @@ const worker = {
     }
 
     if (url.pathname === "/api/admin/videos") {
-      if (!isAdminRequest(request, env)) {
+      if (!(await isAdminRequest(request, env))) {
         return Response.json({ error: "unauthorized" }, { status: 401 });
       }
       if (!env.HERO_IMAGES) {
