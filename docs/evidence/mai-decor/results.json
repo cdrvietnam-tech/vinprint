@@ -1,0 +1,65 @@
+[
+  {
+    "width": 360,
+    "picker": 955.515625,
+    "decoratedBlocks": 9,
+    "assetFiles": 1,
+    "requestEvents": 2,
+    "noPointerInterception": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "picker": 927.328125,
+    "decoratedBlocks": 9,
+    "assetFiles": 1,
+    "requestEvents": 2,
+    "noPointerInterception": true,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "picker": 916.734375,
+    "decoratedBlocks": 9,
+    "assetFiles": 1,
+    "requestEvents": 2,
+    "noPointerInterception": true,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "picker": 1017.28125,
+    "decoratedBlocks": 9,
+    "assetFiles": 1,
+    "requestEvents": 2,
+    "noPointerInterception": true,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "picker": 783.96875,
+    "decoratedBlocks": 9,
+    "assetFiles": 1,
+    "requestEvents": 2,
+    "noPointerInterception": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "picker": 731.96875,
+    "decoratedBlocks": 9,
+    "assetFiles": 1,
+    "requestEvents": 2,
+    "noPointerInterception": true,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "picker": 797.671875,
+    "decoratedBlocks": 9,
+    "assetFiles": 1,
+    "requestEvents": 2,
+    "noPointerInterception": true,
+    "errors": []
+  }
+]

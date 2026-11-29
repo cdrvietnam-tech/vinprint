@@ -1,0 +1,9 @@
+/* Mai ornament from the approved demo: one transparent cached asset, Tet homepage only. */
+html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged main>section:not(.hero),html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged .vp-home-service-strip{position:relative;isolation:isolate}
+html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged main>section:not(.hero)::before,html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged .vp-home-service-strip::before{content:"";position:absolute;right:14px;top:-16px;width:156px;height:40px;background:url('/images/tet-2027/decor/mai-branch.webp') center/contain no-repeat;opacity:.8;pointer-events:none;z-index:-1}
+html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged #san-pham-tet{padding-top:18px}
+html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged #san-pham-tet::before{top:-15px;right:0}
+html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged .vp-tet-deadline::before{top:-25px;width:130px;height:34px;right:12px}
+html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged #quy-trinh::before{right:26px;transform:scaleX(-1)}
+html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged #nhan-bao-gia::before{right:24px;opacity:.65}
+@media(max-width:700px){html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged main>section:not(.hero)::before,html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged .vp-home-service-strip::before{width:112px;height:30px;top:-16px;right:10px}html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged .vp-tet-deadline::before{top:-20px;height:26px;width:98px}html[data-vinprint-season=tet] .vinprint-storefront.vp-home-rearranged #san-pham-tet::before{right:0}}
