@@ -20,6 +20,7 @@ async function walk(directory, pattern) {
 }
 
 function categoryFor(publicPath) {
+  if(publicPath.includes("/tet-2027/materials/")) return {id:"products",label:"Ảnh sản phẩm · Minh họa AI",route:"/#san-pham-tet"};
   if (publicPath.includes("/sample-gallery-ai/")) return {id:"samples",label:"Mẫu tem tham khảo · Minh họa AI",route:"/mau-tem-moi"};
   if (publicPath.includes("/tet-2027/products/")) return { id:"products", label:"Ảnh sản phẩm Tết", route:"/san-pham" };
   if (publicPath.includes("/tet-2027/")) return { id:"hero", label:"Ảnh giao diện Tết", route:"/" };

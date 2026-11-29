@@ -6,3 +6,17 @@
 - Chặn: tests/storefront.test.ts, tests/site-content-api.test.ts kiểm dữ liệu cũ qua worker; scripts/verify-storefront.cjs bấm menu mobile thật và lưu API local rồi kiểm giữ pricing.
 - Kiểm chứng: bản lỗi menu từng bị link cuối chặn bấm; bản sửa thao tác thành công. Toàn bộ HTML/API và browser checks được ghi trong evidence.
 - Áp dụng cho: chuyển demo độc lập vào ứng dụng có CSS và nội dung quản trị đang hoạt động.
+
+
+## 29/11/2026 — regression trên main sau PR #38–39 (Issue178)
+- Eyebrow trong H1 nhận line box headline; stylesheet chung tải sau còn ghi đè margin cùng specificity. Nút banner chạm hàng cam kết.
+- Margin phải -16px của danh sách chất liệu vượt main padding 12px nên document tràn 4px. 1024px thiếu breakpoint topbar, tràn 112px.
+- Sửa H1 bằng flex và margin scoped đủ specificity; bỏ margin âm; thu nhóm tiện ích ở breakpoint trung gian. Bảng giá đặt công cụ và tham khảo cạnh nhau trên desktop.
+- Chặn bằng scripts/verify-home-layout.cjs: live trước sửa đỏ; artifact mới dùng cùng API nội dung online đạt 7 viewport; assert scrollWidth, khoảng cách nút/cam kết ≥8px, chiều cao bảng giá desktop, 4 tab, dữ liệu tính giá sang form và menu/contact mobile.
+- Bằng chứng: docs/evidence/live-home-layout/{before,after}.json. Ảnh lazy phải scroll vào vùng và decode ảnh thực sự hiển thị; không chờ decode tab hidden.
+
+
+## 29/11/2026 — nền hologram và chất liệu tính giá (Issue179)
+- Nền đen quanh hologram do .vp-sample-feature .vp-sample-visual có màu riêng #1b2023, ảnh gốc đã có nền ngà. Bỏ nền riêng, thống nhất #fff5ed và assert computed background của toàn bộ thẻ mẫu trong browser verifier.
+- Tính giá trước đây chỉ theo kích thước, không phân biệt vật liệu. Khi thêm lựa chọn không được lấy giá giấy nhân hệ số cho vật liệu khác. Chỉ giấy hiển thị giá; lựa chọn khác gửi báo giá theo file.
+- Chặn bằng tests/round-label-materials.test.ts và scripts/verify-home-layout.cjs: giá khác vật liệu là null, không có số giá giấy trong ghi chú, chọn chất liệu đi đúng vào form, đổi lại giấy khôi phục giá. 105 unit và browser 7 viewport đạt.

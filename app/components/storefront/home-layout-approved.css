@@ -37,7 +37,7 @@
  .vinprint-storefront .vp-price-body .vp-price-text li{font-size:13px}
  .vinprint-storefront .vp-price-quote{width:100%}
  .vinprint-storefront #bang-gia .vp-benefit-list{gap:4px 12px}
- .vinprint-storefront .vp-home-material-more-list{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}
+ .vinprint-storefront .vp-home-material-more-list{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:0;padding-right:0}
  .vinprint-storefront .vp-home-material-more-list a{flex:none}
  .vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-home-tool-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
  .vinprint-storefront.vp-home-rearranged .vp-home-tools .vp-home-tool{padding:8px 6px;gap:4px}
@@ -67,3 +67,44 @@
 .vinprint-storefront .vp-round-calc-perks li.on{color:#0a7a3b;font-weight:700}
 .vinprint-storefront .vp-round-calc-send{min-height:46px;border:0;border-radius:999px;background:linear-gradient(180deg,#d4001a,#a30012);color:#fff;font-weight:800;cursor:pointer}
 .vinprint-storefront .vp-round-calc small{font-size:11px;color:#7d6b70;line-height:1.5}
+
+/* Keep the H1 eyebrow out of its large headline line box. */
+.vinprint-storefront .hero h1{display:flex;flex-direction:column;align-items:flex-start}
+@media(min-width:1001px){
+ .vinprint-storefront.vp-home-rearranged .hero-copy{padding-top:1.3cqw}
+ .vinprint-storefront.vp-home-rearranged .hero h1{margin:0 0 .35cqw}
+ .vinprint-storefront .hero h1 .vp-hero-headline{margin-top:.25cqw}
+}
+/* Calculator and reference are peers, rather than two tall consecutive blocks. */
+.vinprint-storefront .vp-pricing-options{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.2fr);gap:24px;align-items:start;margin-top:16px}
+.vinprint-storefront .vp-pricing-options>*{min-width:0}
+.vinprint-storefront .vp-pricing-options .vp-round-calc{margin:0;max-width:none}
+.vinprint-storefront .vp-pricing-reference .vp-price-tabs{margin-top:0;flex-wrap:wrap;overflow:visible;gap:6px}
+.vinprint-storefront .vp-pricing-reference .vp-price-tabs button{font-size:12px;padding-inline:12px;min-height:44px}
+.vinprint-storefront .vp-pricing-reference .vp-price-panel:not([hidden]){grid-template-columns:140px minmax(0,1fr);gap:16px}
+.vinprint-storefront .vp-pricing-reference .vp-price-body h3{margin-top:0}
+.vinprint-storefront #san-pham-tet{margin-top:28px}
+@media(max-width:1200px){.vinprint-storefront .vp-pricing-options{grid-template-columns:minmax(0,1fr);gap:20px}}
+@media(max-width:700px){
+ .vinprint-storefront .vp-pricing-reference .vp-price-tabs{flex-wrap:nowrap;overflow-x:auto}
+ .vinprint-storefront .vp-pricing-reference .vp-price-panel:not([hidden]){grid-template-columns:94px minmax(0,1fr);gap:8px 14px}
+ .vinprint-storefront .vp-pricing-reference .vp-price-panel .vp-poster{grid-column:1;grid-row:1/span 2;width:94px}
+ .vinprint-storefront .vp-pricing-reference .vp-price-body{display:contents}
+ .vinprint-storefront .vp-pricing-reference .vp-price-body h3{grid-column:2;grid-row:1;font-size:15px;margin:0;align-self:end}
+ .vinprint-storefront .vp-pricing-reference .vp-price-body>p{grid-column:2;grid-row:2;margin:0;align-self:start}
+ .vinprint-storefront .vp-pricing-reference .vp-price-text,.vinprint-storefront .vp-pricing-reference .vp-price-quote{grid-column:1/-1}
+ .vinprint-storefront .vp-pricing-reference .vp-price-quote{margin:0}
+ .vinprint-storefront .vp-pricing-options{gap:18px}
+}
+
+@media(min-width:1001px) and (max-width:1200px){.vinprint-storefront.vp-home-rearranged .toplinks :where(button,a.vp-action):nth-child(n+4){display:none}}
+
+.vinprint-storefront .vp-round-calc-material{display:grid;gap:7px;font-size:13px;font-weight:700;color:var(--ink)}
+.vinprint-storefront .vp-round-calc-material select{width:100%;min-width:0;min-height:44px;padding:9px 12px;border:1px solid #e6b9af;border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:16px;font-weight:600}
+.vinprint-storefront #bang-gia .vp-round-calc-hint{font-size:12px;line-height:1.6;margin:0;color:#78636b}
+.vinprint-storefront .vp-round-calc-advice{font-size:16px;font-weight:700;color:var(--red)}
+.vinprint-storefront .vp-sample-feature .vp-sample-visual{background:#fff5ed}
+
+.vinprint-storefront.vp-home-rearranged .vp-home-material-photo{aspect-ratio:1;background:#fff5ed}.vinprint-storefront.vp-home-rearranged .vp-home-material-photo>img{display:block;object-fit:contain}
+
+@media(max-width:700px){.vinprint-storefront .vp-round-calc-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.vinprint-storefront .vp-round-calc-row button{min-width:0;padding-inline:6px}}
