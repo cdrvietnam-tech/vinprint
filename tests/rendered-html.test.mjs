@@ -732,3 +732,22 @@ test("permanently redirects the verified WordPress sticker URL in one hop", asyn
     assert.equal(response.headers.get("location"), target, source);
   }
 });
+
+test("Tết season: deadline strip, round-label calculator, six Tết pages, retired WordPress URLs return 410", async () => {
+  const html = await (await render()).text();
+  assert.match(html, /data-tet-deadline/);
+  assert.match(html, /29\/01\/2027 \(22 tháng Chạp\)/);
+  assert.match(html, /data-round-calculator/);
+  for (const slug of ["tem-nhan-tet", "tem-banh-mut-tet", "sticker-hop-qua-tet", "tem-qua-tet-doanh-nghiep", "tem-tra-ca-phe-tet", "tem-chai-hu-qua-tet"]) {
+    assert.match(html, new RegExp(`href="/nganh/${slug}"`), slug);
+    const page = await render(`/nganh/${slug}`);
+    assert.equal(page.status, 200, slug);
+    const body = await page.text();
+    assert.match(body, /data-tet-deadline/, slug);
+    assert.equal((body.match(/<h1[ >]/g) || []).length, 1, slug);
+  }
+  const sitemap = await (await render("/sitemap.xml")).text();
+  assert.match(sitemap, /\/nganh\/tem-qua-tet-doanh-nghiep/);
+  const retired = await render("/shop/page/2/");
+  assert.equal(retired.status, 410);
+});

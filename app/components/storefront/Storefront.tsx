@@ -13,6 +13,9 @@ import { SHOPEE_SHOP_URL } from "../../lib/products";
 import { GOOGLE_BUSINESS_PROFILE_EMBED_URL, GOOGLE_BUSINESS_PROFILE_URL } from "../../lib/business-info";
 import { trackEvent } from "../../lib/analytics";
 import QuoteRequestForm from "./QuoteRequestForm";
+import TetDeadlineBanner from "./TetDeadlineBanner";
+import RoundLabelCalculator from "./RoundLabelCalculator";
+import { parseRoundLabelPrices } from "../../lib/round-label-prices";
 import { advertisingItems, featuredImage, catalogProducts, featuredItems, featuredProduct, filterFeatured, pricingPosterAssets, safePublicHref, storefrontFilters, type StorefrontFilter } from "../../lib/storefront";
 import "./storefront.css";
 import "./home-tools.css";
@@ -48,6 +51,7 @@ export default function Storefront(){
   const [menuOpen,setMenuOpen]=useState(false);
   const [modal,setModal]=useState<Modal>(null);
   const [selectedProduct,setSelectedProduct]=useState("Tem nhãn Tết");
+  const [quoteExtra,setQuoteExtra]=useState<{quantity?:string;note?:string}>({});
   const [showMap,setShowMap]=useState(false);
   const [priceTab,setPriceTab]=useState(0);
   const [gallery,setGallery]=useState<ManagedMediaItem[]>(DEFAULT_MEDIA_COLLECTIONS.gallery);
@@ -56,6 +60,7 @@ export default function Storefront(){
   const zaloUrl=safePublicHref(contact.zaloUrl);
   const callUrl="tel:"+contact.phone.replace(/[^+\d]/g,"");
   const primaryHref=safePublicHref(tetHome.primaryCta.href,"#nhan-bao-gia");
+  const roundPrices=parseRoundLabelPrices(pricing.posters.flatMap(p=>p.details));
 
   useEffect(()=>{const frame=requestAnimationFrame(()=>{if(new URLSearchParams(window.location.search).get("danh-muc")==="print")setFilter("print");});return ()=>cancelAnimationFrame(frame);},[]);
   useEffect(()=>{
@@ -71,7 +76,7 @@ export default function Storefront(){
       .catch(()=>undefined);
     return ()=>controller.abort();
   },[]);
-  function openQuote(name:string){setSelectedProduct(name);setModal({kind:"quote"});setMenuOpen(false);}
+  function openQuote(name:string,extra:{quantity?:string;note?:string}={}){setSelectedProduct(name);setQuoteExtra(extra);setModal({kind:"quote"});setMenuOpen(false);}
   function chooseFilter(value:StorefrontFilter){setFilter(value);setMenuOpen(false);}
   function quoteCta(event:MouseEvent<HTMLAnchorElement>,href:string,name="Tem nhãn Tết"){
     if(href==="#nhan-bao-gia"){event.preventDefault();openQuote(name);}
@@ -144,12 +149,14 @@ export default function Storefront(){
 
         <div className="vp-home-service-strip" aria-label="Dịch vụ VinPrint">{[{icon:"headset",title:"Tư vấn chất liệu",detail:"Gợi ý đúng nhu cầu sử dụng"},{icon:"image",title:"Duyệt mẫu trước in",detail:"Xác nhận nội dung và quy cách"},{icon:"grid",title:"Linh hoạt số lượng",detail:"Trao đổi theo từng mẫu in"},{icon:"box",title:"Giao hàng toàn quốc",detail:"Xác nhận lịch và vận chuyển"}].map(item=><div key={item.title}><Icon name={item.icon}/><div><strong>{item.title}</strong><span>{item.detail}</span></div></div>)}</div>
 
+        <TetDeadlineBanner/>
         <SampleGallery items={gallery} compact/>
 
         <section className="vp-info-section" id="bang-gia" aria-labelledby="pricing-title">
           <div className="vp-section-top"><div><h2 id="pricing-title">{pricing.title}</h2><p>{pricing.subtitle}</p></div><button onClick={()=>openQuote("In tem nhãn theo quy cách")}>{pricing.quoteCtaLabel} →</button></div>
           <p className="vp-notice">{pricing.disclaimer}</p>
           <Link prefetch={false} className="vp-inline-link" href="/blog/gia-in-tem-so-luong-it-phu-thuoc-gi">Giá thay đổi theo kích thước, số mẫu và gia công như thế nào? →</Link>
+          {roundPrices.length>0&&<RoundLabelCalculator prices={roundPrices} onQuote={(product,quantity,note)=>openQuote(product,{quantity,note})}/>}
           <div className="vp-price-tabs" role="tablist" aria-label="Chọn bảng giá">{pricing.posters.map((poster,index)=><button key={index} role="tab" id={"price-tab-"+index} aria-controls={"price-panel-"+index} aria-selected={priceTab===index} tabIndex={priceTab===index?0:-1} onClick={()=>setPriceTab(index)} onKeyDown={e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const next=(index+(e.key==="ArrowRight"?1:pricing.posters.length-1))%pricing.posters.length;setPriceTab(next);document.getElementById("price-tab-"+next)?.focus();}}}>{priceTabLabel(poster.title)}</button>)}</div>
           {pricing.posters.map((poster,index)=><article className="vp-price-item vp-price-panel" key={index} role="tabpanel" id={"price-panel-"+index} aria-labelledby={"price-tab-"+index} hidden={priceTab!==index}>
             {pricingPosterAssets[index]&&<button data-pricing-poster className="vp-poster" onClick={()=>setModal({kind:"poster",index})} aria-label={"Xem rõ "+poster.title}><Image unoptimized src={pricingPosterAssets[index].src.replace("/pricing/","/pricing/thumbs/")} alt={poster.title} width={pricingPosterAssets[index].width} height={pricingPosterAssets[index].height} loading="lazy"/><span>Xem rõ bảng giá</span></button>}
@@ -217,7 +224,7 @@ export default function Storefront(){
     <dialog ref={dialogRef} id="dialog" onClose={closeDialog} onClick={e=>{if(e.target===dialogRef.current){const r=dialogRef.current.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeDialog();}}}>
       <button id="close" aria-label="Đóng hộp thoại" onClick={closeDialog}><X size={21}/></button>
       {modal?.kind==="quote"&&<div id="dialog-content"><h2>Nhận báo giá in</h2><p>Điền những gì bạn đã biết; ô nào chưa rõ cứ để trống, xưởng tư vấn qua Zalo.</p>
-        <QuoteRequestForm key={selectedProduct} source="tet_quote" zaloUrl={zaloUrl} initial={{product:selectedProduct}} productOptions={[...featuredItems.map(i=>i.name),...advertisingItems.map(i=>i.name),...catalogProducts.map(p=>p.name)]}/>
+        <QuoteRequestForm key={selectedProduct+(quoteExtra.note||"")} source="tet_quote" zaloUrl={zaloUrl} initial={{product:selectedProduct,...quoteExtra}} productOptions={[...featuredItems.map(i=>i.name),...advertisingItems.map(i=>i.name),...catalogProducts.map(p=>p.name)]}/>
       </div>}
       {modal?.kind==="upload"&&<div id="dialog-content"><h2>Gửi file in cho VinPrint</h2><p>Gửi trực tiếp qua Zalo để xưởng kiểm tra file và xác nhận quy cách trước khi in.</p><ol className="vp-upload-steps"><li>Chuẩn bị file PDF, AI, CDR hoặc ảnh rõ nét; kèm font nếu file cần chỉnh sửa.</li><li>Ghi kích thước, chất liệu, số lượng mỗi mẫu và ngày cần nhận.</li><li>Mở Zalo, đính kèm file và gửi tin nhắn cho VinPrint.</li></ol><Link prefetch={false} className="red vp-action vp-zalo-link" href={zaloUrl} target="_blank" rel="noreferrer" onClick={()=>trackEvent("click_zalo",{position:"tet_upload"})}>Mở Zalo gửi file →</Link><Link prefetch={false} className="vp-inline-link" href="/huong-dan/chon-kich-thuoc-tem">Xem hướng dẫn chuẩn bị kích thước</Link><p className="vp-fine">Không có bước tải file lên website trong luồng này.</p></div>}
       {modal?.kind==="order"&&<div id="dialog-content"><h2>Hỗ trợ đơn hàng</h2><p>Gửi mã đơn, tên hoặc số điện thoại đặt hàng qua Zalo để VinPrint kiểm tra và phản hồi tình trạng đơn.</p><Link prefetch={false} className="red vp-action vp-zalo-link" href={zaloUrl} target="_blank" rel="noreferrer" onClick={()=>trackEvent("click_zalo",{position:"tet_order"})}>Nhắn Zalo hỗ trợ đơn hàng →</Link><p>Đơn đặt qua Shopee có thể kiểm tra trong mục Đơn mua của ứng dụng Shopee.</p><Link prefetch={false} href={callUrl}>Gọi xưởng: {contact.phoneDisplay}</Link></div>}

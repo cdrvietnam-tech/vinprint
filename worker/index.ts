@@ -1,7 +1,7 @@
 /** Cloudflare Worker entry point for the vinext-starter template. */
 import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } from "vinext/server/image-optimization";
 import handler from "vinext/server/app-router-entry";
-import { resolveLegacyRedirect } from "../app/lib/legacy-redirects";
+import { isRetiredLegacyPath, resolveLegacyRedirect } from "../app/lib/legacy-redirects";
 import { DEFAULT_MEDIA_COLLECTIONS, type ManagedMediaItem, type MediaCollectionId } from "../app/lib/media-collections";
 import { applyTetProductImages } from "../app/lib/product-theme";
 import {handleLimitedFreeToolRequest} from "../app/lib/free-tools-api";
@@ -232,6 +232,13 @@ const worker = {
       const secureUrl = legacyRedirect ?? new URL(url);
       secureUrl.protocol = "https:";
       return Response.redirect(secureUrl.href, 308);
+    }
+
+    if (!legacyRedirect && isRetiredLegacyPath(url)) {
+      return new Response('<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Trang đã ngừng</title><p>Trang này thuộc web cũ và đã ngừng. <a href="/">Về trang chủ VinPrint</a>.</p></html>', {
+        status: 410,
+        headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=86400", "x-robots-tag": "noindex" },
+      });
     }
 
     if (url.pathname.startsWith("/api/free-tools/")) return handleLimitedFreeToolRequest(request,{origin:env.MUSE_FREE_TOOLS_ORIGIN,partnerKey:env.MUSE_VINPRINT_KEY},env.HERO_IMAGES);

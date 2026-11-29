@@ -90,8 +90,20 @@ async function handleCdrRequest(request:Request,{origin=DEFAULT_ORIGIN,fetchImpl
  }catch{return json(502,{success:false,message:"Chưa kết nối được bộ đọc bản vẽ. Anh thử lại hoặc xem ảnh nhúng có sẵn trong file."});}
 }
 
+// Trạng thái máy xử lý ảnh (Muse qua Cloudflare Tunnel). Lưu 60 giây trong isolate để không dội máy chủ.
+let healthCache:{ok:boolean;at:number}|null=null;
+export function resetFreeToolHealthCache(){healthCache=null;}
+export async function freeToolHealth({origin=DEFAULT_ORIGIN,fetchImpl=fetch,partnerKey}:Options={},now=Date.now()):Promise<boolean>{
+ if(!partnerKey)return false;
+ if(healthCache&&now-healthCache.at<60_000)return healthCache.ok;
+ let ok=false;
+ try{const r=await fetchImpl(new URL(origin).origin+"/",{method:"HEAD",redirect:"manual",signal:AbortSignal.timeout(5000)});ok=r.status<500;}catch{ok=false;}
+ healthCache={ok,at:now};
+ return ok;
+}
 export async function handleLimitedFreeToolRequest(request:Request,options:Options={},bucket?:Pick<R2Bucket,"get"|"put">){
  const action=new URL(request.url).pathname.split("/").pop()||"";
+ if(action==="health"&&request.method==="GET")return Response.json({online:await freeToolHealth(options)},{headers:{"cache-control":"public, max-age=30"}});
  if(!["asset","cdr","enhance","remove-bg","white-bg","erase","album","video"].includes(action))return fail(404);
  if(request.method!==(action==="asset"?"GET":"POST"))return fail(405);
  if(!options.partnerKey)return fail(503);
