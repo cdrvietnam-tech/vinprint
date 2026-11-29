@@ -1,0 +1,41 @@
+.vinprint-storefront .vp-home-label-picker .vp-picker-intro{font-size:13px;line-height:1.7;color:#76616a;margin:0 0 16px;max-width:70ch}
+.vinprint-storefront .vp-home-label-picker .vp-home-material-photo{position:relative;padding:0;border:0;border-radius:0;display:block;aspect-ratio:1;cursor:zoom-in;background:#fff5ed;min-height:0}
+.vinprint-storefront .vp-picker-zoom{position:absolute;bottom:10px;right:10px;padding:5px 10px;border-radius:16px;background:#fffffff0;color:#a70c24;font-size:11px;font-weight:700}
+.vinprint-storefront .vp-home-label-picker .vp-home-material-copy{padding:14px 14px 4px}
+.vinprint-storefront .vp-picker-use{font-size:11px;line-height:1.6;color:#986b37;margin-bottom:5px}
+.vinprint-storefront .vp-home-label-picker h3{font-size:17px;line-height:1.45;margin:0 0 6px;color:var(--red)}
+.vinprint-storefront .vp-home-label-picker .vp-home-material-copy p{font-size:12px;line-height:1.65;min-height:40px;margin:0 0 12px;flex:1}
+.vinprint-storefront .vp-picker-select{width:100%;min-height:44px;padding:9px 8px;white-space:normal;border:1px solid var(--red);border-radius:10px;background:var(--red);color:#fff;font-size:13px;font-weight:800;line-height:1.5}
+.vinprint-storefront .vp-home-label-picker .vp-home-material-more{justify-content:center;min-height:44px;margin:2px 0 0;font-size:12px;font-weight:600}
+.vinprint-storefront .vp-picker-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;margin-top:12px}
+.vinprint-storefront .vp-picker-library{display:inline-flex;align-items:center;min-height:44px;color:var(--red);font-size:13px;font-weight:700}
+.vinprint-storefront .vp-picker-footer>span{font-size:11px;line-height:1.7;color:#856c75}
+.vinprint-storefront .vp-home-label-picker .vp-home-material-more-list{margin-top:4px;margin-right:0;gap:8px}
+.vinprint-storefront .vp-home-label-picker .vp-home-material-more-list a{min-height:44px}
+.vinprint-storefront #san-pham-tet{scroll-margin-top:80px;margin-top:24px}
+.vinprint-storefront .vp-picker-anchor{display:block;height:0;scroll-margin-top:80px}
+.vinprint-storefront .vp-picker-preview img{display:block;width:100%;height:auto;max-height:48dvh;object-fit:contain;border-radius:12px;background:#fff5ed}
+.vinprint-storefront .vp-picker-preview .vp-picker-select{margin-top:14px}
+@media(max-width:700px){
+ .vinprint-storefront .vp-home-label-picker .vp-home-material-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}
+ .vinprint-storefront .vp-home-label-picker .vp-home-material-copy{padding:10px 9px 2px}
+ .vinprint-storefront .vp-home-label-picker h3{font-size:14px}
+ .vinprint-storefront .vp-picker-use{font-size:10px}
+ .vinprint-storefront .vp-home-label-picker .vp-home-material-copy p{font-size:11px;min-height:37px;margin-bottom:10px}
+ .vinprint-storefront .vp-picker-select{font-size:11px;padding:9px 5px}
+ .vinprint-storefront .vp-home-label-picker .vp-home-material-more{font-size:11px}
+ .vinprint-storefront .vp-picker-footer{display:block}
+ .vinprint-storefront .vp-picker-footer>span{display:block;margin:0 0 8px}
+ .vinprint-storefront .vp-picker-zoom{bottom:7px;right:7px;font-size:10px;padding:4px 8px}
+ .vinprint-storefront .vp-home-products-heading nav{flex-wrap:wrap}
+ .vinprint-storefront #dialog{padding:18px 14px;max-height:calc(100dvh - 20px);overscroll-behavior:contain}
+ .vinprint-storefront #dialog>#close{position:sticky;float:right;top:0;right:0;width:44px;min-height:44px;margin:-6px -2px 0 8px;background:#fffaf6;z-index:2}
+ .vinprint-storefront #dialog #dialog-content>h2{font-size:21px;line-height:1.5;padding-top:2px}
+}
+
+@media(max-width:700px){
+ .vinprint-storefront .vp-home-label-picker .vp-home-material-more-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;padding-right:0}
+ .vinprint-storefront .vp-home-label-picker .vp-home-material-more-list a{min-width:0;white-space:normal;justify-content:center;padding:7px 8px;font-size:11px;line-height:1.5}
+ .vinprint-storefront .vp-home-label-picker .vp-home-material-all{grid-column:1/-1}
+ .vp-tet-deadline-details nav{flex-wrap:wrap;overflow:visible;margin-right:0;padding-right:0}
+}

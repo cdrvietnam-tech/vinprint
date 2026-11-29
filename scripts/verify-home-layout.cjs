@@ -7,8 +7,8 @@ const {chromium}=require(process.env.VINPRINT_PLAYWRIGHT_MODULE||'playwright-cor
  assert.equal(await p.locator('.vp-round-calc-material option').count(),6);
  for(const [value,label] of materials){await p.locator('.vp-round-calc-material select').selectOption(value);assert.equal(await p.locator('.vp-round-calc-total strong').count(),0);await p.locator('.vp-round-calc-send').click();assert.equal(await p.locator('#dialog #material').inputValue(),label);assert.equal(await p.locator('#dialog #quantity').inputValue(),'2.000 tem');assert.ok(!(await p.locator('#dialog #quote-note').inputValue()).includes('198.000'));await p.locator('#dialog #close').click();}
  await p.locator('.vp-round-calc-material select').selectOption('paper');assert.ok((await p.locator('.vp-round-calc-total strong').textContent()).includes('198.000'));results.at(-1).allMaterialsQuoteCorrect=true;
- assert.equal(await p.getByRole('heading',{name:'Những mẫu tem đang hot',exact:true}).count(),1);
- const background=await p.locator('.vp-sample-feature .vp-sample-visual').evaluate(e=>getComputedStyle(e).backgroundColor);assert.equal(background,'rgb(255, 245, 237)');results.at(-1).hologramBackground=background;assert.ok((await p.locator('.vp-sample-board .vp-sample-visual').evaluateAll(es=>es.map(e=>getComputedStyle(e).backgroundColor))).every(c=>c===background));
+ assert.equal(await p.getByRole('heading',{name:'Chọn mẫu tem phù hợp',exact:true}).count(),1);
+ assert.equal(await p.locator('[data-home-label-picker]').count(),1);assert.equal(await p.locator('.vp-samples-home').count(),0);
  assert.deepEqual(await p.locator('aside nav>p').evaluateAll(es=>es.map(e=>getComputedStyle(e).fontWeight)),['800','800','800']);
  assert.equal(await p.locator('.vp-home-material-photo img').count(),4);assert.ok((await p.locator('.vp-home-material-photo img').evaluateAll(es=>es.map(e=>e.getAttribute('src')))).every(src=>src.includes('/tet-2027/materials/')));results.at(-1).tetMaterialImages=true;
 
