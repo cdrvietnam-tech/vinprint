@@ -2,13 +2,19 @@ import Image from "next/image";
 import Link from "next/link";
 import {useSiteContent} from "../SiteContentProvider";
 import {productBySlug} from "../../lib/products";
-
-// Sáu loại còn lại hiện dạng nút gọn, để trang chủ chỉ có một khối chọn chất liệu.
+import {homeLabelImage,homeLabelPicks,type HomeLabelPick} from "../../lib/home-label-picker";
+import type {StorefrontFilter} from "../../lib/storefront";
+import "./home-label-picker.css";
 const others=["tem-uv-dtf","tem-bac","tem-7-mau","tem-bao-hanh","tem-phu-san-pham","sticker-trang-tri"];
-const cards=[
- {slug:"tem-giay",name:"Tem giấy",image:"paper",description:"Lựa chọn cho sản phẩm khô, hộp giấy và túi kraft."},
- {slug:"tem-nhua-chong-nuoc",name:"Tem nhựa chống nước",image:"plastic",description:"Phù hợp chai lọ, đồ uống và bao bì cần độ bền ẩm."},
- {slug:"tem-nhua-trong",name:"Tem trong",image:"clear",description:"Giữ vẻ trong suốt, làm nổi bật chai và nội dung in."},
- {slug:"tem-vang",name:"Tem ánh kim",image:"metal",description:"Điểm nhấn bắt sáng cho nhãn quà tặng và bao bì."},
-];
-export default function HomeMaterialOverview(){const {seasonalThemes}=useSiteContent();return <><div className="vp-home-material-grid" id="grid">{cards.map(card=><article className="vp-home-material-card" data-home-material={card.slug} key={card.slug}><Link className="vp-home-material-photo" href={"/san-pham/"+card.slug} aria-label={"Xem "+card.name}><Image unoptimized src={seasonalThemes.activeId==="tet"?"/images/tet-2027/materials/"+card.image+".webp":"/images/tet-2027/crops/home-"+card.slug+".webp"} width={750} height={750} loading="lazy" alt={card.name+" — ảnh minh họa AI"}/></Link><div className="vp-home-material-copy"><h3><Link href={"/san-pham/"+card.slug}>{card.name}</Link></h3><p>{card.description}</p><Link className="vp-home-material-more" href={"/san-pham/"+card.slug}>Xem chi tiết →</Link></div></article>)}</div><nav className="vp-home-material-more-list" aria-label="Các loại tem khác">{others.map(slug=><Link prefetch={false} key={slug} data-catalog-product={slug} href={"/san-pham/"+slug}>{productBySlug[slug].name}</Link>)}<Link prefetch={false} className="vp-home-material-all" href="/san-pham">So sánh cả 10 loại →</Link></nav><p className="vp-home-layout-caption">Ảnh minh họa AI · Chọn chất liệu để xem quy cách in.</p></>}
+export default function HomeMaterialOverview({filter="all",onSelect,onPreview}:{filter?:StorefrontFilter;onSelect:(pick:HomeLabelPick)=>void;onPreview:(pick:HomeLabelPick)=>void}){
+ const {seasonalThemes}=useSiteContent();const tet=seasonalThemes.activeId==="tet";
+ return <div className="vp-home-label-picker" data-home-label-picker>
+ <p className="vp-picker-intro">{tet?"Mẫu Tết nổi bật, chọn theo bao bì của bạn.":"Chọn mẫu theo bao bì và chất liệu cần dùng."} Chưa rõ quy cách? Xưởng sẽ tư vấn.</p>
+ <div className="vp-home-material-grid" id="grid">{homeLabelPicks(filter).map(pick=><article className="vp-home-material-card" data-home-material={pick.slug} key={pick.id}>
+ <button className="vp-home-material-photo" onClick={()=>onPreview(pick)} aria-label={"Xem ảnh lớn: "+pick.name}><Image unoptimized src={homeLabelImage(pick,tet)} width={750} height={750} loading="lazy" alt={pick.name+" — ảnh minh họa AI"}/><span className="vp-picker-zoom">Xem mẫu</span></button>
+ <div className="vp-home-material-copy"><span className="vp-picker-use">{pick.use}</span><h3>{pick.name}</h3><p>{pick.description}</p><button className="vp-picker-select" onClick={()=>onSelect(pick)} aria-label={"Chọn mẫu và báo giá "+pick.name}>Chọn mẫu & báo giá</button><Link className="vp-home-material-more" href={"/san-pham/"+pick.slug}>Xem chất liệu →</Link></div>
+ </article>)}</div>
+ <div className="vp-picker-footer"><Link className="vp-picker-library" prefetch={false} href="/mau-tem-moi">Xem toàn bộ kho mẫu →</Link><span>Ảnh minh họa AI · Xưởng xác nhận mẫu trước khi in.</span></div>
+ <nav className="vp-home-material-more-list" aria-label="Các loại tem khác">{others.map(slug=><Link prefetch={false} key={slug} data-catalog-product={slug} href={"/san-pham/"+slug}>{productBySlug[slug].name}</Link>)}<Link prefetch={false} className="vp-home-material-all" href="/san-pham">So sánh cả 10 loại →</Link></nav>
+ </div>;
+}

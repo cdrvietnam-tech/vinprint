@@ -1,0 +1,56 @@
+[
+  {
+    "width": 360,
+    "height": 7462,
+    "scroll": 360,
+    "sections": [
+      {
+        "selector": ".vp-samples-home",
+        "y": 1056.203125,
+        "h": 671.828125
+      },
+      {
+        "selector": "#bang-gia",
+        "y": 1750.03125,
+        "h": 1358.15625
+      },
+      {
+        "selector": "#san-pham-tet",
+        "y": 3136.1875,
+        "h": 779.890625
+      },
+      {
+        "selector": ".vp-home-material-grid",
+        "y": 3226.1875,
+        "h": 611.890625
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 7313,
+    "scroll": 390,
+    "sections": [
+      {
+        "selector": ".vp-samples-home",
+        "y": 1024.40625,
+        "h": 671.828125
+      },
+      {
+        "selector": "#bang-gia",
+        "y": 1718.234375,
+        "h": 1322.65625
+      },
+      {
+        "selector": "#san-pham-tet",
+        "y": 3068.890625,
+        "h": 789.59375
+      },
+      {
+        "selector": ".vp-home-material-grid",
+        "y": 3158.890625,
+        "h": 621.59375
+      }
+    ]
+  }
+]

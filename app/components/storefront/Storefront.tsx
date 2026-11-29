@@ -1,13 +1,13 @@
 "use client";
 
 import {faqStructuredData,safeSchemaJson} from "../../lib/faq-schema";
-import SampleGallery from "../content/SampleGallery";
+import {homeLabelQuote,homeLabelImage,type HomeLabelPick} from "../../lib/home-label-picker";
+import type {QuoteDraft} from "../../lib/quote-request";
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { Home, Tag, Sticker, CircleDot, BadgeCheck, FileText, Gift, Image as ImageIcon, Upload, HelpCircle, ShoppingBag, Phone, Package, Headphones, Grid2X2, Flower2, Archive, Smartphone, Scissors, Sparkles, Eraser, Images, Video, Menu, BookOpen, X, MapPin, type LucideIcon } from "lucide-react";
 import { useSiteContent } from "../SiteContentProvider";
-import { DEFAULT_MEDIA_COLLECTIONS, type ManagedMediaItem } from "../../lib/media-collections";
 import { CUSTOMER_AVATARS } from "../home/customer-avatars";
 import { SHOPEE_SHOP_URL } from "../../lib/products";
 import { GOOGLE_BUSINESS_PROFILE_EMBED_URL, GOOGLE_BUSINESS_PROFILE_URL } from "../../lib/business-info";
@@ -16,7 +16,7 @@ import QuoteRequestForm from "./QuoteRequestForm";
 import TetDeadlineBanner from "./TetDeadlineBanner";
 import RoundLabelCalculator from "./RoundLabelCalculator";
 import { parseRoundLabelPrices } from "../../lib/round-label-prices";
-import { advertisingItems, featuredImage, catalogProducts, featuredItems, featuredProduct, filterFeatured, pricingPosterAssets, safePublicHref, storefrontFilters, type StorefrontFilter } from "../../lib/storefront";
+import { advertisingItems, catalogProducts, featuredItems, pricingPosterAssets, safePublicHref, type StorefrontFilter } from "../../lib/storefront";
 import "./storefront.css";
 import "./home-tools.css";
 import "./storefront-polish.css";
@@ -42,7 +42,7 @@ function Artwork({box,reference=false,label}:{box:string;reference?:boolean;labe
 }
 
 
-type Modal = {kind:"quote"|"upload"|"order"} | {kind:"poster";index:number} | null;
+type Modal = {kind:"quote"|"upload"|"order"} | {kind:"poster";index:number} | {kind:"sample";pick:HomeLabelPick} | null;
 
 export default function Storefront(){
   const content=useSiteContent();
@@ -51,12 +51,10 @@ export default function Storefront(){
   const [menuOpen,setMenuOpen]=useState(false);
   const [modal,setModal]=useState<Modal>(null);
   const [selectedProduct,setSelectedProduct]=useState("Tem nhãn Tết");
-  const [quoteExtra,setQuoteExtra]=useState<{quantity?:string;note?:string;material?:string}>({});
+  const [quoteExtra,setQuoteExtra]=useState<Partial<QuoteDraft>>({});
   const [showMap,setShowMap]=useState(false);
   const [priceTab,setPriceTab]=useState(0);
-  const [gallery,setGallery]=useState<ManagedMediaItem[]>(DEFAULT_MEDIA_COLLECTIONS.gallery);
   const dialogRef=useRef<HTMLDialogElement>(null);
-  const visible=filterFeatured(filter);
   const zaloUrl=safePublicHref(contact.zaloUrl);
   const callUrl="tel:"+contact.phone.replace(/[^+\d]/g,"");
   const primaryHref=safePublicHref(tetHome.primaryCta.href,"#nhan-bao-gia");
@@ -69,14 +67,13 @@ export default function Storefront(){
     if(!modal && dialog?.open) dialog.close();
   },[modal]);
   useEffect(()=>{
-    const controller=new AbortController();
-    fetch("/api/media/collections?collection=gallery",{cache:"no-store",signal:controller.signal})
-      .then(r=>r.ok?r.json() as Promise<{items: ManagedMediaItem[]}>:null)
-      .then(data=>{if(Array.isArray(data?.items))setGallery(data.items.filter((item:ManagedMediaItem)=>item&&item.kind!=="video"&&typeof item.src==="string"));})
-      .catch(()=>undefined);
-    return ()=>controller.abort();
-  },[]);
-  function openQuote(name:string,extra:{quantity?:string;note?:string;material?:string}={}){setSelectedProduct(name);setQuoteExtra(extra);setModal({kind:"quote"});setMenuOpen(false);}
+    if(!modal)return;
+    const root=document.documentElement,previous=root.style.overflow,previousBody=document.body.style.overflow;
+    root.style.overflow="hidden";document.body.style.overflow="hidden";
+    return ()=>{root.style.overflow=previous;document.body.style.overflow=previousBody;};
+  },[modal]);
+  function openQuote(name:string,extra:Partial<QuoteDraft>={}){setSelectedProduct(name);setQuoteExtra(extra);setModal({kind:"quote"});setMenuOpen(false);}
+  function selectHomeLabel(pick:HomeLabelPick){openQuote(pick.name,homeLabelQuote(pick,content.seasonalThemes.activeId==="tet"));}
   function chooseFilter(value:StorefrontFilter){setFilter(value);setMenuOpen(false);}
   function quoteCta(event:MouseEvent<HTMLAnchorElement>,href:string,name="Tem nhãn Tết"){
     if(href==="#nhan-bao-gia"){event.preventDefault();openQuote(name);}
@@ -97,7 +94,7 @@ export default function Storefront(){
         {navFilter("Tem bạc, tem ánh kim","badge","metal")}
         {navFilter("Ấn phẩm quảng cáo","file","print")}
         {navFilter("Tem dán hộp & túi giấy","gift","pack")}
-        {navLink("Kho mẫu tham khảo","image","#mau-thuc-te")}
+        {navLink("Kho mẫu tham khảo","image","/mau-tem-moi")}
         <p>Công cụ và tiện ích</p>
         {navLink("Công cụ miễn phí","sticker","#cong-cu-mien-phi")}
         <button className="vp-nav" onClick={()=>openQuote("In tem nhãn")}><Icon name="file"/>Báo giá in online</button>
@@ -120,7 +117,7 @@ export default function Storefront(){
         <nav aria-label="Tiện ích nhanh" className="toplinks">
           <button onClick={()=>openQuote("In tem nhãn")}><Icon name="file"/>Báo giá nhanh</button>
           <button onClick={()=>setModal({kind:"upload"})}><Icon name="upload"/>Gửi file in</button>
-          <Link prefetch={false} className="vp-action" href="#mau-thuc-te"><Icon name="image"/>Kho mẫu</Link>
+          <Link prefetch={false} className="vp-action" href="/mau-tem-moi"><Icon name="image"/>Kho mẫu</Link>
           <button onClick={()=>setModal({kind:"order"})}><Icon name="box"/>Đơn hàng</button>
           <Link prefetch={false} className="vp-action" href="#quy-trinh"><Icon name="help"/>Hướng dẫn</Link>
         </nav>
@@ -149,8 +146,13 @@ export default function Storefront(){
 
         <div className="vp-home-service-strip" aria-label="Dịch vụ VinPrint">{[{icon:"headset",title:"Tư vấn chất liệu",detail:"Gợi ý đúng nhu cầu sử dụng"},{icon:"image",title:"Duyệt mẫu trước in",detail:"Xác nhận nội dung và quy cách"},{icon:"grid",title:"Linh hoạt số lượng",detail:"Trao đổi theo từng mẫu in"},{icon:"box",title:"Giao hàng toàn quốc",detail:"Xác nhận lịch và vận chuyển"}].map(item=><div key={item.title}><Icon name={item.icon}/><div><strong>{item.title}</strong><span>{item.detail}</span></div></div>)}</div>
 
-        <TetDeadlineBanner guides/>
-        <SampleGallery items={gallery} compact/>
+        <TetDeadlineBanner guides compact/>
+        <section id="san-pham-tet" aria-labelledby="product-title">
+          <span className="vp-picker-anchor" id="mau-thuc-te" aria-hidden="true"/>
+          <div className="vp-home-products-heading"><h2 id="product-title">{filter==="print"?"Ấn phẩm quảng cáo":"Chọn mẫu tem phù hợp"}</h2><nav aria-label="Lọc sản phẩm">{([{id:"all",label:"Mẫu & chất liệu"},{id:"print",label:"Quảng cáo"}] as const).map(item=><button key={item.id} aria-pressed={item.id==="all"?filter!=="print":filter==="print"} onClick={()=>chooseFilter(item.id)}>{item.label}</button>)}</nav><Link href="/san-pham">Xem tất cả →</Link></div>
+          {filter!=="print"&&<HomeMaterialOverview filter={filter} onSelect={selectHomeLabel} onPreview={pick=>setModal({kind:"sample",pick})}/>}
+          {filter==="print"&&<div className="vp-advertising" aria-label="Danh mục ấn phẩm quảng cáo"><div className="vp-advertising-intro"><Image unoptimized src={productThemeImage("to-roi")} alt="Mẫu thiết kế tờ rơi và ấn phẩm quảng cáo Tết" width={400} height={300}/><div><h3>Ấn phẩm cho cửa hàng & sự kiện</h3><p>Chọn loại ấn phẩm để chuẩn bị yêu cầu in. Xưởng xác nhận chất liệu, kích thước, số lượng và thời gian trước khi báo giá.</p></div></div><div className="vp-advertising-grid">{advertisingItems.map(item=><article key={item.name}><Icon name={item.icon}/><h3>{item.name}</h3><p>{item.description}</p><button onClick={()=>openQuote(item.name)} aria-label={"Yêu cầu báo giá "+item.name}>Yêu cầu báo giá →</button></article>)}</div></div>}
+        </section>
 
         <section className="vp-info-section" id="bang-gia" aria-labelledby="pricing-title">
           <div className="vp-section-top"><div><h2 id="pricing-title">{pricing.title}</h2><p>{pricing.subtitle}</p></div><button onClick={()=>openQuote("In tem nhãn theo quy cách")}>{pricing.quoteCtaLabel} →</button></div>
@@ -168,22 +170,7 @@ export default function Storefront(){
           <ul className="vp-benefit-list">{pricing.benefits.map((text,i)=><li key={i}>✓ {text}</li>)}</ul>
         </section>
 
-        <section id="san-pham-tet" aria-labelledby="product-title">
-          <div className="vp-home-products-heading"><h2 id="product-title">{filter==="all"?"Chọn tem phù hợp với sản phẩm":filter==="print"?"Ấn phẩm quảng cáo":filter==="tet"?"Mẫu tem Tết":storefrontFilters.find(f=>f.id===filter)?.label||"Tem nhãn VinPrint"}</h2><nav aria-label="Lọc sản phẩm">{([{id:"all",label:"Tem nhãn"},{id:"print",label:"Quảng cáo"},{id:"tet",label:"Mẫu Tết"}] as const).map(item=><button key={item.id} aria-pressed={filter===item.id} onClick={()=>chooseFilter(item.id)}>{item.label}</button>)}</nav><Link href="/san-pham">Xem tất cả →</Link></div>
-          {filter==="all"&&<HomeMaterialOverview/>}
-          {filter==="print"&&<div className="vp-advertising" aria-label="Danh mục ấn phẩm quảng cáo"><div className="vp-advertising-intro"><Image unoptimized src={productThemeImage("to-roi")} alt="Mẫu thiết kế tờ rơi và ấn phẩm quảng cáo Tết" width={400} height={300}/><div><h3>Ấn phẩm cho cửa hàng & sự kiện</h3><p>Chọn loại ấn phẩm để chuẩn bị yêu cầu in. Xưởng xác nhận chất liệu, kích thước, số lượng và thời gian trước khi báo giá.</p></div></div><div className="vp-advertising-grid">{advertisingItems.map(item=><article key={item.name}><Icon name={item.icon}/><h3>{item.name}</h3><p>{item.description}</p><button onClick={()=>openQuote(item.name)} aria-label={"Yêu cầu báo giá "+item.name}>Yêu cầu báo giá →</button></article>)}</div></div>}
-          {filter!=="all"&&<div className="product-grid" id="grid">{visible.map(item=>{
-            const product=featuredProduct(item);
-            return <article className="product" key={item.id}>
-              <Link prefetch={false} className="art vp-art-link" href={item.href}><Image unoptimized src={featuredImage(item)} alt={item.name+" — ảnh minh họa thiết kế Tết"} width={400} height={300} className="vp-themed-thumbnail"/><span className="ribbon">{item.badge}</span></Link>
-              <h3><Link prefetch={false} href={item.href}>{item.name}</Link></h3><p>{item.description}</p>
-              <button onClick={()=>openQuote(item.name)} aria-label={"Xem và báo giá "+item.name}>Xem & báo giá →</button>
-              <span className="vp-product-source">Chất liệu: {product.name}</span>
-            </article>;
-          })}</div>}
-          {filter!=="print"&&filter!=="all"&&<p className="vp-art-caption">Hình Tết minh họa thiết kế. Xem quy cách, giá tham khảo hoặc gửi yêu cầu để xưởng xác nhận.</p>}
-          {filter!=="print"&&filter!=="all"&&<Link prefetch={false} className="vp-inline-link" href="/nganh/tem-nhan-tet">Tư vấn in tem Tết, thời gian nhận hàng và cách chuẩn bị file →</Link>}
-        </section>
+
 
 
 
@@ -231,6 +218,7 @@ export default function Storefront(){
       </div>}
       {modal?.kind==="upload"&&<div id="dialog-content"><h2>Gửi file in cho VinPrint</h2><p>Gửi trực tiếp qua Zalo để xưởng kiểm tra file và xác nhận quy cách trước khi in.</p><ol className="vp-upload-steps"><li>Chuẩn bị file PDF, AI, CDR hoặc ảnh rõ nét; kèm font nếu file cần chỉnh sửa.</li><li>Ghi kích thước, chất liệu, số lượng mỗi mẫu và ngày cần nhận.</li><li>Mở Zalo, đính kèm file và gửi tin nhắn cho VinPrint.</li></ol><Link prefetch={false} className="red vp-action vp-zalo-link" href={zaloUrl} target="_blank" rel="noreferrer" onClick={()=>trackEvent("click_zalo",{position:"tet_upload"})}>Mở Zalo gửi file →</Link><Link prefetch={false} className="vp-inline-link" href="/huong-dan/chon-kich-thuoc-tem">Xem hướng dẫn chuẩn bị kích thước</Link><p className="vp-fine">Không có bước tải file lên website trong luồng này.</p></div>}
       {modal?.kind==="order"&&<div id="dialog-content"><h2>Hỗ trợ đơn hàng</h2><p>Gửi mã đơn, tên hoặc số điện thoại đặt hàng qua Zalo để VinPrint kiểm tra và phản hồi tình trạng đơn.</p><Link prefetch={false} className="red vp-action vp-zalo-link" href={zaloUrl} target="_blank" rel="noreferrer" onClick={()=>trackEvent("click_zalo",{position:"tet_order"})}>Nhắn Zalo hỗ trợ đơn hàng →</Link><p>Đơn đặt qua Shopee có thể kiểm tra trong mục Đơn mua của ứng dụng Shopee.</p><Link prefetch={false} href={callUrl}>Gọi xưởng: {contact.phoneDisplay}</Link></div>}
+      {modal?.kind==="sample"&&<div className="vp-picker-preview" id="dialog-content"><h2>{modal.pick.name}</h2><Image unoptimized src={homeLabelImage(modal.pick,content.seasonalThemes.activeId==="tet")} width={750} height={750} alt={modal.pick.name+" — ảnh minh họa AI"}/><p>{modal.pick.description} Hình minh họa, xưởng chỉnh theo thương hiệu của bạn.</p><button className="vp-picker-select" onClick={()=>selectHomeLabel(modal.pick)}>Dùng mẫu này & nhận báo giá</button></div>}
       {modal?.kind==="poster"&&<div className="vp-poster-dialog"><h2>{pricing.posters[modal.index]?.title}</h2><Image unoptimized src={pricingPosterAssets[modal.index].src} width={pricingPosterAssets[modal.index].width} height={pricingPosterAssets[modal.index].height} alt={pricing.posters[modal.index]?.title||"Bảng giá VinPrint"}/><p>{pricing.disclaimer}</p></div>}
     </dialog>
   </div>;

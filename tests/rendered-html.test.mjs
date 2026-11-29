@@ -377,11 +377,14 @@ test("homepage publishes four detailed pricing posters with a wholesale path", a
   assert.match(html, /So sánh cả 10 loại/);
 });
 
-test("mobile-first homepage order: samples, then pricing, then materials; one shared quote form", async () => {
+test("mobile-first homepage: one combined sample/material picker before pricing", async () => {
   const html = await (await render()).text();
   const at = (pattern) => html.search(pattern);
   assert.ok(at(/id="mau-thuc-te"/) > 0 && at(/id="mau-thuc-te"/) < at(/id="bang-gia"/));
-  assert.ok(at(/id="bang-gia"/) < at(/id="san-pham-tet"/));
+  assert.ok(at(/id="san-pham-tet"/) < at(/id="bang-gia"/));
+  assert.equal((html.match(/data-home-label-picker/g)||[]).length,1);
+  assert.doesNotMatch(html,/vp-samples-home/);
+  assert.match(html,/Chọn mẫu &amp; báo giá|Chọn mẫu & báo giá/);
   assert.ok(at(/id="san-pham-tet"/) < at(/id="cong-cu-mien-phi"/));
   assert.equal((html.match(/role="tabpanel"/g) || []).length, 4);
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
