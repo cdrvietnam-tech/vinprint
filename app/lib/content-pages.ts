@@ -134,3 +134,6 @@ export const guidePages: Record<string, ContentPageData> = {
   ]},
 };
 
+
+import { enrichContentPages } from "./content-enrichment";
+enrichContentPages(industryPages, guidePages);

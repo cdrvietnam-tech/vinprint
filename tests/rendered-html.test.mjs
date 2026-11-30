@@ -122,7 +122,7 @@ test("catalog renders all ten verified products without unsupported service clai
 });
 
 test("three guides share the approved storefront frame and expose section anchors in HTML", async () => {
-  for (const [slug, count] of [["chon-chat-lieu-tem",5],["chon-kich-thuoc-tem",3],["ky-thuat-in-tem",4]]) {
+  for (const [slug, count] of [["chon-chat-lieu-tem",5],["chon-kich-thuoc-tem",6],["ky-thuat-in-tem",7]]) {
     const response = await render(`/huong-dan/${slug}`);
     assert.equal(response.status, 200);
     const html = await response.text();
@@ -761,4 +761,16 @@ test("large format service routes expose real content and Service schema without
   const response=await render("/in-kho-lon/"+slug);assert.equal(response.status,200);const html=await response.text();assert.match(html,new RegExp('https://vinprint.vn/in-kho-lon/'+slug));assert.match(html,/Chuẩn bị yêu cầu để báo đúng giá/);assert.match(html,/Báo giá theo quy cách/);const schemas=[...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));const schema=schemas.find(s=>s["@type"]==="Service");assert.ok(schema);assert.equal(schema.offers,undefined);
  }
  assert.equal((await render("/in-kho-lon/khong-co")).status,404);
+});
+
+test("industry and guide pages carry enriched content: comparison table, FAQ schema and related links", async () => {
+  for (const path of ["/nganh/thuc-pham", "/nganh/do-uong", "/nganh/chai-lo", "/nganh/handmade", "/nganh/my-pham", "/huong-dan/chon-kich-thuoc-tem", "/huong-dan/ky-thuat-in-tem"]) {
+    const response = await render(path);
+    assert.equal(response.status, 200, path);
+    const html = await response.text();
+    assert.match(html, /"@type":"FAQPage"/, path);
+    assert.match(html, /Xem thêm/, path);
+    assert.equal((html.match(/<h1[ >]/g) || []).length, 1, path);
+    if (path !== "/nganh/my-pham") assert.match(html, /<table/, path);
+  }
 });
