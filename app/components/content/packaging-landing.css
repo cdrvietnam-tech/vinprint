@@ -1,0 +1,78 @@
+.vinprint-storefront .vp-pack-page{padding:20px 22px 0;max-width:1450px;margin:auto;color:var(--ink)}
+.vinprint-storefront .vp-pack-page :is(h1,h2,h3,p,figure){margin-top:0}
+.vinprint-storefront .vp-pack-breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:12px;line-height:1.7;margin:0 0 20px;color:#79666f}
+.vinprint-storefront .vp-pack-breadcrumb a{display:inline-flex;align-items:center;min-height:36px;color:var(--red)}
+.vinprint-storefront .vp-pack-hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:28px;padding:26px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,#fff7ee,#fffdfb)}
+.vinprint-storefront .vp-pack-hero>*{min-width:0}
+.vinprint-storefront .vp-pack-eyebrow{font-size:11px;line-height:1.7;font-weight:700;color:#9e4229;margin:0 0 12px}
+.vinprint-storefront .vp-pack-hero h1{font-size:clamp(29px,2.9vw,42px);line-height:1.25;letter-spacing:-.8px;font-weight:800;color:var(--red);margin:0 0 14px}
+.vinprint-storefront .vp-pack-lead{font-size:14px;line-height:1.85;color:#5f5159;margin:0 0 16px}
+.vinprint-storefront .vp-pack-points{display:grid;gap:7px;padding:0;list-style:none;font-size:12px;line-height:1.7;color:#79666f;margin:0 0 18px}
+.vinprint-storefront .vp-pack-points li::before{content:"✓";color:var(--red);margin-right:8px;font-weight:800}
+.vinprint-storefront .vp-pack-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin-bottom:12px}
+.vinprint-storefront .vp-pack-actions button{min-height:48px;font-size:13px;padding:10px 18px}
+.vinprint-storefront .vp-pack-actions a{display:inline-flex;align-items:center;min-height:44px;font-size:12px;color:var(--red);font-weight:700}
+.vinprint-storefront .vp-pack-page .vp-pack-small{font-size:11px;line-height:1.8;color:#806b73;margin:12px 0 0}
+.vinprint-storefront .vp-pack-hero-media{margin:0}
+.vinprint-storefront .vp-pack-image{display:block;position:relative;width:100%;border:0;border-radius:13px;padding:0;overflow:hidden;background:#fff5ea;color:var(--red)}
+.vinprint-storefront .vp-pack-image img{display:block;width:100%;height:auto;object-fit:contain}
+.vinprint-storefront .vp-pack-image>span{position:absolute;right:10px;bottom:10px;display:inline-flex;align-items:center;gap:5px;padding:6px 10px;border-radius:20px;background:#fffdf8ed;color:var(--red);font-size:10px;font-weight:700}
+.vinprint-storefront .vp-pack-image svg{width:15px;height:15px}
+.vinprint-storefront .vp-pack-hero-media figcaption{font-size:10px;line-height:1.7;color:#806b73;margin-top:8px}
+.vinprint-storefront .vp-pack-toc{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 26px}
+.vinprint-storefront .vp-pack-toc a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 15px;border:1px solid var(--line);background:#fffaf6;border-radius:24px;font-size:12px;color:var(--red);font-weight:600}
+.vinprint-storefront .vp-pack-section{margin:0 0 28px;scroll-margin-top:88px}
+.vinprint-storefront .vp-pack-section h2,.vinprint-storefront .vp-pack-callout h2{font-size:25px;line-height:1.45;letter-spacing:-.4px;color:var(--red);margin:0 0 10px}
+.vinprint-storefront .vp-pack-heading{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:18px}
+.vinprint-storefront .vp-pack-heading p{font-size:13px;line-height:1.8;color:#79666f;margin:0;max-width:72ch}
+.vinprint-storefront .vp-pack-heading>span{white-space:nowrap;color:#947d70;font-size:10px}
+.vinprint-storefront .vp-pack-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.vinprint-storefront .vp-pack-grid article{border:1px solid var(--line);border-radius:15px;background:#fff;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.vinprint-storefront .vp-pack-grid .vp-pack-image{border-radius:0;aspect-ratio:1;flex-shrink:0}
+.vinprint-storefront .vp-pack-grid .vp-pack-image img{height:100%;object-fit:contain}
+.vinprint-storefront .vp-pack-card-copy{display:flex;flex-direction:column;flex:1;padding:17px}
+.vinprint-storefront .vp-pack-card-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:10px;line-height:1.6;color:#96765f;margin-bottom:7px}
+.vinprint-storefront .vp-pack-card-copy h3{font-size:19px;line-height:1.5;color:var(--red);margin:0 0 8px;font-weight:800}
+.vinprint-storefront .vp-pack-card-copy p{font-size:12px;line-height:1.85;color:#79666f;margin:0 0 10px}
+.vinprint-storefront .vp-pack-card-copy .vp-pack-position{font-size:11px;line-height:1.7;margin-top:auto;padding-top:4px}
+.vinprint-storefront .vp-pack-card-copy button{width:100%;min-height:46px;font-size:12px;padding:9px 10px}
+.vinprint-storefront .vp-pack-card-copy> a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;color:var(--red);font-size:11px;font-weight:600;margin-top:5px}
+.vinprint-storefront .vp-pack-material{padding:24px;border:1px solid var(--line);border-radius:16px;background:#fff9f3}
+.vinprint-storefront .vp-pack-material-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.vinprint-storefront .vp-pack-material-grid>div{padding:16px;border:1px solid #efdfd1;background:#fff;border-radius:12px}
+.vinprint-storefront .vp-pack-material-grid h3{font-size:15px;line-height:1.5;color:#a01d26;margin:0 0 8px}
+.vinprint-storefront .vp-pack-material-grid p{font-size:12px;line-height:1.85;color:#79666f;margin:0 0 8px}
+.vinprint-storefront .vp-pack-material-grid a,.vinprint-storefront .vp-pack-measure-note a{display:inline-flex;align-items:center;min-height:44px;color:var(--red);font-size:12px;font-weight:600}
+.vinprint-storefront .vp-pack-material-choice{display:flex;align-items:flex-end;gap:16px;margin-top:20px}
+.vinprint-storefront .vp-pack-material-choice label{display:grid;gap:7px;flex:1;max-width:450px;min-width:0;font-size:12px;font-weight:700;color:#79666f}
+.vinprint-storefront .vp-pack-material-choice select{width:100%;min-width:0;min-height:46px;padding:10px 12px;border:1px solid #e3cabc;border-radius:10px;background:#fff;color:var(--ink);font-size:16px}
+.vinprint-storefront .vp-pack-material-choice button{min-height:46px;font-size:12px;white-space:normal}
+.vinprint-storefront .vp-pack-checklist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:18px 0}
+.vinprint-storefront .vp-pack-checklist li{padding:18px;background:#fff;border:1px solid var(--line);border-radius:14px;min-width:0}
+.vinprint-storefront .vp-pack-checklist li>svg{width:26px;height:26px;color:var(--red);margin-bottom:12px}
+.vinprint-storefront .vp-pack-checklist h3{font-size:15px;line-height:1.5;margin:0 0 8px;color:#9e1a26}
+.vinprint-storefront .vp-pack-checklist p,.vinprint-storefront .vp-pack-measure-note p{font-size:12px;line-height:1.85;color:#79666f;margin:0}
+.vinprint-storefront .vp-pack-measure-note{padding:17px 20px;border-left:3px solid #d6a14e;background:#fff3df;border-radius:0 12px 12px 0;font-size:14px;line-height:1.6}
+.vinprint-storefront .vp-pack-measure-note strong{display:block;margin-bottom:6px;color:#8e5126}
+.vinprint-storefront .vp-pack-reading,.vinprint-storefront .vp-pack-faq{padding:24px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.vinprint-storefront .vp-pack-page details{border-bottom:1px solid #f0e2d9;padding:10px 0}
+.vinprint-storefront .vp-pack-page details:last-of-type{border-bottom:0}
+.vinprint-storefront .vp-pack-page details summary{min-height:44px;padding:10px 0;cursor:pointer;font-size:14px;font-weight:700;line-height:1.7;color:#902833}
+.vinprint-storefront .vp-pack-page details p,.vinprint-storefront .vp-pack-page details li{font-size:13px;line-height:1.9;color:#79666f}
+.vinprint-storefront .vp-pack-page details p{margin:8px 0 12px}
+.vinprint-storefront .vp-pack-page details ul{padding-left:20px}
+.vinprint-storefront .vp-pack-callout{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px;border-radius:16px;background:#ffeae6;border:1px solid #efd0c6;margin:26px 0}
+.vinprint-storefront .vp-pack-callout p{font-size:13px;line-height:1.8;color:#79666f;margin:0;max-width:70ch}
+.vinprint-storefront .vp-pack-callout button{min-height:48px;font-size:13px;flex-shrink:0}
+.vinprint-storefront .vp-pack-related{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:20px}
+.vinprint-storefront .vp-pack-related a{display:inline-flex;align-items:center;min-height:44px;color:var(--red);font-size:12px;line-height:1.7}
+.vinprint-storefront .vp-pack-preview{width:min(860px,calc(100% - 20px));max-width:none;max-height:calc(100dvh - 20px);padding:0 16px 14px;border-radius:16px;background:#fffaf5;overflow:auto}
+.vinprint-storefront .vp-pack-preview-head{display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;background:#fffaf5;z-index:1;padding:10px 0}
+.vinprint-storefront .vp-pack-preview-head h2{font-size:17px;margin:0;line-height:1.5}
+.vinprint-storefront .vp-pack-preview-head button{width:44px;min-height:44px;padding:0;flex-shrink:0}
+.vinprint-storefront .vp-pack-preview>img{display:block;width:100%;height:auto;max-height:calc(100dvh - 180px);object-fit:contain;border-radius:10px}
+.vinprint-storefront .vp-pack-preview>p{font-size:11px;line-height:1.7;margin:10px 0 0;color:#79666f}
+@media(max-width:1100px){.vinprint-storefront .vp-pack-hero{grid-template-columns:1fr;gap:18px}.vinprint-storefront .vp-pack-hero-media{order:-1}.vinprint-storefront .vp-pack-hero-media .vp-pack-image img{max-height:440px}.vinprint-storefront .vp-pack-material-grid{gap:12px}.vinprint-storefront .vp-pack-checklist{grid-template-columns:1fr}.vinprint-storefront .vp-pack-checklist li{display:flex;align-items:flex-start;gap:14px}.vinprint-storefront .vp-pack-checklist li>svg{flex-shrink:0;margin:0}.vinprint-storefront .vp-pack-callout{align-items:flex-start;flex-direction:column}}
+@media(max-width:700px){.vinprint-storefront .vp-pack-page{padding:14px 12px 0}.vinprint-storefront .vp-pack-breadcrumb{margin-bottom:12px;gap:7px;font-size:11px}.vinprint-storefront .vp-pack-hero{padding:14px;gap:16px;border-radius:15px}.vinprint-storefront .vp-pack-hero h1{font-size:28px;letter-spacing:-.5px}.vinprint-storefront .vp-pack-lead{font-size:13px}.vinprint-storefront .vp-pack-points{font-size:11px}.vinprint-storefront .vp-pack-actions{display:grid;grid-template-columns:1fr}.vinprint-storefront .vp-pack-actions button{font-size:12px}.vinprint-storefront .vp-pack-actions a{justify-content:center}.vinprint-storefront .vp-pack-small{font-size:10px}.vinprint-storefront .vp-pack-heading{display:block}.vinprint-storefront .vp-pack-heading>span{display:block;margin-top:5px}.vinprint-storefront .vp-pack-section h2,.vinprint-storefront .vp-pack-callout h2{font-size:21px}.vinprint-storefront .vp-pack-toc{gap:6px;margin:16px 0 22px}.vinprint-storefront .vp-pack-toc a{font-size:11px;padding:7px 11px}.vinprint-storefront .vp-pack-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}.vinprint-storefront .vp-pack-card-copy{padding:11px}.vinprint-storefront .vp-pack-card-copy h3{font-size:15px}.vinprint-storefront .vp-pack-card-copy p{font-size:11px;line-height:1.8}.vinprint-storefront .vp-pack-card-copy .vp-pack-position{font-size:10px}.vinprint-storefront .vp-pack-card-copy button{font-size:10px;padding:8px 5px;gap:4px;min-height:44px}.vinprint-storefront .vp-pack-card-copy button svg{width:14px;height:14px}.vinprint-storefront .vp-pack-grid article:last-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center}.vinprint-storefront .vp-pack-material,.vinprint-storefront .vp-pack-reading,.vinprint-storefront .vp-pack-faq{padding:18px 14px}.vinprint-storefront .vp-pack-material-grid{grid-template-columns:1fr;gap:10px}.vinprint-storefront .vp-pack-material-grid>div{padding:14px}.vinprint-storefront .vp-pack-material-choice{flex-direction:column;align-items:stretch;gap:12px}.vinprint-storefront .vp-pack-material-choice label{max-width:none}.vinprint-storefront .vp-pack-checklist{gap:10px}.vinprint-storefront .vp-pack-checklist li{padding:15px}.vinprint-storefront .vp-pack-measure-note{padding:15px;font-size:13px}.vinprint-storefront .vp-pack-page details summary{font-size:13px}.vinprint-storefront .vp-pack-callout{padding:19px 15px;gap:16px}.vinprint-storefront .vp-pack-callout button{width:100%;font-size:12px}.vinprint-storefront .vp-pack-related{gap:4px 12px}.vinprint-storefront .vp-pack-preview-head h2{font-size:15px}}
+.vinprint-storefront .vp-pack-actions button{display:inline-flex;align-items:center;justify-content:center;gap:8px}.vinprint-storefront .vp-pack-actions button svg{width:18px;height:18px;flex-shrink:0}
+.vinprint-storefront .vp-pack-card-copy button{display:inline-flex;align-items:center;justify-content:center;gap:8px}.vinprint-storefront .vp-pack-card-copy button svg{width:18px;height:18px;flex-shrink:0}

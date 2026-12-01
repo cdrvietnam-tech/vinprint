@@ -158,11 +158,11 @@ export const seasonalPages: Record<string, ContentPageData> = {
   },
   "sticker-hop-qua-tet": {
     slug: "sticker-hop-qua-tet",
-    title: "In sticker logo dán hộp quà Tết cho shop và doanh nghiệp",
-    description: "In sticker logo, tem niêm phong và tem chúc Tết dán hộp quà, túi giấy, ly bình quà tặng. Tem vàng ánh kim, UV DTF nổi, nhận số lượng ít.",
+    title: "Tem dán hộp & túi giấy",
+    description: "Xem mẫu tem logo dán hộp quà, túi giấy, tem niêm phong và tem ánh kim phong cách Tết. Chọn ý tưởng, vật liệu và gửi mẫu kèm yêu cầu báo giá theo quy cách.",
     eyebrow: "Theo mùa · Quà Tết",
     intro: "Một chiếc sticker logo đúng chất liệu giúp hộp quà có sẵn trở thành quà mang thương hiệu của bạn mà không cần in riêng cả lô hộp.",
-    updatedAt: SEASON_UPDATED_AT,
+    updatedAt: "2026-12-01",
     sections: [
       {
         heading: "Biến hộp quà có sẵn thành quà mang thương hiệu",
@@ -205,6 +205,8 @@ export const seasonalPages: Record<string, ContentPageData> = {
       },
     ],
     faqs: [
+      {q:"Mẫu trên trang là in tem hay in cả hộp và túi?",a:"Các hình minh họa cách dùng tem dán trên hộp và túi có sẵn. Nếu cần in cả hộp hoặc túi, ghi riêng trong yêu cầu để xưởng xác nhận phạm vi, vật liệu và báo giá."},
+      {q:"Tem niêm phong có phải tem chống giả không?",a:"Không mặc định. Tem niêm phong trong bài minh họa cách bắc qua mép mở hộp. Nếu cần kiểm soát mở hộp hoặc dấu hiệu bóc, nói rõ yêu cầu để xưởng tư vấn và thử đúng vật liệu."},
       { q: "UV DTF dán được trên hộp giấy không?", a: "UV DTF phù hợp bề mặt cứng và tương đối phẳng như hộp cứng, thủy tinh, kim loại, gỗ. Với hộp giấy mềm hoặc bề mặt sần, nên thử mẫu trước hoặc chọn tem ánh kim." },
       { q: "Doanh nghiệp cần vài chục hộp quà có đặt in được không?", a: "Được. VinPrint nhận số lượng ít; hãy gửi kích thước và số lượng để xưởng tư vấn cách sắp khổ in phù hợp." },
       { q: "Có in tên từng đối tác lên tem chúc Tết được không?", a: "Hãy gửi danh sách tên và mẫu thiết kế qua Zalo để xưởng kiểm tra khả năng in nhiều nội dung khác nhau và báo giá theo quy cách thực tế." },
