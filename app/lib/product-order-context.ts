@@ -1,4 +1,4 @@
-export const productOrderUpdatedAt = "2026-11-28";
+export const productOrderUpdatedAt = "2026-12-01";
 export type OrderContext = { related: string[]; checks: { label: string; text: string }[] };
 export const productOrderContext: Record<string, OrderContext> = {
   "tem-giay": { related:["tem-nhua-chong-nuoc","tem-phu-san-pham","sticker-trang-tri"],checks:[

@@ -1,0 +1,378 @@
+[
+  {
+    "route": "/san-pham/tem-uv-dtf",
+    "status": 200,
+    "title": "Tem UV DTF nổi",
+    "photos": [
+      {
+        "src": "/images/tet-2027/products/tem-uv-dtf.webp",
+        "alt": "Mẫu minh họa thiết kế Tem UV DTF nổi"
+      },
+      {
+        "src": "/images/tet-2027/materials/clear.webp",
+        "alt": "Mẫu minh họa Tem nhựa trong"
+      },
+      {
+        "src": "/images/tet-2027/materials/metal.webp",
+        "alt": "Mẫu minh họa Tem vàng ánh kim"
+      },
+      {
+        "src": "/images/tet-2027/products/sticker-trang-tri.webp",
+        "alt": "Mẫu minh họa Sticker trang trí"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/san-pham/tem-giay",
+    "status": 200,
+    "title": "Tem nhãn giấy",
+    "photos": [
+      {
+        "src": "/images/tet-2027/materials/paper.webp",
+        "alt": "Mẫu minh họa thiết kế Tem nhãn giấy"
+      },
+      {
+        "src": "/images/tet-2027/materials/plastic.webp",
+        "alt": "Mẫu minh họa Tem nhựa chống nước"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-phu-san-pham.webp",
+        "alt": "Mẫu minh họa Tem phụ sản phẩm"
+      },
+      {
+        "src": "/images/tet-2027/products/sticker-trang-tri.webp",
+        "alt": "Mẫu minh họa Sticker trang trí"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/san-pham/tem-nhua-chong-nuoc",
+    "status": 200,
+    "title": "Tem nhựa chống nước",
+    "photos": [
+      {
+        "src": "/images/tet-2027/materials/plastic.webp",
+        "alt": "Mẫu minh họa thiết kế Tem nhựa chống nước"
+      },
+      {
+        "src": "/images/tet-2027/materials/clear.webp",
+        "alt": "Mẫu minh họa Tem nhựa trong"
+      },
+      {
+        "src": "/images/tet-2027/materials/paper.webp",
+        "alt": "Mẫu minh họa Tem nhãn giấy"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-phu-san-pham.webp",
+        "alt": "Mẫu minh họa Tem phụ sản phẩm"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/san-pham/tem-nhua-trong",
+    "status": 200,
+    "title": "Tem nhựa trong",
+    "photos": [
+      {
+        "src": "/images/tet-2027/materials/clear.webp",
+        "alt": "Mẫu minh họa thiết kế Tem nhựa trong"
+      },
+      {
+        "src": "/images/tet-2027/materials/plastic.webp",
+        "alt": "Mẫu minh họa Tem nhựa chống nước"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-uv-dtf.webp",
+        "alt": "Mẫu minh họa Tem UV DTF nổi"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-phu-san-pham.webp",
+        "alt": "Mẫu minh họa Tem phụ sản phẩm"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/san-pham/tem-bac",
+    "status": 200,
+    "title": "Tem bạc ánh kim",
+    "photos": [
+      {
+        "src": "/images/tet-2027/products/tem-bac.webp",
+        "alt": "Mẫu minh họa thiết kế Tem bạc ánh kim"
+      },
+      {
+        "src": "/images/tet-2027/materials/metal.webp",
+        "alt": "Mẫu minh họa Tem vàng ánh kim"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-7-mau.webp",
+        "alt": "Mẫu minh họa Tem hologram 7 màu"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-phu-san-pham.webp",
+        "alt": "Mẫu minh họa Tem phụ sản phẩm"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/san-pham/tem-vang",
+    "status": 200,
+    "title": "Tem vàng ánh kim",
+    "photos": [
+      {
+        "src": "/images/tet-2027/materials/metal.webp",
+        "alt": "Mẫu minh họa thiết kế Tem vàng ánh kim"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-bac.webp",
+        "alt": "Mẫu minh họa Tem bạc ánh kim"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-7-mau.webp",
+        "alt": "Mẫu minh họa Tem hologram 7 màu"
+      },
+      {
+        "src": "/images/tet-2027/materials/paper.webp",
+        "alt": "Mẫu minh họa Tem nhãn giấy"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/san-pham/tem-7-mau",
+    "status": 200,
+    "title": "Tem hologram 7 màu",
+    "photos": [
+      {
+        "src": "/images/tet-2027/products/tem-7-mau.webp",
+        "alt": "Mẫu minh họa thiết kế Tem hologram 7 màu"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-bac.webp",
+        "alt": "Mẫu minh họa Tem bạc ánh kim"
+      },
+      {
+        "src": "/images/tet-2027/materials/metal.webp",
+        "alt": "Mẫu minh họa Tem vàng ánh kim"
+      },
+      {
+        "src": "/images/tet-2027/products/sticker-trang-tri.webp",
+        "alt": "Mẫu minh họa Sticker trang trí"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/san-pham/tem-bao-hanh",
+    "status": 200,
+    "title": "Tem bảo hành",
+    "photos": [
+      {
+        "src": "/images/tet-2027/products/tem-bao-hanh.webp",
+        "alt": "Mẫu minh họa thiết kế Tem bảo hành"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-phu-san-pham.webp",
+        "alt": "Mẫu minh họa Tem phụ sản phẩm"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-bac.webp",
+        "alt": "Mẫu minh họa Tem bạc ánh kim"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-7-mau.webp",
+        "alt": "Mẫu minh họa Tem hologram 7 màu"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/san-pham/tem-phu-san-pham",
+    "status": 200,
+    "title": "Tem phụ sản phẩm",
+    "photos": [
+      {
+        "src": "/images/tet-2027/products/tem-phu-san-pham.webp",
+        "alt": "Mẫu minh họa thiết kế Tem phụ sản phẩm"
+      },
+      {
+        "src": "/images/tet-2027/materials/paper.webp",
+        "alt": "Mẫu minh họa Tem nhãn giấy"
+      },
+      {
+        "src": "/images/tet-2027/materials/plastic.webp",
+        "alt": "Mẫu minh họa Tem nhựa chống nước"
+      },
+      {
+        "src": "/images/tet-2027/materials/clear.webp",
+        "alt": "Mẫu minh họa Tem nhựa trong"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/san-pham/sticker-trang-tri",
+    "status": 200,
+    "title": "Sticker trang trí",
+    "photos": [
+      {
+        "src": "/images/tet-2027/products/sticker-trang-tri.webp",
+        "alt": "Mẫu minh họa thiết kế Sticker trang trí"
+      },
+      {
+        "src": "/images/tet-2027/materials/paper.webp",
+        "alt": "Mẫu minh họa Tem nhãn giấy"
+      },
+      {
+        "src": "/images/tet-2027/materials/plastic.webp",
+        "alt": "Mẫu minh họa Tem nhựa chống nước"
+      },
+      {
+        "src": "/images/tet-2027/products/tem-uv-dtf.webp",
+        "alt": "Mẫu minh họa Tem UV DTF nổi"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/in-kho-lon",
+    "status": 200,
+    "title": "In khổ lớn & ấn phẩm sự kiện",
+    "photos": [
+      {
+        "src": "/images/large-format-tet/banner.webp",
+        "alt": "In banner, băng rôn — ảnh minh họa AI"
+      },
+      {
+        "src": "/images/large-format-tet/standee.webp",
+        "alt": "In standee — ảnh minh họa AI"
+      },
+      {
+        "src": "/images/large-format-tet/menu-formex.webp",
+        "alt": "In menu formex — ảnh minh họa AI"
+      },
+      {
+        "src": "/images/large-format-tet/hashtag.webp",
+        "alt": "In hashtag cầm tay — ảnh minh họa AI"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/in-kho-lon/banner-bang-ron",
+    "status": 200,
+    "title": "In banner, băng rôn",
+    "photos": [
+      {
+        "src": "/images/large-format-tet/banner.webp",
+        "alt": "In banner, băng rôn — ảnh minh họa AI"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/in-kho-lon/standee",
+    "status": 200,
+    "title": "In standee",
+    "photos": [
+      {
+        "src": "/images/large-format-tet/standee.webp",
+        "alt": "In standee — ảnh minh họa AI"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/in-kho-lon/menu-formex",
+    "status": 200,
+    "title": "In menu formex",
+    "photos": [
+      {
+        "src": "/images/large-format-tet/menu-formex.webp",
+        "alt": "In menu formex — ảnh minh họa AI"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/in-kho-lon/hashtag-cam-tay",
+    "status": 200,
+    "title": "In hashtag cầm tay",
+    "photos": [
+      {
+        "src": "/images/large-format-tet/hashtag.webp",
+        "alt": "In hashtag cầm tay — ảnh minh họa AI"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  },
+  {
+    "route": "/?danh-muc=print#san-pham-tet",
+    "status": 200,
+    "title": "In tem nhãn Tết lấy liền tại TP.HCMIn ấn chuẩn TếtNâng tầm thương hiệu",
+    "photos": [
+      {
+        "src": "/images/tet-2027/products/to-roi.webp",
+        "alt": "Mẫu thiết kế tờ rơi và ấn phẩm quảng cáo Tết"
+      },
+      {
+        "src": "/images/tet-2027/pricing/peel-label.webp",
+        "alt": "Bóc tem tròn từ lớp đế chung — ảnh minh họa"
+      },
+      {
+        "src": "/images/avatars/review-hong.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/avatars/review-tuan.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/avatars/review-yen.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/avatars/review-hong.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/avatars/review-tuan.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/avatars/review-yen.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/avatars/hero-customer-4.webp",
+        "alt": ""
+      },
+      {
+        "src": "/images/zalo-qr.png",
+        "alt": "Mã QR Zalo VinPrint"
+      }
+    ],
+    "overflow": false,
+    "theme": "tet"
+  }
+]

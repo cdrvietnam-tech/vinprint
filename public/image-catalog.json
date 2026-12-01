@@ -1474,6 +1474,201 @@
       ]
     },
     {
+      "path": "/images/product-applications-tet/brochure-application.webp",
+      "title": "Brochure Application",
+      "category": "advertising",
+      "categoryLabel": "Ấn phẩm quảng cáo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 84358,
+      "usages": [
+        {
+          "href": "/an-pham-quang-cao",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/clear-application.webp",
+      "title": "Clear Application",
+      "category": "product-applications",
+      "categoryLabel": "Ứng dụng sản phẩm · Minh họa AI",
+      "width": 1000,
+      "height": 750,
+      "bytes": 70154,
+      "usages": [
+        {
+          "href": "/san-pham",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/flyer-application.webp",
+      "title": "Flyer Application",
+      "category": "advertising",
+      "categoryLabel": "Ấn phẩm quảng cáo · Minh họa AI",
+      "width": 1000,
+      "height": 750,
+      "bytes": 102296,
+      "usages": [
+        {
+          "href": "/an-pham-quang-cao",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/hologram-application.webp",
+      "title": "Hologram Application",
+      "category": "product-applications",
+      "categoryLabel": "Ứng dụng sản phẩm · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 69840,
+      "usages": [
+        {
+          "href": "/san-pham",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/menu-application.webp",
+      "title": "Menu Application",
+      "category": "advertising",
+      "categoryLabel": "Ấn phẩm quảng cáo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 107702,
+      "usages": [
+        {
+          "href": "/an-pham-quang-cao",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/plastic-application.webp",
+      "title": "Plastic Application",
+      "category": "product-applications",
+      "categoryLabel": "Ứng dụng sản phẩm · Minh họa AI",
+      "width": 1000,
+      "height": 750,
+      "bytes": 108504,
+      "usages": [
+        {
+          "href": "/san-pham",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/poster-application.webp",
+      "title": "Poster Application",
+      "category": "advertising",
+      "categoryLabel": "Ấn phẩm quảng cáo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 62472,
+      "usages": [
+        {
+          "href": "/an-pham-quang-cao",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/silver-application.webp",
+      "title": "Silver Application",
+      "category": "product-applications",
+      "categoryLabel": "Ứng dụng sản phẩm · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 48060,
+      "usages": [
+        {
+          "href": "/san-pham",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/sticker-application.webp",
+      "title": "Sticker Application",
+      "category": "product-applications",
+      "categoryLabel": "Ứng dụng sản phẩm · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 92782,
+      "usages": [
+        {
+          "href": "/san-pham",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/supplement-application.webp",
+      "title": "Supplement Application",
+      "category": "product-applications",
+      "categoryLabel": "Ứng dụng sản phẩm · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 67876,
+      "usages": [
+        {
+          "href": "/san-pham",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/uv-application.webp",
+      "title": "Uv Application",
+      "category": "product-applications",
+      "categoryLabel": "Ứng dụng sản phẩm · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 48844,
+      "usages": [
+        {
+          "href": "/san-pham",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/warranty-application.webp",
+      "title": "Warranty Application",
+      "category": "product-applications",
+      "categoryLabel": "Ứng dụng sản phẩm · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 56526,
+      "usages": [
+        {
+          "href": "/san-pham",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-applications-tet/warranty-card-application.webp",
+      "title": "Warranty Card Application",
+      "category": "advertising",
+      "categoryLabel": "Ấn phẩm quảng cáo · Minh họa AI",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 67654,
+      "usages": [
+        {
+          "href": "/an-pham-quang-cao",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/products/sticker-trang-tri.webp",
       "title": "Sticker Trang Tri",
       "category": "archive",

@@ -1,4 +1,5 @@
 "use client";
+import AdvertisingSamples from "./AdvertisingSamples";
 import HeaderToolsLink from "./HeaderToolsLink";
 import "./audit-polish.css";
 
@@ -19,7 +20,7 @@ import { FACEBOOK_PAGE_URL, MESSENGER_URL } from "../../lib/meta";
 import TetDeadlineBanner from "./TetDeadlineBanner";
 import RoundLabelCalculator from "./RoundLabelCalculator";
 import { parseRoundLabelPrices } from "../../lib/round-label-prices";
-import { advertisingItems, catalogProducts, featuredItems, pricingPosterAssets, safePublicHref, type StorefrontFilter } from "../../lib/storefront";
+import {  advertisingItems, catalogProducts, featuredItems, pricingPosterAssets, safePublicHref, type StorefrontFilter } from "../../lib/storefront";
 import "./storefront.css";
 import "./home-tools.css";
 import "./storefront-polish.css";
@@ -28,7 +29,6 @@ import ToolPreview from "./ToolPreview";
 import HomeMaterialOverview from "./HomeMaterialOverview";
 import "./home-layout-approved.css";
 import "./pricing-process.css";
-import { productThemeImage } from "../../lib/product-theme";
 
 import {seasonalArtwork,croppedSeasonalArtwork} from "../../lib/seasonal-themes";
 // Mười một công cụ và ô "Gửi file in" lấp kín lưới 6, 3 và 2 cột; thêm bớt công cụ thì giữ tổng số ô chia hết cho 6.
@@ -159,7 +159,7 @@ export default function Storefront(){
           <span className="vp-picker-anchor" id="mau-thuc-te" aria-hidden="true"/>
           <div className="vp-home-products-heading"><h2 id="product-title">{filter==="print"?"Ấn phẩm quảng cáo":"Chọn mẫu tem phù hợp"}</h2><nav aria-label="Lọc sản phẩm">{([{id:"all",label:"Mẫu & chất liệu"},{id:"print",label:"Quảng cáo"}] as const).map(item=><button key={item.id} aria-pressed={item.id==="all"?filter!=="print":filter==="print"} onClick={()=>chooseFilter(item.id)}>{item.label}</button>)}</nav><Link href="/san-pham">Xem tất cả →</Link></div>
           {filter!=="print"&&<HomeMaterialOverview filter={filter} onSelect={selectHomeLabel} onPreview={pick=>setModal({kind:"sample",pick})}/>}
-          {filter==="print"&&<div className="vp-advertising" aria-label="Danh mục ấn phẩm quảng cáo"><div className="vp-advertising-intro"><Image unoptimized src={productThemeImage("to-roi")} alt="Mẫu thiết kế tờ rơi và ấn phẩm quảng cáo Tết" width={400} height={300}/><div><h3>Ấn phẩm cho cửa hàng & sự kiện</h3><p>Chọn loại ấn phẩm để chuẩn bị yêu cầu in. Xưởng xác nhận chất liệu, kích thước, số lượng và thời gian trước khi báo giá.</p></div></div><div className="vp-advertising-grid">{advertisingItems.map(item=><article key={item.name}><Icon name={item.icon}/><h3>{item.name}</h3><p>{item.description}</p><button onClick={()=>openQuote(item.name)} aria-label={"Yêu cầu báo giá "+item.name}>Yêu cầu báo giá →</button></article>)}</div></div>}
+          {filter==="print"&&<div className="vp-advertising" aria-label="Danh mục ấn phẩm quảng cáo"><p>Chọn ảnh gần nhu cầu để gửi mẫu kèm quy cách. Xưởng xác nhận vật liệu, gia công và giá trước khi đặt in.</p><AdvertisingSamples onQuote={initial=>openQuote(initial.product||"Ấn phẩm quảng cáo",initial)}/><Link className="vp-advertising-more" href="/an-pham-quang-cao">Xem hướng dẫn ấn phẩm quảng cáo →</Link></div>}
         </section>
 
         <section className="vp-info-section vp-pricing-redesign" id="bang-gia" aria-labelledby="pricing-title">
