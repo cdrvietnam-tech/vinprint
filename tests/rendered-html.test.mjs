@@ -784,3 +784,17 @@ test("Meta: fanpage and Messenger links, Facebook in LocalBusiness sameAs, no Pi
   const contact = await (await render("/lien-he")).text();
   assert.match(contact, /Nhắn Messenger/);
 });
+
+
+test("box and bag page has four visual samples, canonical and matching article/FAQ schema",async()=>{
+ const r=await render("/nganh/sticker-hop-qua-tet");assert.equal(r.status,200);const html=await r.text();
+ assert.equal((html.match(/<h1[ >]/g)||[]).length,1);
+ assert.match(html,/Tem dán hộp &amp; túi giấy/);
+ for(const image of ["hero-box","bag-logo","box-seal","metal-logo"])assert.ok(html.includes("/images/packaging-tet/"+image+".webp"));
+ for(const code of ["HG-01","HG-02","HG-03","HG-04"])assert.ok(html.includes('data-pack-quote="'+code+'"'));
+ assert.match(html,/rel="canonical" href="https:\/\/vinprint.vn\/nganh\/sticker-hop-qua-tet"/);
+ const article=structuredData(html).find(x=>x["@type"]==="Article");assert.equal(article.dateModified,"2026-12-01");assert.equal(article.image.length,4);
+ const faq=structuredData(html).find(x=>x["@type"]==="FAQPage");assert.equal(faq.mainEntity.length,5);for(const q of faq.mainEntity)assert.ok(html.includes(q.name));
+ assert.doesNotMatch(html,/"@type":"Offer"/);
+ const home=await(await render()).text();assert.match(home,/href="\/nganh\/sticker-hop-qua-tet"[^>]*>[^<]*(?:<[^>]+>[^<]*)*Tem dán hộp &amp; túi giấy/);
+});

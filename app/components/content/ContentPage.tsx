@@ -1,4 +1,5 @@
 import Image from "next/image";
+import PackagingLanding from "./PackagingLanding";
 import Link from "next/link";
 import type { ContentPageData } from "../../lib/content-pages";
 import GuideFrame from "../storefront/GuideFrame";
@@ -14,6 +15,7 @@ type ContentPageProps = {
 };
 
 export default function ContentPage({ data, canonicalPath }: ContentPageProps) {
+  if(canonicalPath==="/nganh/sticker-hop-qua-tet")return <PackagingLanding data={data}/>;
   const photoGuide=canonicalPath==="/huong-dan/ky-thuat-in-tem";
   const displayTitle=photoGuide?"Đo đúng kích thước, chọn đúng cách cắt":data.title;
   const schema = {

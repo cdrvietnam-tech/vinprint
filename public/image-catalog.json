@@ -1338,6 +1338,66 @@
       ]
     },
     {
+      "path": "/images/packaging-tet/bag-logo.webp",
+      "title": "Bag Logo",
+      "category": "packaging",
+      "categoryLabel": "Tem hộp & túi · Minh họa AI",
+      "width": 900,
+      "height": 900,
+      "bytes": 77336,
+      "usages": [
+        {
+          "href": "/nganh/sticker-hop-qua-tet",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/packaging-tet/box-seal.webp",
+      "title": "Box Seal",
+      "category": "packaging",
+      "categoryLabel": "Tem hộp & túi · Minh họa AI",
+      "width": 900,
+      "height": 900,
+      "bytes": 39256,
+      "usages": [
+        {
+          "href": "/nganh/sticker-hop-qua-tet",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/packaging-tet/hero-box.webp",
+      "title": "Hero Box",
+      "category": "packaging",
+      "categoryLabel": "Tem hộp & túi · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 41962,
+      "usages": [
+        {
+          "href": "/nganh/sticker-hop-qua-tet",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/packaging-tet/metal-logo.webp",
+      "title": "Metal Logo",
+      "category": "packaging",
+      "categoryLabel": "Tem hộp & túi · Minh họa AI",
+      "width": 900,
+      "height": 900,
+      "bytes": 51460,
+      "usages": [
+        {
+          "href": "/nganh/sticker-hop-qua-tet",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/pricing/bang-gia-sticker-uv-dtf.webp",
       "title": "Bang Gia Sticker Uv Dtf",
       "category": "pricing",

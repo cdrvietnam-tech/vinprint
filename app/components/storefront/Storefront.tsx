@@ -99,7 +99,7 @@ export default function Storefront(){
         {navFilter("Tem bạc, tem ánh kim","badge","metal")}
         {navFilter("Ấn phẩm quảng cáo","file","print")}
         {navLink("In khổ lớn & sự kiện","box","/in-kho-lon")}
-        {navFilter("Tem dán hộp & túi giấy","gift","pack")}
+        {navLink("Tem dán hộp & túi giấy","gift","/nganh/sticker-hop-qua-tet")}
         {navLink("Kho mẫu tham khảo","image","/mau-tem-moi")}
         <p>Công cụ và tiện ích</p>
         {navLink("Công cụ miễn phí","sticker","#cong-cu-mien-phi")}
