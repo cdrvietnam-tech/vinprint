@@ -804,3 +804,12 @@ test("all product tabs expose application photos and advertising is a crawlable 
  for(const p of products){const res=await render("/san-pham/"+p.slug,"https://vinprint.vn");assert.equal(res.status,200);const html=await res.text();assert.equal((html.match(/<h1\b/g)||[]).length,1);assert.ok(html.includes('id="mau-ung-dung"'));assert.ok(html.includes('data-visual-sample="'+'UD-'+String(products.indexOf(p)+1).padStart(2,'0')+'"'));assert.ok(html.includes('data-product-hero-quote="'+p.slug+'"'));const schema=structuredData(html).find(s=>s.url==="https://vinprint.vn/san-pham/"+p.slug&&["Product","Service"].includes(s["@type"]));assert.ok(schema);assert.equal(schema.image.length,2);if(p.price)assert.equal(schema.offers.price,p.price);else assert.equal(schema.offers,undefined);assert.ok(html.includes("Giá tham khảo, xác nhận theo quy cách."));}
  const res=await render("/an-pham-quang-cao","https://vinprint.vn"),html=await res.text();assert.equal(res.status,200);assert.equal((html.match(/data-visual-sample=/g)||[]).length,6);assert.equal((html.match(/data-visual-quote=/g)||[]).length,6);assert.match(html,/<link[^>]+rel="canonical"[^>]+href="https:\/\/vinprint.vn\/an-pham-quang-cao"/);assert.ok(html.includes("phiếu bảo hành dạng thẻ khác tem dán"));assert.doesNotMatch(html,/"@type":"Offer"/);
 });
+
+test("free tools accept several files at once except the mask and PDF tools", async () => {
+  for (const [tool, multiple] of [["compress", true], ["heic", true], ["remove-bg", true], ["white-bg", true], ["enhance", true], ["erase", false], ["pdf", false]]) {
+    const html = await (await render(`/cong-cu-mien-phi?tool=${tool}`)).text();
+    const input = html.match(/<input[^>]*aria-label="Chọn file để xử lý"[^>]*>/)?.[0] || "";
+    assert.ok(input, tool);
+    assert.equal(/\smultiple(=""|[\s>/])/.test(input), multiple, tool);
+  }
+});

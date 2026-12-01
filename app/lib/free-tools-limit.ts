@@ -26,7 +26,7 @@ export async function admitFreeTool(request:Request,bucket?:Bucket,now=Date.now(
   const counter=state.ips[hash]||{minute,minuteCount:0,dayCount:0};
   if(counter.minute!==minute){counter.minute=minute;counter.minuteCount=0;}
   if(counter.dayCount>=(asset?120:12))return denied(429,Math.ceil(((day+1)*86400000-now)/1000));
-  if(counter.minuteCount>=(asset?20:2))return denied(429,Math.ceil(((minute+1)*60000-now)/1000));
+  if(counter.minuteCount>=(asset?20:6))return denied(429,Math.ceil(((minute+1)*60000-now)/1000));
   if(!asset&&(state.leases.length>=2||state.hourCount>=100))return denied();
   if(!state.ips[hash]&&Object.keys(state.ips).length>=4096)return denied();
   counter.minuteCount++;counter.dayCount++;state.ips[hash]=counter;

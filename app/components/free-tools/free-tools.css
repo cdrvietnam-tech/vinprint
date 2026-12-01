@@ -30,3 +30,22 @@
 .vp-tools .vp-tool-result-order p{margin:0;font-size:12px;line-height:1.7}
 .vp-tools .vp-tool-result-order a{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-size:12px;font-weight:700;padding:10px 14px;border-radius:22px;background:#bd0018;color:white}
 @media(max-width:800px){.vp-tools .vp-tools-header{padding:8px 12px;min-height:64px;gap:8px}.vp-tools .vp-tools-brand img{width:92px}.vp-tools .vp-tools-header nav{gap:6px}.vp-tools .vp-tools-header nav a{padding:8px;font-size:11px}.vp-tools .vp-tools-header .vp-tools-home{border:0}.vp-tools .vp-tools-intro h1{font-size:29px;letter-spacing:-.8px}.vp-tools .vp-tools-intro{margin-bottom:18px}.vp-tools .vp-tools-layout>nav{display:none}.vp-tools .vp-tools-mobile-select{display:grid;gap:7px;font-size:12px;font-weight:700;color:#79666f}.vp-tools .vp-tools-mobile-select select{width:100%;min-width:0;min-height:48px;padding:10px 12px;font-size:16px;background:#fff;color:#1c2435;border:1px solid var(--vp-line);border-radius:10px}.vp-tools .vp-tool-result-order{flex-direction:column;align-items:stretch}.vp-tools .vp-tool-result-order a{width:100%}}
+/* Xử lý hàng loạt: vùng thả file, danh sách file đã chọn, trạng thái từng file. */
+.vp-tools .vp-tool-upload.is-dragging{border-color:#b80f24;background:#fff1ee}
+.vp-tools .vp-tool-upload.is-compact{padding:14px;min-height:0;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:6px 12px}
+.vp-tools .vp-tool-upload.is-compact svg{width:20px;height:20px}
+.vp-tools .vp-tool-upload-hint{font-size:11px;opacity:.75}
+.vp-tool-files{margin:14px 0;border:1px solid var(--vp-line,#f0ddd2);border-radius:14px;padding:12px;background:#fffaf6}
+.vp-tool-files-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px;font-size:13px}
+.vp-tool-files-head button{border:0;background:none;color:#b80f24;font-weight:700;cursor:pointer;min-height:32px}
+.vp-tool-files ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;max-height:280px;overflow:auto}
+.vp-tool-files li{display:flex;align-items:center;gap:10px;padding:6px 8px;border:1px solid #f0ddd2;border-radius:10px;background:#fff;min-width:0}
+.vp-tool-files li[data-state="run"]{border-color:#e7a9a9;background:#fff4f1}
+.vp-tool-files li[data-state="done"]{border-color:#b9dfc5;background:#f3fbf5;color:#0a6b35}
+.vp-tool-files li[data-state="error"]{border-color:#e7a9a9;color:#a30012}
+.vp-tool-files li img,.vp-tool-file-icon{width:44px;height:44px;border-radius:8px;object-fit:cover;flex:none;display:grid;place-items:center;background:#f6ece6}
+.vp-tool-file-name{flex:1;min-width:0;font-size:12px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vp-tool-file-name small{display:block;font-weight:400;opacity:.75}
+.vp-tool-files li>button{flex:none;width:32px;height:32px;border:0;border-radius:50%;background:#f6ece6;color:#7a2a33;font-size:18px;line-height:1;cursor:pointer}
+.vp-tools .vp-tool-actions .vp-tool-zip{display:inline-flex;align-items:center;gap:6px;border:1px solid #b80f24;color:#b80f24;background:#fff;border-radius:999px;padding:0 16px;min-height:44px;font-weight:700;cursor:pointer}
+@media(max-width:800px){.vp-tool-files ul{grid-template-columns:1fr;max-height:240px}.vp-tools .vp-tool-actions{position:sticky;bottom:84px;z-index:3;background:rgba(255,255,255,.96);padding:8px;border-radius:16px;box-shadow:0 6px 18px rgba(80,20,20,.12)}}
