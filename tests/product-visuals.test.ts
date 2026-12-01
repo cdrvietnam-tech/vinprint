@@ -1,0 +1,12 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import {products} from "../app/lib/products";
+import {productApplication,productVisualQuote} from "../app/lib/product-visuals";
+import {ADVERTISING_SAMPLES,advertisingQuote,ADVERTISING_PATH} from "../app/lib/advertising";
+import {EMPTY_QUOTE,mergeQuoteDraft,QUOTE_MATERIALS} from "../app/lib/quote-request";
+import {LARGE_FORMAT_SERVICES,largeFormatQuote} from "../app/lib/large-format";
+import sitemap from "../app/sitemap";
+test("all 10 products have distinct application imagery and sample handoff clears old dimensions",()=>{const images=new Set<string>();for(const p of products){const s=productApplication(p);images.add(s.image);assert.ok(fs.statSync("public"+s.image).size<160000);assert.ok(s.position&&s.description&&s.code.length<=40);const q=mergeQuoteDraft({...EMPTY_QUOTE,quantity:"750",size:"OLD SIZE",sampleCode:"OLD",sampleImage:"https://example.com/old.webp",material:"UV DTF"},productVisualQuote(p,true));assert.equal(q.product,p.name);assert.equal(q.sampleCode,s.code);assert.equal(q.sampleImage,"https://vinprint.vn"+s.image);assert.equal(q.size,"");assert.equal(q.quantity,"750");assert.ok(QUOTE_MATERIALS.includes(q.material as typeof QUOTE_MATERIALS[number]));assert.doesNotMatch(q.note,/229.000|đồng|chống giả tuyệt đối/);}assert.equal(images.size,10);});
+test("6 advertising samples are distinct and loose warranty card is separate from adhesive label",()=>{assert.equal(ADVERTISING_SAMPLES.length,6);assert.equal(new Set(ADVERTISING_SAMPLES.map(s=>s.image)).size,6);for(const s of ADVERTISING_SAMPLES){assert.ok(fs.statSync("public"+s.image).size<180000);const q=advertisingQuote(s);assert.equal(q.sampleCode,s.code);assert.equal(q.product,s.title);assert.equal(q.size,"");assert.ok(q.sampleImage?.endsWith(s.image));assert.ok(q.note?.length&&q.note.length<=1200);}assert.match(ADVERTISING_SAMPLES[5].position,/không phải tem dán/);assert.ok(sitemap().some(s=>s.url==="https://vinprint.vn"+ADVERTISING_PATH));});
+test("switching from a chosen label to a generic large-format quote clears stale sample",()=>{for(const s of LARGE_FORMAT_SERVICES){const q=mergeQuoteDraft({...EMPTY_QUOTE,sampleCode:"OLD",sampleImage:"https://example.com/old.webp",sampleTitle:"Old",size:"5cm",quantity:"2"},largeFormatQuote(s));assert.equal(q.sampleCode,"");assert.equal(q.sampleImage,"");assert.equal(q.sampleTitle,"");assert.equal(q.size,"");assert.equal(q.quantity,"2");assert.equal(q.material,s.material);}});

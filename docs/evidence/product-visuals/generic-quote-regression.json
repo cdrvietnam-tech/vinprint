@@ -1,0 +1,14 @@
+[
+  {
+    "base": "https://vinprint.vn",
+    "size": "5 cm",
+    "sample": "OLD",
+    "quantity": "750"
+  },
+  {
+    "base": "http://127.0.0.1:4183",
+    "size": "",
+    "sample": null,
+    "quantity": "750"
+  }
+]

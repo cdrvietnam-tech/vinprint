@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {catalogProductImage} from "../../lib/catalog-order";
+import {productApplication} from "../../lib/product-visuals";
 import ProductDetail from "../../components/storefront/ProductDetail";
 import { productBySlug, products } from "../../lib/products";
 import { productGuides } from "../../lib/product-guides";
@@ -56,7 +57,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
     "@type": product.price ? "Product" : "Service",
     name: product.name,
     description: product.description,
-    image: new URL(catalogProductImage(product,true), "https://vinprint.vn").href,
+    image: [new URL(catalogProductImage(product,true), "https://vinprint.vn").href,new URL(productApplication(product).image,"https://vinprint.vn").href],
     brand: { "@type": "Brand", name: "VinPrint" },
     category: "Tem nhãn in theo yêu cầu",
     url: `https://vinprint.vn/san-pham/${product.slug}`,

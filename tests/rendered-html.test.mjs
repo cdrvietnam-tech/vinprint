@@ -76,7 +76,7 @@ test("product detail schema reflects priced products and quote-only printing ser
     const entity = data.find((item) => item["@type"] === type);
     assert.ok(entity);
     assert.equal(entity.url, `https://vinprint.vn/san-pham/${slug}`);
-    assert.match(entity.image, /^https:\/\/vinprint\.vn\//);
+    for(const src of [entity.image].flat()) assert.match(src, /^https:\/\/vinprint\.vn\//);
     if (price) assert.equal(entity.offers.price, price);
     else {
       assert.equal(entity.offers, undefined);
@@ -797,4 +797,10 @@ test("box and bag page has four visual samples, canonical and matching article/F
  const faq=structuredData(html).find(x=>x["@type"]==="FAQPage");assert.equal(faq.mainEntity.length,5);for(const q of faq.mainEntity)assert.ok(html.includes(q.name));
  assert.doesNotMatch(html,/"@type":"Offer"/);
  const home=await(await render()).text();assert.match(home,/href="\/nganh\/sticker-hop-qua-tet"[^>]*>[^<]*(?:<[^>]+>[^<]*)*Tem dán hộp &amp; túi giấy/);
+});
+
+test("all product tabs expose application photos and advertising is a crawlable visual category",async()=>{
+ const {products}=await import("../app/lib/products.ts");
+ for(const p of products){const res=await render("/san-pham/"+p.slug,"https://vinprint.vn");assert.equal(res.status,200);const html=await res.text();assert.equal((html.match(/<h1\b/g)||[]).length,1);assert.ok(html.includes('id="mau-ung-dung"'));assert.ok(html.includes('data-visual-sample="'+'UD-'+String(products.indexOf(p)+1).padStart(2,'0')+'"'));assert.ok(html.includes('data-product-hero-quote="'+p.slug+'"'));const schema=structuredData(html).find(s=>s.name===p.name&&["Product","Service"].includes(s["@type"]));assert.ok(schema);assert.equal(schema.image.length,2);if(p.price)assert.equal(schema.offers.price,p.price);else assert.equal(schema.offers,undefined);assert.ok(html.includes(p.priceLabel.replaceAll("&","&amp;")));}
+ const res=await render("/an-pham-quang-cao","https://vinprint.vn"),html=await res.text();assert.equal(res.status,200);assert.equal((html.match(/data-visual-sample=/g)||[]).length,6);assert.equal((html.match(/data-visual-quote=/g)||[]).length,6);assert.match(html,/<link[^>]+rel="canonical"[^>]+href="https:\/\/vinprint.vn\/an-pham-quang-cao"/);assert.ok(html.includes("phiếu bảo hành dạng thẻ khác tem dán"));assert.doesNotMatch(html,/"@type":"Offer"/);
 });
