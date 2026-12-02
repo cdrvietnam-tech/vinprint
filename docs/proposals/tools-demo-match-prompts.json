@@ -1,0 +1,24 @@
+[
+  {
+    "name": "hero",
+    "prompt": "Generate ONLY the photographic hero artwork from the upper-right of the DESKTOP layout in the attached approved VinPrint design. No website UI, no cards, no buttons, no mockup screens. A premium bright Vietnamese Tet still life on a warm ivory tabletop: one deep red matte paper gift bag with gold apricot blossom linework and red rope handle, one ivory paper gift bag with red handle and tasteful red blossom drawing, a few round red paper logo labels lying in foreground and a soft pink peach blossom branch at left. Small gold-on-red plaque says Chúc Mừng Năm Mới and small VinPrint wordmark on the ivory bag. Match the colors and physical arrangement of that upper-right hero photo in the reference, elegant and natural, soft daylight, red and gold accents restrained, clean pale cream background fading to empty cream toward the LEFT. Wide landscape 2:1 composition, products grouped toward right, nothing cropped at the top or bottom. This is a real product-style photograph, not a screenshot or illustration, no UI/text overlays.",
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a21d35-bbb2-7981-8522-5bc64ec2d532\\exec-7784bb40-9f89-4b6c-8dcd-2ac27afc11f7.png",
+    "asset": "/images/tools-demo-tet/hero.webp",
+    "bytes": 61828
+  },
+  {
+    "name": "print",
+    "prompt": "Create ONLY the standalone product photograph used in the upper part of the DESKTOP RIGHT SIDEBAR of the attached approved VinPrint website mockup. No website layout, no UI, no cards, no buttons. Photoreal close-up of a natural hand gently holding a thin ROUND deep red adhesive paper sticker, fine metallic gold rim and elegant gold Vietnamese lettering 'Chúc Mừng Năm Mới', tiny gold floral accents. Several matching round red and gold stickers remain on a white release backing sheet across an ivory tabletop. In softly blurred background: red gift packaging with fine gold floral line art and one cream VinPrint branded paper bag. Warm soft daylight, rich tasteful crimson and restrained warm gold, natural skin, real printed paper texture not a thick metal coin, no artificial glitter, no black background. Match the reference sidebar photo composition closely. Landscape 4:3 crop, hand and main round sticker fully visible, clean edges. This image will also serve as a small portrait thumbnail on mobile; keep the red bag and round sticker centrally readable.",
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a21d35-bbb2-7981-8522-5bc64ec2d532\\exec-96da6190-f5da-4221-a2c0-086cc2855254.png",
+    "asset": "/images/tools-demo-tet/print.webp",
+    "bytes": 151218
+  },
+  {
+    "name": "peach",
+    "source": "C:/Users/Admin/.codex/generated_images/01a21d35-bbb2-7981-8522-5bc64ec2d532/exec-92ec0ea0-66d7-4ace-af51-68a5cfa2366b.png",
+    "asset": "/images/tools-demo-tet/peach.webp",
+    "transparent": true,
+    "bytes": 74532,
+    "prompt": "Create a single isolated elegant horizontal peach blossom branch for the TOP HEADER decoration in the attached VinPrint approved website design. Match the delicate warm CORAL PINK and pale peach-orange flowers in the reference header, not the magenta blossoms in older VinPrint artwork. A thin natural dark brown woody branch curves from upper left across toward right, with about 8 open five-petal blossoms and a few small pink buds. Soft natural realistic flower texture, refined gentle daylight, airy sparse arrangement. Horizontal wide 4:1 silhouette, branch slightly hanging downward, everything fully visible with comfortable transparent margin, no pot, no ribbon, no leaves clutter, no lettering, no shadows on a surface. TRANSPARENT BACKGROUND with real alpha everywhere outside the branch and flowers. No beige or white rectangle, no website UI."
+  }
+]

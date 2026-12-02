@@ -1,0 +1,512 @@
+{
+  "visual": [
+    {
+      "width": 360,
+      "tool": "compress",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 360,
+      "tool": "heic",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 360,
+      "tool": "pdf",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 360,
+      "tool": "remove-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 360,
+      "tool": "white-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 360,
+      "tool": "enhance",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 360,
+      "tool": "erase",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 360,
+      "tool": "album",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 360,
+      "tool": "video",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 360,
+      "tool": "pts",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 360,
+      "tool": "cdr",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 390,
+      "tool": "compress",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 390,
+      "tool": "heic",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 390,
+      "tool": "pdf",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 390,
+      "tool": "remove-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 390,
+      "tool": "white-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 390,
+      "tool": "enhance",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 390,
+      "tool": "erase",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 390,
+      "tool": "album",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 390,
+      "tool": "video",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 390,
+      "tool": "pts",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 390,
+      "tool": "cdr",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 430,
+      "tool": "compress",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 430,
+      "tool": "heic",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 430,
+      "tool": "pdf",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 430,
+      "tool": "remove-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 430,
+      "tool": "white-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 430,
+      "tool": "enhance",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 430,
+      "tool": "erase",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 430,
+      "tool": "album",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 430,
+      "tool": "video",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 430,
+      "tool": "pts",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 430,
+      "tool": "cdr",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 768,
+      "tool": "compress",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 768,
+      "tool": "heic",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 768,
+      "tool": "pdf",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 768,
+      "tool": "remove-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 768,
+      "tool": "white-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 768,
+      "tool": "enhance",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 768,
+      "tool": "erase",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 768,
+      "tool": "album",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 768,
+      "tool": "video",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 768,
+      "tool": "pts",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 768,
+      "tool": "cdr",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1024,
+      "tool": "compress",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1024,
+      "tool": "heic",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1024,
+      "tool": "pdf",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1024,
+      "tool": "remove-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1024,
+      "tool": "white-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1024,
+      "tool": "enhance",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1024,
+      "tool": "erase",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1024,
+      "tool": "album",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1024,
+      "tool": "video",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1024,
+      "tool": "pts",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1024,
+      "tool": "cdr",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1160,
+      "tool": "compress",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1160,
+      "tool": "heic",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1160,
+      "tool": "pdf",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1160,
+      "tool": "remove-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1160,
+      "tool": "white-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1160,
+      "tool": "enhance",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1160,
+      "tool": "erase",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1160,
+      "tool": "album",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1160,
+      "tool": "video",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1160,
+      "tool": "pts",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1160,
+      "tool": "cdr",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1440,
+      "tool": "compress",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1440,
+      "tool": "heic",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1440,
+      "tool": "pdf",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1440,
+      "tool": "remove-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1440,
+      "tool": "white-bg",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1440,
+      "tool": "enhance",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1440,
+      "tool": "erase",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1440,
+      "tool": "album",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1440,
+      "tool": "video",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1440,
+      "tool": "pts",
+      "overflow": false,
+      "theme": "tet"
+    },
+    {
+      "width": 1440,
+      "tool": "cdr",
+      "overflow": false,
+      "theme": "tet"
+    }
+  ],
+  "functions": {
+    "batchCompressionAlphaZip": true,
+    "singleDownload": true,
+    "jpgWhiteBackgroundResize": true,
+    "heicActual": true,
+    "pdfActualTwoPages": true,
+    "maintenanceHandoff": true,
+    "quotaMockNoFakeSuccess": true,
+    "mobileBatchAndToolSelect": true
+  },
+  "serverCallsMocked": 1,
+  "realAiCalls": 0,
+  "demoGeometry": {
+    "viewport": 1160,
+    "frame": {
+      "x": 16,
+      "y": 12,
+      "width": 1128,
+      "height": 989.65625
+    },
+    "sidebar": {
+      "x": 33,
+      "y": 263.90625,
+      "width": 220.171875,
+      "height": 586.75
+    },
+    "workspace": {
+      "x": 267.171875,
+      "y": 263.90625,
+      "width": 577.3125,
+      "height": 586.75
+    },
+    "printRail": {
+      "x": 858.484375,
+      "y": 263.90625,
+      "width": 268.515625,
+      "height": 586.75
+    },
+    "reference": {
+      "sidebar": 222,
+      "workspace": 585,
+      "printRail": 276,
+      "height": 584,
+      "workTop": 241
+    }
+  }
+}

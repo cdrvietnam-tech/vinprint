@@ -1,0 +1,11 @@
+{
+  "base": "abb960a1dbd129ba45caeae4257e1686364cd31a",
+  "batchProcessingHandlersUnchanged": true,
+  "sha256": "63df7a30ae95dba3faf5b39e1667ce4db9b81d9370065973bda09e5f7df8a649",
+  "unchangedModules": [
+    "app/components/free-tools/PhotoEditor.tsx",
+    "app/components/free-tools/CdrReader.tsx",
+    "app/lib/browser-image-tools.ts",
+    "app/lib/free-tools.ts"
+  ]
+}

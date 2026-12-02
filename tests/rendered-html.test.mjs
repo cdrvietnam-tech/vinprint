@@ -813,3 +813,11 @@ test("free tools accept several files at once except the mask and PDF tools", as
     assert.equal(/\smultiple(=""|[\s>/])/.test(input), multiple, tool);
   }
 });
+
+test("approved tool workbench keeps the directory, print handoff and route-specific mobile actions",async()=>{
+ const html=await(await render('/cong-cu-mien-phi','https://vinprint.vn')).text();
+ assert.equal((html.match(/<h1\b/g)||[]).length,1);assert.ok(html.includes('data-tools-layout="approved-demo"'));assert.ok(html.includes('Cần in từ ảnh này?'));assert.ok(html.includes('Tải kết quả về máy, rồi đính kèm trong Zalo cùng kích thước và số lượng.'));assert.ok(html.includes('Nén ảnh miễn phí'));
+ const directory=html.match(/<nav[^>]*aria-label="Chọn công cụ miễn phí"[\s\S]*?<\/nav>/)?.[0];assert.ok(directory);assert.equal((directory.match(/<button\b/g)||[]).length,11);
+ const mobile=html.match(/<nav[^>]*aria-label="Liên hệ nhanh"[\s\S]*?<\/nav>/)?.[0];assert.ok(mobile?.includes('vp-mobile-contact-tools'));assert.equal((mobile.match(/<a\b/g)||[]).length,2);assert.ok(mobile.includes('Gửi file qua Zalo'));assert.equal((html.match(/<iframe\b/g)||[]).length,0);
+ const product=await(await render('/san-pham/tem-bac','https://vinprint.vn')).text();const productMobile=product.match(/<nav[^>]*aria-label="Liên hệ nhanh"[\s\S]*?<\/nav>/)?.[0];assert.ok(productMobile);assert.equal((productMobile.match(/<a\b/g)||[]).length,3);
+});

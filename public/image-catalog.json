@@ -2701,6 +2701,51 @@
       ]
     },
     {
+      "path": "/images/tools-demo-tet/hero.webp",
+      "title": "Hero",
+      "category": "tools-artwork",
+      "categoryLabel": "Công cụ · Ảnh minh họa Tết",
+      "width": 1400,
+      "height": 700,
+      "bytes": 61828,
+      "usages": [
+        {
+          "href": "/cong-cu-mien-phi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/tools-demo-tet/peach.webp",
+      "title": "Peach",
+      "category": "tools-artwork",
+      "categoryLabel": "Công cụ · Ảnh minh họa Tết",
+      "width": 1000,
+      "height": 329,
+      "bytes": 74532,
+      "usages": [
+        {
+          "href": "/cong-cu-mien-phi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/tools-demo-tet/print.webp",
+      "title": "Print",
+      "category": "tools-artwork",
+      "categoryLabel": "Công cụ · Ảnh minh họa Tết",
+      "width": 1400,
+      "height": 1050,
+      "bytes": 151218,
+      "usages": [
+        {
+          "href": "/cong-cu-mien-phi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/zalo-qr.png",
       "title": "Zalo Qr",
       "category": "brand",
