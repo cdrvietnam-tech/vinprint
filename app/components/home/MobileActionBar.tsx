@@ -13,12 +13,13 @@ export default function MobileActionBar() {
   const pathname = usePathname();
   const zaloUrl = contact.zaloUrl;
   if (pathname?.startsWith("/admin")) return null;
+  const isTools=pathname?.startsWith("/cong-cu-mien-phi");
   const isLarge=pathname?.startsWith("/in-kho-lon");
   const phoneHref = `tel:${contact.phone}`;
   return (
     <nav
       aria-label="Liên hệ nhanh"
-      className="vp-mobile-contact"
+      className={"vp-mobile-contact"+(isTools?" vp-mobile-contact-tools":"")}
     >
       <div className="grid grid-cols-3 gap-2 px-3 py-2">
         <a
@@ -30,7 +31,7 @@ export default function MobileActionBar() {
           <Phone className="w-5 h-5" aria-hidden="true" />
           Gọi ngay
         </a>
-        <Link
+        {!isTools&&<Link
           href={isLarge?"#quy-cach-in":"/#bang-gia"}
           aria-label={isLarge?"Xem quy cách in khổ lớn":"Xem giá in tham khảo"}
           onClick={() => {if(!isLarge)trackEvent("view_pricing", { position: "mobile_bar" });}}
@@ -38,17 +39,17 @@ export default function MobileActionBar() {
         >
           <Tag className="w-5 h-5" aria-hidden="true" />
           {isLarge?"Quy cách":"Giá in"}
-        </Link>
+        </Link>}
         <a
           href={zaloUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Chốt in qua Zalo với VinPrint"
+          aria-label={isTools?"Gửi file đặt in qua Zalo":"Chốt in qua Zalo với VinPrint"}
           onClick={() => trackEvent("click_zalo", { position: "mobile_bar" })}
           className="flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl bg-blue-700 text-white font-bold text-xs shadow-sm hover:bg-blue-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-900"
         >
           <ZaloIcon className="w-5 h-5" aria-hidden="true" />
-          Chốt in Zalo
+          {isTools?"Gửi file qua Zalo":"Chốt in Zalo"}
         </a>
       </div>
     </nav>
