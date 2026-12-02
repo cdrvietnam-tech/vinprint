@@ -1,3 +1,5 @@
+> Bản ghi v1: chủ đã phản hồi chưa giống demo. Bản hiệu chỉnh hiện tại và ảnh đối chiếu ở [tools-demo-match.md](tools-demo-match.md). Không coi kiểm thử chức năng v1 là bằng chứng chủ đã duyệt giao diện.
+
 # Trang Công cụ xử lý file — local theo demo đã duyệt
 
 ## Phạm vi và nguồn chuẩn

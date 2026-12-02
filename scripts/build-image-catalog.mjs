@@ -20,6 +20,7 @@ async function walk(directory, pattern) {
 }
 
 function categoryFor(publicPath) {
+  if(publicPath.includes("/tools-demo-tet/"))return {id:"tools-artwork",label:"Công cụ · Ảnh minh họa Tết",route:"/cong-cu-mien-phi"};
   if(publicPath.includes("/product-applications-tet/")&&/\/(brochure|poster|menu|warranty-card|flyer)-application\.webp$/.test(publicPath))return {id:"advertising",label:"Ấn phẩm quảng cáo · Minh họa AI",route:"/an-pham-quang-cao"};
   if(publicPath.includes("/product-applications-tet/"))return {id:"product-applications",label:"Ứng dụng sản phẩm · Minh họa AI",route:"/san-pham"};
   if(publicPath.includes("/packaging-tet/"))return {id:"packaging",label:"Tem hộp & túi · Minh họa AI",route:"/nganh/sticker-hop-qua-tet"};
