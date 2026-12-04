@@ -14,6 +14,7 @@ export default function MobileActionBar() {
   const zaloUrl = contact.zaloUrl;
   if (pathname?.startsWith("/admin")) return null;
   const isTools=pathname?.startsWith("/cong-cu-mien-phi");
+  const isEnvelope=pathname?.startsWith("/in-bao-li-xi");
   const isLarge=pathname?.startsWith("/in-kho-lon");
   const phoneHref = `tel:${contact.phone}`;
   return (
@@ -32,13 +33,13 @@ export default function MobileActionBar() {
           Gọi ngay
         </a>
         {!isTools&&<Link
-          href={isLarge?"#quy-cach-in":"/#bang-gia"}
-          aria-label={isLarge?"Xem quy cách in khổ lớn":"Xem giá in tham khảo"}
-          onClick={() => {if(!isLarge)trackEvent("view_pricing", { position: "mobile_bar" });}}
+          href={isEnvelope?"#yeu-cau-li-xi":isLarge?"#quy-cach-in":"/#bang-gia"}
+          aria-label={isEnvelope?"Chuẩn bị báo giá bao lì xì":isLarge?"Xem quy cách in khổ lớn":"Xem giá in tham khảo"}
+          onClick={() => {if(!isLarge&&!isEnvelope)trackEvent("view_pricing", { position: "mobile_bar" });}}
           className="flex min-h-12 flex-col items-center justify-center gap-0.5 rounded-xl text-indigo-700 font-bold text-xs hover:bg-indigo-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600"
         >
           <Tag className="w-5 h-5" aria-hidden="true" />
-          {isLarge?"Quy cách":"Giá in"}
+          {isEnvelope?"Báo giá lì xì":isLarge?"Quy cách":"Giá in"}
         </Link>}
         <a
           href={zaloUrl}

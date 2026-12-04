@@ -1,0 +1,31 @@
+{
+  "mode": "built-in image_gen",
+  "reference": "exec-b24c81e7-811d-4bd0-a35b-eae3fb024527.png",
+  "assets": [
+    {
+      "id": "hero",
+      "prompt": "Landscape 3:2 composition. Natural hand enters from right holding upright large crimson textured lucky money envelope with elegant reflective GOLD HOT FOIL Vietnamese 'Chúc Mừng Năm Mới' lettering, delicate five-petal apricot flower gold foil. Other ivory and crimson envelopes on light oak tabletop at left, small real yellow apricot blossoms and pink peach blossoms softly out of focus. Bright diffused morning light. Envelope fully within frame and foil catches warm brilliant specular highlights, real premium paper, natural hand anatomy.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a21d35-bbb2-7981-8522-5bc64ec2d532\\exec-95e2f580-11f7-48bf-83c0-4f7dfe469fe7.png"
+    },
+    {
+      "id": "red",
+      "prompt": "Landscape 4:3 product photography flatlay, three overlapping crimson textured lucky-money envelopes with very realistic glossy reflective metallic gold foil plum blossoms, delicate circular wave lines and Vietnamese 'Chúc Mừng Năm Mới'. Warm cream tabletop, a small pink peach branch at top right. No hands. Distinct from hero, closer view, envelopes fill most frame.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a21d35-bbb2-7981-8522-5bc64ec2d532\\exec-4c41f5d8-f7d8-4d87-aa2f-f24691477f63.png"
+    },
+    {
+      "id": "mai",
+      "prompt": "Landscape 4:3 product photography, ivory textured lucky-money envelopes decorated with lush delicate yellow apricot blossom illustration and elegant deep red Vietnamese 'Phú Quý Cát Tường', small reflective gold foil petals. One red envelope tucked behind. Tiny real yellow apricot blossom branch on light beige paper background. Natural light, premium print finish, no hands.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a21d35-bbb2-7981-8522-5bc64ec2d532\\exec-8ec2f539-eb37-4c15-bc7a-df47db8ca59c.png"
+    },
+    {
+      "id": "brand",
+      "prompt": "Landscape 4:3 product photography, two minimalist dark crimson luxury lucky-money envelopes, restrained small generic abstract GOLD FOIL lotus mark near upper center and thin gold foil wave lines near bottom. Generous unprinted red textured paper. No writing, no company name. Light ivory tabletop with small warm fabric edge, soft shadows. Gold foil specular reflection must be realistic, no glitter dust.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a21d35-bbb2-7981-8522-5bc64ec2d532\\exec-d685524f-6ecd-4859-8500-f9ebb967bdab.png"
+    },
+    {
+      "id": "foil",
+      "prompt": "Landscape 3:2 extreme macro product photograph crimson textured envelope paper with physically embossed shiny metallic GOLD hot foil small apricot flower and thin gold branches, low raking daylight showing gold metal glints and raised edges, warm neutral shadows, premium printing finish, no loose glitter, no writing or hand. Entire image focused on material texture.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a21d35-bbb2-7981-8522-5bc64ec2d532\\exec-99797009-20a2-46e5-8aef-bcaed0135f3a.png"
+    }
+  ]
+}

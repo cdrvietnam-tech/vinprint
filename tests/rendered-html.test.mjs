@@ -821,3 +821,13 @@ test("approved tool workbench keeps the directory, print handoff and route-speci
  const mobile=html.match(/<nav[^>]*aria-label="Liên hệ nhanh"[\s\S]*?<\/nav>/)?.[0];assert.ok(mobile?.includes('vp-mobile-contact-tools'));assert.equal((mobile.match(/<a\b/g)||[]).length,2);assert.ok(mobile.includes('Gửi file qua Zalo'));assert.equal((html.match(/<iframe\b/g)||[]).length,0);
  const product=await(await render('/san-pham/tem-bac','https://vinprint.vn')).text();const productMobile=product.match(/<nav[^>]*aria-label="Liên hệ nhanh"[\s\S]*?<\/nav>/)?.[0];assert.ok(productMobile);assert.equal((productMobile.match(/<a\b/g)||[]).length,3);
 });
+
+
+test("trang bao lì xì có nội dung, canonical, ảnh mẫu và FAQ khớp phần hiển thị", async()=>{
+ const response=await render("/in-bao-li-xi");assert.equal(response.status,200);const html=await response.text();
+ assert.match(html,/rel="canonical" href="https:\/\/vinprint.vn\/in-bao-li-xi"/);
+ assert.equal((html.match(/<h1(?:\s|>)/g)||[]).length,1);
+ for(const name of ["In bao lì xì Tết","Đỏ ép kim sang trọng","Hoa mai đón lộc","Tối giản theo thương hiệu","Giá xác nhận theo số lượng, giấy và gia công.","FAQPage"])assert.ok(html.includes(name),name);
+ for(const asset of ["hero","red","mai","brand","foil"])assert.ok(html.includes("/images/lucky-envelopes-tet/"+asset+".webp"));
+ assert.match(html,/Chưa có thiết kế, có thể gửi yêu cầu không/);
+});

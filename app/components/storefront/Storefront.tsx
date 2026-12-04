@@ -100,6 +100,7 @@ export default function Storefront(){
         {navFilter("Ấn phẩm quảng cáo","file","print")}
         {navLink("In khổ lớn & sự kiện","box","/in-kho-lon")}
         {navLink("Tem dán hộp & túi giấy","gift","/nganh/sticker-hop-qua-tet")}
+        {navLink("In bao lì xì","gift","/in-bao-li-xi")}
         {navLink("Kho mẫu tham khảo","image","/mau-tem-moi")}
         <p>Công cụ và tiện ích</p>
         {navLink("Công cụ miễn phí","sticker","#cong-cu-mien-phi")}
