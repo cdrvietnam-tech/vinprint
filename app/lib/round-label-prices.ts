@@ -1,3 +1,4 @@
+import {newQuoteContext} from "./quote-request";
 // Giá combo tem tròn đọc thẳng từ bảng giá đang công bố (nội dung quản trị), không có bảng giá thứ hai.
 // Dòng hợp lệ: "1.000 tem tròn 5 cm: 229.000đ".
 export type RoundLabelPrice = { sizeCm: number; perThousand: number };
@@ -47,6 +48,6 @@ export function roundLabelQuote(price:RoundLabelPrice,thousands:number,materialI
  const material=ROUND_LABEL_MATERIALS.find(m=>m.id===materialId)??ROUND_LABEL_MATERIALS[0];
  const estimate=estimateRoundLabels(price,thousands);
  const quantity=new Intl.NumberFormat("vi-VN").format(estimate.quantity)+" tem";
- return {material:material.quoteMaterial,product:`Tem tròn ${price.sizeCm} cm — ${material.label}`,quantity,total:material.priced?estimate.total:null,
+ return {...newQuoteContext({size:`Tròn ${price.sizeCm} cm`,sizeUnknown:false}),material:material.quoteMaterial,product:`Tem tròn ${price.sizeCm} cm — ${material.label}`,quantity,total:material.priced?estimate.total:null,
  note:material.priced?`Chất liệu: ${material.label}. Tạm tính theo bảng giá: ${vnd(estimate.total)} (${quantity}, tròn ${price.sizeCm} cm).`:`Chất liệu: ${material.label}; ${quantity}, tròn ${price.sizeCm} cm. Nhờ xưởng báo giá theo chất liệu và file; chưa có giá tạm tính.`};
 }

@@ -108,3 +108,9 @@
 .vinprint-storefront.vp-home-rearranged .vp-home-material-photo{aspect-ratio:1;background:#fff5ed}.vinprint-storefront.vp-home-rearranged .vp-home-material-photo>img{display:block;object-fit:contain}
 
 @media(max-width:700px){.vinprint-storefront .vp-round-calc-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.vinprint-storefront .vp-round-calc-row button{min-width:0;padding-inline:6px}}
+
+@media(max-width:700px){
+.vinprint-storefront.vp-home-rearranged .vp-home-service-strip{padding:8px 10px;gap:7px 8px;margin:8px 0 10px}
+.vinprint-storefront.vp-home-rearranged .vp-home-service-strip i{width:18px;height:18px;flex:0 0 18px}
+.vinprint-storefront.vp-home-rearranged .vp-home-service-strip>div{gap:8px}
+}

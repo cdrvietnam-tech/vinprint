@@ -3,7 +3,7 @@ import { useState } from "react";
 import { estimateRoundLabels, roundLabelQuote, ROUND_LABEL_MATERIALS, vnd, type RoundLabelMaterialId, type RoundLabelPrice } from "../../lib/round-label-prices";
 
 /** Tính nhanh giá combo tem tròn theo bảng giá đang công bố, rồi mở form báo giá kèm con số. */
-export default function RoundLabelCalculator({ prices, onQuote }: { prices: RoundLabelPrice[]; onQuote: (product: string, quantity: string, note: string, material: string) => void }) {
+export default function RoundLabelCalculator({ prices, onQuote }: { prices: RoundLabelPrice[]; onQuote: (quote: ReturnType<typeof roundLabelQuote>) => void }) {
   const [size, setSize] = useState(prices[Math.min(2, prices.length - 1)]?.sizeCm ?? 0);
   const [thousands, setThousands] = useState(1);
   const [materialId,setMaterialId]=useState<RoundLabelMaterialId>("paper");
@@ -32,7 +32,7 @@ export default function RoundLabelCalculator({ prices, onQuote }: { prices: Roun
       <li className={estimate.freeDesign ? "on" : ""}>{estimate.freeDesign ? "✓ Miễn phí thiết kế" : "Miễn phí thiết kế từ 200.000đ"}</li>
       <li className={estimate.freeShip ? "on" : ""}>{estimate.freeShip ? "✓ Freeship toàn quốc" : "Freeship toàn quốc từ 500.000đ"}</li>
     </ul>}
-    <button type="button" className="vp-round-calc-send" onClick={() => onQuote(quote.product,quote.quantity,quote.note,quote.material)}>{material.priced?"Gửi yêu cầu kèm giá này":"Nhận báo giá chất liệu này"} →</button>
+    <button type="button" className="vp-round-calc-send" onClick={() => onQuote(quote)}>{material.priced?"Gửi yêu cầu kèm giá này":"Nhận báo giá chất liệu này"} →</button>
     <small>Giá hiển thị áp dụng cho decal giấy theo combo 1.000 tem đang công bố. Giá cuối cùng xưởng xác nhận theo chất liệu và file; đặt nhiều có thể được giá tốt hơn.</small>
   </div>;
 }

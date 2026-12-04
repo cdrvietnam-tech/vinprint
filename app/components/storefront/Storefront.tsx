@@ -5,7 +5,7 @@ import "./audit-polish.css";
 
 import {faqStructuredData,safeSchemaJson} from "../../lib/faq-schema";
 import {homeLabelQuote,homeLabelImage,type HomeLabelPick} from "../../lib/home-label-picker";
-import type {QuoteDraft} from "../../lib/quote-request";
+import {newQuoteContext,type QuoteDraft} from "../../lib/quote-request";
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useRef, useState, type MouseEvent } from "react";
@@ -77,7 +77,7 @@ export default function Storefront(){
     root.style.overflow="hidden";document.body.style.overflow="hidden";
     return ()=>{root.style.overflow=previous;document.body.style.overflow=previousBody;};
   },[modal]);
-  function openQuote(name:string,extra:Partial<QuoteDraft>={}){setSelectedProduct(name);setQuoteExtra(extra);setModal({kind:"quote"});setMenuOpen(false);}
+  function openQuote(name:string,extra:Partial<QuoteDraft>={}){setSelectedProduct(name);setQuoteExtra(newQuoteContext(extra));setModal({kind:"quote"});setMenuOpen(false);}
   function selectHomeLabel(pick:HomeLabelPick){openQuote(pick.name,homeLabelQuote(pick,content.seasonalThemes.activeId==="tet"));}
   function chooseFilter(value:StorefrontFilter){setFilter(value);setMenuOpen(false);}
   function quoteCta(event:MouseEvent<HTMLAnchorElement>,href:string,name="Tem nhãn Tết"){
@@ -166,7 +166,7 @@ export default function Storefront(){
         <section className="vp-info-section vp-pricing-redesign" id="bang-gia" aria-labelledby="pricing-title">
           <div className="vp-section-top"><div><h2 id="pricing-title">{pricing.title}</h2><p>{pricing.subtitle}</p></div><button onClick={()=>openQuote("In tem nhãn theo quy cách")}>{pricing.quoteCtaLabel} →</button></div>
           <div className="vp-pricing-options">
-          {roundPrices.length>0&&<RoundLabelCalculator prices={roundPrices} onQuote={(product,quantity,note,material)=>openQuote(product,{quantity,note,material})}/>}
+          {roundPrices.length>0&&<RoundLabelCalculator prices={roundPrices} onQuote={quote=>openQuote(quote.product,quote)}/>}
           <div className="vp-pricing-reference">
           <figure className="vp-pricing-photo"><Image unoptimized src={content.seasonalThemes.activeId==="tet"?"/images/tet-2027/pricing/peel-label.webp":"/images/tet-2027/crops/home-tem-giay.webp"} alt="Bóc tem tròn từ lớp đế chung — ảnh minh họa" width={1200} height={400} loading="lazy"/><figcaption>Ảnh minh họa AI · Xưởng xác nhận mẫu trước khi in.</figcaption></figure>
           <h3 className="vp-pricing-reference-title">Xem bảng giá theo sản phẩm</h3>

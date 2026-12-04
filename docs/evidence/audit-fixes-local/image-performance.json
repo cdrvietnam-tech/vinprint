@@ -1,0 +1,300 @@
+[
+  {
+    "base": "https://vinprint.vn",
+    "route": "/san-pham",
+    "imageBytes": 1129676,
+    "imageCount": 8,
+    "images": [
+      {
+        "name": "https://vinprint.vn/images/tet-2027/materials/plastic.webp",
+        "bytes": 61556
+      },
+      {
+        "name": "https://vinprint.vn/images/tet-2027/materials/paper.webp",
+        "bytes": 82360
+      },
+      {
+        "name": "https://vinprint.vn/images/tet-2027/products/tem-uv-dtf.webp",
+        "bytes": 190240
+      },
+      {
+        "name": "https://vinprint.vn/images/tet-2027/materials/clear.webp",
+        "bytes": 51260
+      },
+      {
+        "name": "https://vinprint.vn/images/tet-2027/materials/metal.webp",
+        "bytes": 62976
+      },
+      {
+        "name": "https://vinprint.vn/images/tet-2027/products/tem-bac.webp",
+        "bytes": 199606
+      },
+      {
+        "name": "https://vinprint.vn/images/tet-2027/products/tem-7-mau.webp",
+        "bytes": 215418
+      },
+      {
+        "name": "https://vinprint.vn/images/tet-2027/products/tem-bao-hanh.webp",
+        "bytes": 266260
+      }
+    ],
+    "first": {
+      "url": "https://vinprint.vn/images/tet-2027/products/tem-uv-dtf.webp",
+      "natural": 882,
+      "display": 176
+    }
+  },
+  {
+    "base": "https://vinprint.vn",
+    "route": "/blog",
+    "imageBytes": 1168068,
+    "imageCount": 10,
+    "images": [
+      {
+        "name": "https://vinprint.vn/_vinext/image?url=%2Fimages%2Fblog%2Fchia-file-tem-tet-nhieu-mau.webp&w=640&q=75",
+        "bytes": 62694
+      },
+      {
+        "name": "https://vinprint.vn/_vinext/image?url=%2Fimages%2Fblog%2Ftem-hop-mut-tet-2027.webp&w=640&q=75",
+        "bytes": 59634
+      },
+      {
+        "name": "https://vinprint.vn/_vinext/image?url=%2Fimages%2Fblog%2Ftem-tet-chai-do-uong-lanh.webp&w=640&q=75",
+        "bytes": 72450
+      },
+      {
+        "name": "https://vinprint.vn/_vinext/image?url=%2Fimages%2Fblog%2Fin-the-cam-on-cho-shop.webp&w=640&q=75",
+        "bytes": 141784
+      },
+      {
+        "name": "https://vinprint.vn/_vinext/image?url=%2Fimages%2Fblog%2Ftem-uv-dtf-ten-hop-but.webp&w=640&q=75",
+        "bytes": 91360
+      },
+      {
+        "name": "https://vinprint.vn/_vinext/image?url=%2Fimages%2Fblog%2Ftem-logo-cho-tui-giay.webp&w=640&q=75",
+        "bytes": 131356
+      },
+      {
+        "name": "https://vinprint.vn/_vinext/image?url=%2Fimages%2Fblog%2Ftem-nhan-nen-thom-phan-biet-huong.webp&w=640&q=75",
+        "bytes": 188612
+      },
+      {
+        "name": "https://vinprint.vn/_vinext/image?url=%2Fimages%2Fblog%2Ftem-cam-on-shop-online.webp&w=640&q=75",
+        "bytes": 141034
+      },
+      {
+        "name": "https://vinprint.vn/_vinext/image?url=%2Fimages%2Fblog%2Ftem-truoc-tem-sau-cho-chai-lo.webp&w=640&q=75",
+        "bytes": 164016
+      },
+      {
+        "name": "https://vinprint.vn/_vinext/image?url=%2Fimages%2Fblog%2Ftem-hop-mang-di.webp&w=640&q=75",
+        "bytes": 115128
+      }
+    ],
+    "first": {
+      "url": "https://vinprint.vn/_vinext/image?url=%2Fimages%2Fblog%2Fchia-file-tem-tet-nhieu-mau.webp&w=640&q=75",
+      "natural": 800,
+      "display": 100
+    }
+  },
+  {
+    "base": "https://vinprint.vn",
+    "route": "/mau-tem-moi",
+    "imageBytes": 973874,
+    "imageCount": 9,
+    "images": [
+      {
+        "name": "https://vinprint.vn/images/sample-gallery-ai/kraft-food.webp",
+        "bytes": 107672
+      },
+      {
+        "name": "https://vinprint.vn/images/sample-gallery-ai/clear-bottle.webp",
+        "bytes": 76578
+      },
+      {
+        "name": "https://vinprint.vn/images/sample-gallery-ai/hologram.webp",
+        "bytes": 119898
+      },
+      {
+        "name": "https://vinprint.vn/images/sample-gallery-ai/logo-stickers.webp",
+        "bytes": 129342
+      },
+      {
+        "name": "https://vinprint.vn/images/sample-gallery-ai/vehicle-sticker.webp",
+        "bytes": 101866
+      },
+      {
+        "name": "https://vinprint.vn/images/sample-gallery-ai/information-label.webp",
+        "bytes": 101024
+      },
+      {
+        "name": "https://vinprint.vn/images/sample-gallery-ai/uvdtf-surfaces.webp",
+        "bytes": 86902
+      },
+      {
+        "name": "https://vinprint.vn/images/sample-gallery-ai/uvdtf-glass.webp",
+        "bytes": 101410
+      },
+      {
+        "name": "https://vinprint.vn/images/sample-gallery-ai/food-label.webp",
+        "bytes": 149182
+      }
+    ],
+    "first": {
+      "url": "https://vinprint.vn/images/sample-gallery-ai/hologram.webp",
+      "natural": 609,
+      "display": 162
+    }
+  },
+  {
+    "base": "http://127.0.0.1:4183",
+    "route": "/san-pham",
+    "imageBytes": 67256,
+    "imageCount": 8,
+    "images": [
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/tet-2027/products/tem-uv-dtf.webp",
+        "bytes": 8036
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/tet-2027/materials/plastic.webp",
+        "bytes": 7650
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/tet-2027/materials/paper.webp",
+        "bytes": 12388
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/tet-2027/materials/clear.webp",
+        "bytes": 7798
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/tet-2027/products/tem-bac.webp",
+        "bytes": 6964
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/tet-2027/materials/metal.webp",
+        "bytes": 8680
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/tet-2027/products/tem-7-mau.webp",
+        "bytes": 8010
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/tet-2027/products/tem-bao-hanh.webp",
+        "bytes": 7730
+      }
+    ],
+    "first": {
+      "url": "http://127.0.0.1:4183/images/previews/240/tet-2027/products/tem-uv-dtf.webp",
+      "natural": 175,
+      "display": 176
+    }
+  },
+  {
+    "base": "http://127.0.0.1:4183",
+    "route": "/blog",
+    "imageBytes": 78880,
+    "imageCount": 10,
+    "images": [
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/blog/chia-file-tem-tet-nhieu-mau.webp",
+        "bytes": 8542
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/blog/tem-hop-mut-tet-2027.webp",
+        "bytes": 8278
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/blog/tem-tet-chai-do-uong-lanh.webp",
+        "bytes": 8544
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/blog/tem-uv-dtf-ten-hop-but.webp",
+        "bytes": 5090
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/blog/in-the-cam-on-cho-shop.webp",
+        "bytes": 7952
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/blog/tem-logo-cho-tui-giay.webp",
+        "bytes": 7106
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/blog/tem-truoc-tem-sau-cho-chai-lo.webp",
+        "bytes": 9024
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/blog/tem-nhan-nen-thom-phan-biet-huong.webp",
+        "bytes": 10244
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/blog/tem-cam-on-shop-online.webp",
+        "bytes": 6714
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/blog/tem-hop-mang-di.webp",
+        "bytes": 7386
+      }
+    ],
+    "first": {
+      "url": "http://127.0.0.1:4183/images/previews/240/blog/chia-file-tem-tet-nhieu-mau.webp",
+      "natural": 112,
+      "display": 100
+    }
+  },
+  {
+    "base": "http://127.0.0.1:4183",
+    "route": "/mau-tem-moi",
+    "imageBytes": 85528,
+    "imageCount": 10,
+    "images": [
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/sample-gallery-ai/kraft-food.webp",
+        "bytes": 7942
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/sample-gallery-ai/clear-bottle.webp",
+        "bytes": 7726
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/sample-gallery-ai/hologram.webp",
+        "bytes": 6492
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/sample-gallery-ai/logo-stickers.webp",
+        "bytes": 9938
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/sample-gallery-ai/information-label.webp",
+        "bytes": 8394
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/sample-gallery-ai/vehicle-sticker.webp",
+        "bytes": 8950
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/sample-gallery-ai/food-label.webp",
+        "bytes": 11124
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/sample-gallery-ai/uvdtf-glass.webp",
+        "bytes": 8896
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/lucky-envelopes-tet/red.webp",
+        "bytes": 7900
+      },
+      {
+        "name": "http://127.0.0.1:4183/images/previews/240/sample-gallery-ai/uvdtf-surfaces.webp",
+        "bytes": 8166
+      }
+    ],
+    "first": {
+      "url": "http://127.0.0.1:4183/images/previews/240/sample-gallery-ai/hologram.webp",
+      "natural": 171,
+      "display": 162
+    }
+  }
+]

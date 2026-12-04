@@ -11,6 +11,16 @@ const {Miniflare}=await import("miniflare");
 const previewRuntime=new Miniflare({modules:true,script:"export default {fetch(){return new Response()}}",r2Buckets:["LIMITS"],compatibilityDate:"2025-01-01"});
 const previewLimits=await previewRuntime.getR2Bucket("LIMITS");
 const previewKey=await fs.readFile(path.join(root,".preview/private-bridge/key"),"utf8").catch(()=>undefined);
+// Optional public snapshots seed only this in-memory/local preview bucket, never production.
+if(process.env.VINPRINT_PREVIEW_CONTENT_FILE){
+ const config=JSON.parse(await fs.readFile(process.env.VINPRINT_PREVIEW_CONTENT_FILE,"utf8"));
+ await previewLimits.put("settings/home-content.json",JSON.stringify(config));
+}
+if(process.env.VINPRINT_PREVIEW_GALLERY_FILE){
+ const data=JSON.parse(await fs.readFile(process.env.VINPRINT_PREVIEW_GALLERY_FILE,"utf8"));
+ if(!Array.isArray(data.items))throw Error("Preview gallery snapshot must contain items");
+ await previewLimits.put("collections/manifests/gallery.json",JSON.stringify(data.items));
+}
 const {default:worker}=await import(pathToFileURL(path.join(buildRoot,"server/index.js")).href);
 const mime={".js":"text/javascript",".css":"text/css",".woff":"font/woff",".woff2":"font/woff2",".json":"application/json",".txt":"text/plain",".pfb":"application/octet-stream",".ttf":"font/ttf",".svg":"image/svg+xml",".ico":"image/x-icon",".png":"image/png",".jpg":"image/jpeg",".webp":"image/webp",".pack":"application/octet-stream"};
 async function asset(request){

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ResponsiveThumbnail from "../ResponsiveThumbnail";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { getBlogCategoryLabel, type BlogPost } from "../../lib/blog-posts";
@@ -14,12 +14,12 @@ export default function BlogCard({ post }: { post: BlogPost }) {
           data-blog-thumbnail="compact"
           className="relative m-3 mr-0 aspect-square overflow-hidden rounded-[20px] bg-[radial-gradient(circle_at_top_left,#FFF2D8_0%,#F6E7D6_55%,#EDE3D8_100%)] sm:m-4 sm:mr-0 md:m-0 md:h-48 md:aspect-auto md:rounded-none xl:h-52"
         >
-          <Image
+          <ResponsiveThumbnail
             src={post.image}
             alt={post.imageAlt}
-            fill
+            width={800} height={600}
             sizes="(max-width: 639px) 112px, (max-width: 767px) 180px, (max-width: 1279px) 50vw, 33vw"
-            style={{ objectFit: "contain" }}
+            style={{ objectFit: "contain", position:"absolute", inset:0, width:"100%", height:"100%" }}
             className="object-contain p-2.5 transition-transform duration-500 group-hover:scale-105 md:p-4"
           />
         </div>

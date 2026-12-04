@@ -1,3 +1,4 @@
+import {matchesCatalogText} from "./catalog-search";
 import type {QuoteDraft} from "./quote-request";
 import {MATERIAL_ADVICE} from "./quote-request";
 export const ENVELOPE_PATH="/in-bao-li-xi";
@@ -17,3 +18,5 @@ export function envelopeQuote(input:{sample?:EnvelopeSample;quantity?:string;siz
  const s=input.sample;
  return {product:"In bao lì xì Tết",sampleCode:s?.code||"",sampleTitle:s?.title||"",sampleImage:s?"https://vinprint.vn"+ENVELOPE_IMAGES+"/"+s.image+".webp":"",quantity:input.quantity||"",size:input.size||"",sizeUnknown:!input.size,material:input.material||MATERIAL_ADVICE,note:[input.finish?"Gia công mong muốn: "+input.finish:"",input.fileName?"File dự kiến đính kèm qua Zalo: "+input.fileName+" (chưa được tải lên/gửi).":"Chưa chọn file; nhờ tư vấn phần logo và thiết kế.","Tôi cần in bao lì xì, không phải tem dán bao. Nhờ xác nhận giấy, kiểu nắp, số mặt in, màu, gia công, giá và thời gian trước khi đặt in."].filter(Boolean).join("\n")};
 }
+
+export function matchesEnvelopeProduct(query:string){return matchesCatalogText("In bao lì xì Tết phong bao thương hiệu "+ENVELOPE_SAMPLES.map(s=>s.code+" "+s.title).join(" "),query);}

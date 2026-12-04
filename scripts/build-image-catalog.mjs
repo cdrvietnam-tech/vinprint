@@ -13,7 +13,7 @@ async function walk(directory, pattern) {
   const files = [];
   for (const entry of entries) {
     const fullPath = path.join(directory, entry.name);
-    if (entry.isDirectory()) files.push(...await walk(fullPath, pattern));
+    if (entry.isDirectory() && fullPath!==path.join(publicImages,"previews")) files.push(...await walk(fullPath, pattern));
     else if (pattern.test(entry.name)) files.push(fullPath);
   }
   return files;

@@ -52,6 +52,10 @@ export function loadQuoteDraft(): QuoteDraft {
 export function saveQuoteDraft(draft: QuoteDraft): void {
   try { sessionStorage.setItem(STORAGE_KEY, JSON.stringify(clean(draft))); } catch { /* trình duyệt chặn bộ nhớ: vẫn dùng được trong trang */ }
 }
+/** Bắt đầu sản phẩm/yêu cầu mới: bỏ ngữ cảnh mẫu cũ, vẫn để form giữ liên hệ và số lượng đã nhập. */
+export function newQuoteContext(initial:Partial<QuoteDraft>={}):Partial<QuoteDraft>{
+ return {sampleCode:"",sampleTitle:"",sampleImage:"",size:"",sizeUnknown:false,note:"",material:MATERIAL_ADVICE,...initial};
+}
 export function mergeQuoteDraft(saved: QuoteDraft, patch: Partial<QuoteDraft>): QuoteDraft {
   return clean({ ...saved, ...Object.fromEntries(Object.entries(patch).filter(([, v]) => v !== undefined)) });
 }

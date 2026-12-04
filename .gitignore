@@ -55,3 +55,6 @@ preview-*.html
 /agent/operator/private/
 **/private-google.json
 .preview/
+
+# Reproducible small display derivatives; generated before build, original artwork stays tracked
+/public/images/previews/
