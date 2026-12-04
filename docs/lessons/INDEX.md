@@ -1,4 +1,5 @@
 # Bài học VinPrint
+- 2026-12-04 Nhãn exact cho form dịch vụ mới → 2026-12-02-tools-control-labels.md
 - 2026-12-04 Ảnh nhỏ thật, giữ override quản trị → 2026-12-04-responsive-thumbnails.md
 - 2026-12-04 Caller trang chủ/calculator cũng phải reset ngữ cảnh → 2026-12-01-generic-quote-context.md
 - 2026-12-04 Bao lì xì: kiểm trực quan theo demo, không chỉ functional QA → 2026-12-02-tools-demo-geometry.md

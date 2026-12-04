@@ -17,7 +17,7 @@ export type QuoteDraft = {
 };
 
 export const MATERIAL_ADVICE = "Nhờ xưởng tư vấn";
-export const QUOTE_MATERIALS = [MATERIAL_ADVICE, "Decal giấy", "Decal nhựa chống nước", "Decal trong", "Decal ánh kim", "UV DTF", "Bạt hiflex", "PP cán màng", "Formex", "Giấy in bao lì xì", "Giấy mỹ thuật"] as const;
+export const QUOTE_MATERIALS = [MATERIAL_ADVICE, "Decal giấy", "Decal nhựa chống nước", "Decal trong", "Decal ánh kim", "UV DTF", "Bạt hiflex", "PP cán màng", "Formex", "Giấy in bao lì xì", "Giấy mỹ thuật", "Giấy in ấn", "Giấy bao bì"] as const;
 export const EMPTY_QUOTE: QuoteDraft = {
   product: "", sampleCode: "", sampleTitle: "", sampleImage: "",
   material: MATERIAL_ADVICE, size: "", sizeUnknown: false, quantity: "", deadline: "", name: "", phone: "", note: "",

@@ -815,6 +815,198 @@
       }
     ]
   },
+  "/images/print-services-tet/bao-thu.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 5260
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 13140
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 24094
+      }
+    ]
+  },
+  "/images/print-services-tet/card-visit.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 5422
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 13500
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 25454
+      }
+    ]
+  },
+  "/images/print-services-tet/catalog.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 6028
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 14788
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 27626
+      }
+    ]
+  },
+  "/images/print-services-tet/folder.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 4978
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 12052
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 21428
+      }
+    ]
+  },
+  "/images/print-services-tet/hop-giay.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 5480
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 13728
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 25352
+      }
+    ]
+  },
+  "/images/print-services-tet/the-treo.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 6610
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 17758
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 34730
+      }
+    ]
+  },
+  "/images/print-services-tet/tui-giay.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 6056
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 15472
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 27980
+      }
+    ]
+  },
+  "/images/print-services-tet/voucher.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 5814
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 14432
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 26366
+      }
+    ]
+  },
   "/images/blog/cach-chon-kich-thuoc-tem.webp": {
     "width": 768,
     "height": 768,

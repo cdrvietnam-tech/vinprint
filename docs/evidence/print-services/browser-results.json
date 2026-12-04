@@ -1,0 +1,242 @@
+[
+  {
+    "width": 360,
+    "path": "/dich-vu-in/card-visit",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 360,
+    "path": "/dich-vu-in/catalog",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 360,
+    "path": "/dich-vu-in/voucher",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 360,
+    "path": "/dich-vu-in/bao-thu",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 360,
+    "path": "/dich-vu-in/folder",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 360,
+    "path": "/dich-vu-in/tui-giay",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 360,
+    "path": "/dich-vu-in/hop-giay",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 360,
+    "path": "/dich-vu-in/the-treo",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 360,
+    "catalogSearchAll8": true,
+    "catalogFilters": true,
+    "advertisingLinks8": true,
+    "pageErrors": 0,
+    "noMessagesSent": true
+  },
+  {
+    "width": 390,
+    "path": "/dich-vu-in/card-visit",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 390,
+    "path": "/dich-vu-in/catalog",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 390,
+    "path": "/dich-vu-in/voucher",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 390,
+    "path": "/dich-vu-in/bao-thu",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 390,
+    "path": "/dich-vu-in/folder",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 390,
+    "path": "/dich-vu-in/tui-giay",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 390,
+    "path": "/dich-vu-in/hop-giay",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 390,
+    "path": "/dich-vu-in/the-treo",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 390,
+    "catalogSearchAll8": true,
+    "catalogFilters": true,
+    "advertisingLinks8": true,
+    "pageErrors": 0,
+    "noMessagesSent": true
+  },
+  {
+    "width": 1440,
+    "path": "/dich-vu-in/card-visit",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 1440,
+    "path": "/dich-vu-in/catalog",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 1440,
+    "path": "/dich-vu-in/voucher",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 1440,
+    "path": "/dich-vu-in/bao-thu",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 1440,
+    "path": "/dich-vu-in/folder",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 1440,
+    "path": "/dich-vu-in/tui-giay",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 1440,
+    "path": "/dich-vu-in/hop-giay",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 1440,
+    "path": "/dich-vu-in/the-treo",
+    "status": 200,
+    "overflow": false,
+    "imagesDecoded": true,
+    "canonical": true,
+    "quoteCorrect": true
+  },
+  {
+    "width": 1440,
+    "catalogSearchAll8": true,
+    "catalogFilters": true,
+    "advertisingLinks8": true,
+    "pageErrors": 0,
+    "noMessagesSent": true
+  }
+]

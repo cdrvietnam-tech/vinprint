@@ -1,3 +1,4 @@
+import {PRINT_SERVICES,printServicePath} from "../lib/print-services";
 import { products } from "../lib/products";
 import { blogPosts } from "../lib/blog-posts";
 
@@ -29,6 +30,10 @@ export function GET() {
 ## Sản phẩm
 
 ${productLinks}
+
+## Dịch vụ in văn phòng và bao bì
+
+${PRINT_SERVICES.map(service=>`- [${service.name}](https://vinprint.vn${printServicePath(service)}): ${service.description}`).join("\n")}
 
 ## Nội dung tư vấn
 
