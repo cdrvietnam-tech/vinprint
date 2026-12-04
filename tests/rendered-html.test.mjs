@@ -107,11 +107,12 @@ test("all ten product pages publish distinct order checks and relevant alternati
   assert.equal(sections.size, 10);
 });
 
-test("catalog renders all ten verified products without unsupported service claims", async () => {
+test("catalog renders ten label products and the verified envelope service without unsupported claims", async () => {
   const response = await render("/san-pham");
   assert.equal(response.status, 200);
   const html = await response.text();
-  assert.equal((html.match(/data-catalog-item=/g) || []).length, 10);
+  assert.equal((html.match(/data-catalog-item=/g) || []).length, 11);
+  assert.match(html,/data-catalog-item="bao-li-xi"/);
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
   assert.match(html, /Từ 25.000đ \/ A5/);
   assert.match(html, /Từ 10.000đ \/ tờ/);
@@ -448,10 +449,10 @@ test("renders a crawlable blog index with category navigation", async () => {
   assert.match(html, /href="\/blog\/tem-qr-cho-shop"/i);
   assert.match(html, /data-blog-thumbnail="compact"/i);
   assert.match(html, /object-fit:contain/i);
-  assert.match(html, /\/images\/blog\/(?:tem-nhieu-vi-san-pham|chia-file-tem-tet-nhieu-mau)\.webp/i);
-  assert.match(html, /\/images\/blog\/tem-hologram-7-mau\.webp/i);
-  assert.match(html, /\/images\/blog\/tem-qr-cho-shop\.webp/i);
-  assert.match(html+await(await render("/blog/trang/2")).text(), /\/images\/blog\/card-visit-va-tem-nhan-dong-bo\.webp/i);
+  assert.match(html, /\/images\/(?:previews\/(?:240|480|768)\/)?blog\/(?:tem-nhieu-vi-san-pham|chia-file-tem-tet-nhieu-mau)\.webp/i);
+  assert.match(html, /\/images\/(?:previews\/(?:240|480|768)\/)?blog\/tem-hologram-7-mau\.webp/i);
+  assert.match(html, /\/images\/(?:previews\/(?:240|480|768)\/)?blog\/tem-qr-cho-shop\.webp/i);
+  assert.match(html+await(await render("/blog/trang/2")).text(), /\/images\/(?:previews\/(?:240|480|768)\/)?blog\/card-visit-va-tem-nhan-dong-bo\.webp/i);
   assert.match(html+await(await render("/blog/trang/2")).text(), /href="\/blog\/card-visit-va-tem-nhan-dong-bo"/i);
 });
 

@@ -7,11 +7,11 @@ import SampleLibraryHub from "../components/content/SampleLibraryHub";
 import { facebookPosts } from "../lib/facebook-posts";
 
 export const metadata: Metadata = {
-  title: "Kho mẫu tem nhãn & ấn phẩm khổ lớn",
-  description: "Kho mẫu VinPrint: tem nhãn, banner, standee, menu formex và hashtag cầm tay. Tìm mẫu, chọn chất liệu và gửi yêu cầu báo giá theo quy cách.",
+  title: "Kho mẫu tem nhãn, bao lì xì & ấn phẩm khổ lớn",
+  description: "Kho mẫu VinPrint: tem nhãn, bao lì xì, banner, standee, menu formex và hashtag cầm tay. Tìm mẫu, chọn chất liệu và gửi yêu cầu báo giá theo quy cách.",
   alternates: { canonical: "/mau-tem-moi" },
   openGraph: {
-    title: "Kho mẫu tem nhãn & ấn phẩm khổ lớn | VinPrint",
+    title: "Kho mẫu tem nhãn, bao lì xì & ấn phẩm khổ lớn | VinPrint",
     description: "Chọn mẫu tem, banner, standee, menu formex và hashtag cầm tay; gửi mẫu kèm yêu cầu báo giá theo quy cách.",
     url: "/mau-tem-moi",
     images: [{ url: "/images/hero-products.webp", alt: "Mẫu tem mới từ VinPrint" }],
@@ -31,7 +31,7 @@ export default async function LatestLabelsPage({searchParams}:{searchParams:Prom
           <nav className="vp-sample-breadcrumb" aria-label="Đường dẫn"><Link href="/">Trang chủ</Link><span>/</span><span aria-current="page">Kho mẫu</span></nav>
           <h1 className="max-w-3xl text-4xl font-black tracking-tight sm:text-5xl">Kho mẫu VinPrint</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-gray-700">
-            Chọn mẫu tem hoặc ấn phẩm trưng bày. Xem ảnh lớn, lưu mẫu và nhận báo giá theo nhu cầu.
+            Chọn mẫu tem, bao lì xì hoặc ấn phẩm trưng bày. Xem ảnh lớn, lưu mẫu và nhận báo giá theo nhu cầu.
           </p>
 
           <SampleLibraryHub initialGroup={nhom} initialKind={loai}/>

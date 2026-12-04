@@ -1,3 +1,4 @@
+import {thumbnailOriginalPath} from "../app/lib/responsive-thumbnails";
 /** Cloudflare Worker entry point for the vinext-starter template. */
 import { handleImageOptimization, DEFAULT_DEVICE_SIZES, DEFAULT_IMAGE_SIZES } from "vinext/server/image-optimization";
 import handler from "vinext/server/app-router-entry";
@@ -62,6 +63,7 @@ async function getManagedImageOverride(pathname: string, bucket?: R2Bucket) {
   if (!bucket) return null;
   // Derived previews always follow the source poster when an admin replaces it.
   if (pathname.startsWith("/images/pricing/thumbs/")) pathname = pathname.replace("/pricing/thumbs/", "/pricing/");
+  pathname=thumbnailOriginalPath(pathname)||pathname;
   const objectKey = `overrides${pathname}`;
   const overridePaths = await getOverridePaths(bucket);
   if (!overridePaths.has(objectKey)) return null;
@@ -227,6 +229,11 @@ async function readValidatedSiteContent(bucket: R2Bucket): Promise<string> {
 const worker = {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
+    // Prepared for the www custom domain; DNS/domain activation is a separate reviewed operation.
+    if(url.hostname==="www.vinprint.vn"){
+      const canonical=new URL(url);canonical.hostname="vinprint.vn";canonical.protocol="https:";canonical.port="";
+      return Response.redirect(canonical.href,308);
+    }
     const legacyRedirect = resolveLegacyRedirect(url);
 
     // Canonicalize only the production host; keep local and preview origins usable.

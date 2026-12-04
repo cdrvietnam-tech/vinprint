@@ -1,0 +1,1850 @@
+{
+  "/images/tet-2027/products/sticker-trang-tri.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 8722
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 24632
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 48580
+      }
+    ]
+  },
+  "/images/tet-2027/products/tem-7-mau.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 8010
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 23762
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 47180
+      }
+    ]
+  },
+  "/images/tet-2027/products/tem-bac.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 6964
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 19806
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 39080
+      }
+    ]
+  },
+  "/images/tet-2027/products/tem-bao-hanh.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 7730
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 23582
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 49276
+      }
+    ]
+  },
+  "/images/tet-2027/products/tem-giay.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 8464
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 23818
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 45612
+      }
+    ]
+  },
+  "/images/tet-2027/products/tem-kraft.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 7582
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 21962
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 43706
+      }
+    ]
+  },
+  "/images/tet-2027/products/tem-nhua-chong-nuoc.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 8754
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 26444
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 54608
+      }
+    ]
+  },
+  "/images/tet-2027/products/tem-nhua-trong.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 6584
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 18158
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 35574
+      }
+    ]
+  },
+  "/images/tet-2027/products/tem-phu-san-pham.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 8376
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 23896
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 46678
+      }
+    ]
+  },
+  "/images/tet-2027/products/tem-uv-dtf.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 8036
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 21868
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 42518
+      }
+    ]
+  },
+  "/images/tet-2027/products/tem-vang.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 8026
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 24492
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 48378
+      }
+    ]
+  },
+  "/images/tet-2027/products/to-roi.webp": {
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 8042
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 23956
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 48222
+      }
+    ]
+  },
+  "/images/tet-2027/materials/clear.webp": {
+    "width": 750,
+    "height": 750,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 7798
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 19460
+      },
+      {
+        "slot": 768,
+        "width": 750,
+        "height": 750,
+        "bytes": 37776
+      }
+    ]
+  },
+  "/images/tet-2027/materials/metal.webp": {
+    "width": 750,
+    "height": 750,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 8680
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 22500
+      },
+      {
+        "slot": 768,
+        "width": 750,
+        "height": 750,
+        "bytes": 45162
+      }
+    ]
+  },
+  "/images/tet-2027/materials/paper.webp": {
+    "width": 750,
+    "height": 750,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 12388
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 32070
+      },
+      {
+        "slot": 768,
+        "width": 750,
+        "height": 750,
+        "bytes": 63054
+      }
+    ]
+  },
+  "/images/tet-2027/materials/plastic.webp": {
+    "width": 750,
+    "height": 750,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 7650
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 21010
+      },
+      {
+        "slot": 768,
+        "width": 750,
+        "height": 750,
+        "bytes": 46034
+      }
+    ]
+  },
+  "/images/sample-gallery-ai/clear-bottle.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 7726
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 20402
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 37326
+      }
+    ]
+  },
+  "/images/sample-gallery-ai/food-label.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 11124
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 32212
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 62796
+      }
+    ]
+  },
+  "/images/sample-gallery-ai/hologram.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 6492
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 19128
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 40382
+      }
+    ]
+  },
+  "/images/sample-gallery-ai/information-label.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 8394
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 22352
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 42204
+      }
+    ]
+  },
+  "/images/sample-gallery-ai/kraft-food.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 7942
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 21694
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 41486
+      }
+    ]
+  },
+  "/images/sample-gallery-ai/logo-stickers.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 9938
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 28208
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 53592
+      }
+    ]
+  },
+  "/images/sample-gallery-ai/uvdtf-glass.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 8896
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 23550
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 44612
+      }
+    ]
+  },
+  "/images/sample-gallery-ai/uvdtf-surfaces.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 8166
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 21848
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 40816
+      }
+    ]
+  },
+  "/images/sample-gallery-ai/vehicle-sticker.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 8950
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 23992
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 45718
+      }
+    ]
+  },
+  "/images/large-format-tet/banner.webp": {
+    "width": 900,
+    "height": 600,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 7300
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 19718
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 34684
+      }
+    ]
+  },
+  "/images/large-format-tet/hashtag.webp": {
+    "width": 900,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 14104
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 35438
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 61330
+      }
+    ]
+  },
+  "/images/large-format-tet/menu-formex.webp": {
+    "width": 900,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 10930
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 28374
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 50096
+      }
+    ]
+  },
+  "/images/large-format-tet/standee.webp": {
+    "width": 900,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 9178
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 23834
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 41204
+      }
+    ]
+  },
+  "/images/lucky-envelopes-tet/brand.webp": {
+    "width": 800,
+    "height": 600,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 4208
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 11092
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 20470
+      }
+    ]
+  },
+  "/images/lucky-envelopes-tet/foil.webp": {
+    "width": 800,
+    "height": 533,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 7410
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 24924
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 48718
+      }
+    ]
+  },
+  "/images/lucky-envelopes-tet/hero.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 7996
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 23062
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 46752
+      }
+    ]
+  },
+  "/images/lucky-envelopes-tet/mai.webp": {
+    "width": 800,
+    "height": 600,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 6428
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 17648
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 33122
+      }
+    ]
+  },
+  "/images/lucky-envelopes-tet/red.webp": {
+    "width": 800,
+    "height": 600,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 7900
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 24836
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 52960
+      }
+    ]
+  },
+  "/images/blog/cach-chon-kich-thuoc-tem.webp": {
+    "width": 768,
+    "height": 768,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 5616
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 16338
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 37552
+      }
+    ]
+  },
+  "/images/blog/cach-thu-do-bam-tem-tren-nam-be-mat.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 3240
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 7400
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 13062
+      }
+    ]
+  },
+  "/images/blog/can-bong-va-can-mo-cho-tem.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 3872
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 9694
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 17260
+      }
+    ]
+  },
+  "/images/blog/card-visit-va-tem-nhan-dong-bo.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 9152
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 23908
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 44156
+      }
+    ]
+  },
+  "/images/blog/chai-dong-suong-lam-bong-tem.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 2084
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 6740
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 16042
+      }
+    ]
+  },
+  "/images/blog/chia-file-tem-tet-nhieu-mau.webp": {
+    "width": 800,
+    "height": 600,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 8542
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 22818
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 40438
+      }
+    ]
+  },
+  "/images/blog/chuan-bi-file-in-tem.webp": {
+    "width": 768,
+    "height": 768,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 9986
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 25616
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 53804
+      }
+    ]
+  },
+  "/images/blog/gia-in-tem-so-luong-it-phu-thuoc-gi.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 3134
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 8306
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 16422
+      }
+    ]
+  },
+  "/images/blog/in-the-cam-on-cho-shop.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 7952
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 21374
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 40468
+      }
+    ]
+  },
+  "/images/blog/keo-tem-cho-chai-nhua.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 3032
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 7456
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 13638
+      }
+    ]
+  },
+  "/images/blog/logo-thu-nho-uv-dtf.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 9096
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 21144
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 35812
+      }
+    ]
+  },
+  "/images/blog/loi-thiet-ke-tem.webp": {
+    "width": 768,
+    "height": 768,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 9712
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 27230
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 60256
+      }
+    ]
+  },
+  "/images/blog/tem-bac-hay-tem-vang-anh-kim.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 1658
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 4868
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 10504
+      }
+    ]
+  },
+  "/images/blog/tem-bao-quan-lanh-hu-sua-chua.webp": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 6482
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 17262
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 32370
+      }
+    ]
+  },
+  "/images/blog/tem-cam-on-shop-online.webp": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 6714
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 18264
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 36264
+      }
+    ]
+  },
+  "/images/blog/tem-chai-serum.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 2900
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 6902
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 12620
+      }
+    ]
+  },
+  "/images/blog/tem-cho-chai-nuoc-ep.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 4258
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 9590
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 17242
+      }
+    ]
+  },
+  "/images/blog/tem-cho-hu-kem.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 3140
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 8038
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 15418
+      }
+    ]
+  },
+  "/images/blog/tem-chong-nuoc.webp": {
+    "width": 768,
+    "height": 768,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 7196
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 20562
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 50258
+      }
+    ]
+  },
+  "/images/blog/tem-giay-kraft-dung-khi-nao.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 3980
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 10626
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 21666
+      }
+    ]
+  },
+  "/images/blog/tem-giay-va-tem-nhua.webp": {
+    "width": 768,
+    "height": 768,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 4066
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 10940
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 28716
+      }
+    ]
+  },
+  "/images/blog/tem-hologram-7-mau.webp": {
+    "width": 768,
+    "height": 768,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 8244
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 21360
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 46030
+      }
+    ]
+  },
+  "/images/blog/tem-hop-mang-di.webp": {
+    "width": 1050,
+    "height": 1050,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 7386
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 19448
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 36044
+      }
+    ]
+  },
+  "/images/blog/tem-hop-mut-tet-2027.webp": {
+    "width": 800,
+    "height": 600,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 8278
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 22336
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 38784
+      }
+    ]
+  },
+  "/images/blog/tem-logo-cho-tui-giay.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 7106
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 17568
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 32140
+      }
+    ]
+  },
+  "/images/blog/tem-ly-ca-phe-chong-nuoc.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 4252
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 11440
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 24076
+      }
+    ]
+  },
+  "/images/blog/tem-nhan-nen-thom-phan-biet-huong.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 10244
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 28472
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 54908
+      }
+    ]
+  },
+  "/images/blog/tem-nhan-nen-thom.webp": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 10170
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 29284
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 56824
+      }
+    ]
+  },
+  "/images/blog/tem-nhieu-vi-san-pham.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 11942
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 31138
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 55952
+      }
+    ]
+  },
+  "/images/blog/tem-nhua-trong-cho-chai.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 2394
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 6266
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 12200
+      }
+    ]
+  },
+  "/images/blog/tem-qr-cho-shop.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 12128
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 31848
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 58382
+      }
+    ]
+  },
+  "/images/blog/tem-tet-chai-do-uong-lanh.webp": {
+    "width": 800,
+    "height": 600,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 180,
+        "bytes": 8544
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 360,
+        "bytes": 24578
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 576,
+        "bytes": 45314
+      }
+    ]
+  },
+  "/images/blog/tem-thuc-pham-cho-tui-kraft.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 4828
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 13090
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 25416
+      }
+    ]
+  },
+  "/images/blog/tem-tron-chu-nhat-cho-hu.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 10916
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 26860
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 46162
+      }
+    ]
+  },
+  "/images/blog/tem-trung-thu.webp": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 22784
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 66412
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 149236
+      }
+    ]
+  },
+  "/images/blog/tem-truoc-tem-sau-cho-chai-lo.webp": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 9024
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 25234
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 48522
+      }
+    ]
+  },
+  "/images/blog/tem-uv-dtf-bo-qua-tang.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 11166
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 29364
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 54114
+      }
+    ]
+  },
+  "/images/blog/tem-uv-dtf-la-gi.webp": {
+    "width": 768,
+    "height": 768,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 6302
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 16714
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 39768
+      }
+    ]
+  },
+  "/images/blog/tem-uv-dtf-ly-goc-nghieng.webp": {
+    "width": 1050,
+    "height": 1050,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 5466
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 12810
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 22108
+      }
+    ]
+  },
+  "/images/blog/tem-uv-dtf-ten-hop-but.webp": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 5090
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 12430
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 23200
+      }
+    ]
+  },
+  "/images/blog/thu-tem-trong-moi-truong-lanh.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 4214
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 10736
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 20298
+      }
+    ]
+  },
+  "/images/blog/uv-dtf-chai-lo-my-pham.webp": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 8128
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 19094
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 32844
+      }
+    ]
+  },
+  "/images/blog/uv-dtf-mang-chuyen.webp": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 240,
+        "bytes": 8172
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 480,
+        "bytes": 18762
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 768,
+        "bytes": 31394
+      }
+    ]
+  }
+}

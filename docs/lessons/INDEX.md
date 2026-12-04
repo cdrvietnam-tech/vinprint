@@ -1,4 +1,6 @@
 # Bài học VinPrint
+- 2026-12-04 Ảnh nhỏ thật, giữ override quản trị → 2026-12-04-responsive-thumbnails.md
+- 2026-12-04 Caller trang chủ/calculator cũng phải reset ngữ cảnh → 2026-12-01-generic-quote-context.md
 - 2026-12-04 Bao lì xì: kiểm trực quan theo demo, không chỉ functional QA → 2026-12-02-tools-demo-geometry.md
 - 2026-12-04 Bao lì xì: specificity icon trong shell (bổ sung bài cũ) → 2026-11-28-storefront-svg-scope.md
 - 2026-12-02 Kiểm tỷ lệ theo khung demo → 2026-12-02-tools-demo-geometry.md
