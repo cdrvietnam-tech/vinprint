@@ -1,0 +1,88 @@
+{
+  "widths": [
+    {
+      "width": 360,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    },
+    {
+      "width": 390,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    },
+    {
+      "width": 430,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    },
+    {
+      "width": 768,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    },
+    {
+      "width": 1024,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    },
+    {
+      "width": 1160,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    },
+    {
+      "width": 1440,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    }
+  ],
+  "interaction": {
+    "sampleAndSpecificationsPreserved": true,
+    "chatAndClipboardMocked": true,
+    "noActualMessagesOrUploads": true,
+    "invalidFileRejected": true,
+    "invalidQuantityBlocked": true,
+    "clearedSampleDoesNotLeak": true
+  },
+  "networkPosts": [],
+  "errors": [],
+  "demoGeometry": {
+    "hero": {
+      "x": 245,
+      "y": 128,
+      "width": 893,
+      "height": 315
+    },
+    "card": {
+      "x": 245,
+      "y": 571.09375,
+      "width": 287,
+      "height": 254.921875
+    },
+    "form": {
+      "x": 681.59375,
+      "y": 913.109375,
+      "width": 456.40625,
+      "height": 261.1875
+    }
+  },
+  "chrome": {
+    "logoMarkupUnchanged": true,
+    "sidebarWidthUnchanged": true,
+    "width": 223
+  }
+}

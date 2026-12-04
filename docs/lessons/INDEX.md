@@ -1,4 +1,5 @@
 # Bài học VinPrint
+- 2026-12-04 Bao lì xì: kiểm trực quan theo demo, không chỉ functional QA → 2026-12-02-tools-demo-geometry.md
 - 2026-12-04 Bao lì xì: specificity icon trong shell (bổ sung bài cũ) → 2026-11-28-storefront-svg-scope.md
 - 2026-12-02 Kiểm tỷ lệ theo khung demo → 2026-12-02-tools-demo-geometry.md
 - 2026-12-02 Tên truy cập bộ chọn công cụ/định dạng → 2026-12-02-tools-control-labels.md

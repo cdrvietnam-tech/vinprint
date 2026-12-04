@@ -1,3 +1,5 @@
+> Bản ghi v1, đã bị chủ phản hồi chưa giống demo. Bản hiệu chỉnh và đối chiếu mới ở [lucky-envelope-match.md](lucky-envelope-match.md).
+
 # In bao lì xì — local theo mẫu chủ duyệt
 
 Issue: https://github.com/cdrvietnam-tech/muse-aistudio/issues/191
