@@ -1095,6 +1095,81 @@
       ]
     },
     {
+      "path": "/images/lucky-envelopes-tet/brand.webp",
+      "title": "Brand",
+      "category": "lucky-envelopes",
+      "categoryLabel": "Bao lì xì Tết · Minh họa AI",
+      "width": 800,
+      "height": 600,
+      "bytes": 49288,
+      "usages": [
+        {
+          "href": "/in-bao-li-xi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/lucky-envelopes-tet/foil.webp",
+      "title": "Foil",
+      "category": "lucky-envelopes",
+      "categoryLabel": "Bao lì xì Tết · Minh họa AI",
+      "width": 800,
+      "height": 533,
+      "bytes": 89728,
+      "usages": [
+        {
+          "href": "/in-bao-li-xi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/lucky-envelopes-tet/hero.webp",
+      "title": "Hero",
+      "category": "lucky-envelopes",
+      "categoryLabel": "Bao lì xì Tết · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 159748,
+      "usages": [
+        {
+          "href": "/in-bao-li-xi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/lucky-envelopes-tet/mai.webp",
+      "title": "Mai",
+      "category": "lucky-envelopes",
+      "categoryLabel": "Bao lì xì Tết · Minh họa AI",
+      "width": 800,
+      "height": 600,
+      "bytes": 73864,
+      "usages": [
+        {
+          "href": "/in-bao-li-xi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/lucky-envelopes-tet/red.webp",
+      "title": "Red",
+      "category": "lucky-envelopes",
+      "categoryLabel": "Bao lì xì Tết · Minh họa AI",
+      "width": 800,
+      "height": 600,
+      "bytes": 108416,
+      "usages": [
+        {
+          "href": "/in-bao-li-xi",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/materials-flatlay.webp",
       "title": "Materials Flatlay",
       "category": "products",

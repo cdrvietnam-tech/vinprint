@@ -1,0 +1,61 @@
+{
+  "widths": [
+    {
+      "width": 360,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    },
+    {
+      "width": 390,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    },
+    {
+      "width": 430,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    },
+    {
+      "width": 768,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    },
+    {
+      "width": 1024,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    },
+    {
+      "width": 1440,
+      "status": 200,
+      "theme": "tet",
+      "overflow": false,
+      "imagesLoaded": true
+    }
+  ],
+  "interaction": {
+    "sampleAndSpecificationsPreserved": true,
+    "chatAndClipboardMocked": true,
+    "noActualMessagesOrUploads": true,
+    "invalidFileRejected": true,
+    "invalidQuantityBlocked": true,
+    "clearedSampleDoesNotLeak": true
+  },
+  "networkPosts": [],
+  "errors": [],
+  "chrome": {
+    "logoMarkupUnchanged": true,
+    "sidebarWidthUnchanged": true,
+    "width": 223
+  }
+}

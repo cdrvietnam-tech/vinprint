@@ -6,3 +6,5 @@
 - Chặn bằng: scripts/verify-tools-approved-layout.cjs đo layout ở1160px theo đích222/585/276px, chiều cao584px trong sai số quy định, ba khối bằng chiều cao; kiểm mobile không phình trang và ảnh đúng chế độ lấp khung. Giữ kiểm thử xử lý thật và77 tổ hợp.
 - Bằng chứng: docs/evidence/tools-demo-match/ gồm screenshot và ảnh so sánh cùng kích thước; chủ vẫn là người quyết định bản hình thức có đạt hay không. Bản v1 giữ nguyên ở tools-approved.
 - Áp dụng chung: chuyển mockup AI/Figma thành UI thật; thông qua functional QA không đồng nghĩa visual QA hoặc owner approval. Luôn so ở cùng khung và kiểm cả imagery/typography/spacing.
+
+- 04/12/2026, Issue191/PR49 bao lì xì: lỗi cùng nguyên nhân ở v1 khi functional QA đạt nhưng font/hero/card/form không bám demo. V2 bổ sung serif, gradient, hàng form gọn và thứ tự mobile; harness đo ở1160px và kiểm nút dưới ảnh. Bằng chứng đối chiếu ở `docs/evidence/lucky-envelope-match/`. Chặn cũ chỉ áp dụng trang công cụ nên không bao phủ trang mới; phải thêm phép đo cho từng mockup mới, không chỉ tái dùng kiểm overflow.
