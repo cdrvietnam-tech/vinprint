@@ -1007,6 +1007,78 @@
       }
     ]
   },
+  "/images/print-comparisons-tet/can-mang.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 4686
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 11718
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 22816
+      }
+    ]
+  },
+  "/images/print-comparisons-tet/ep-kim.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 3356
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 10492
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 24966
+      }
+    ]
+  },
+  "/images/print-comparisons-tet/giay.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 3526
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 11266
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 26122
+      }
+    ]
+  },
   "/images/blog/cach-chon-kich-thuoc-tem.webp": {
     "width": 768,
     "height": 768,

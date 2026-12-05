@@ -1,0 +1,90 @@
+[
+  {
+    "width": 360,
+    "slug": "card-visit",
+    "initialHeight": 633.90625,
+    "compact": true,
+    "optionsRetained": true,
+    "fileStates3": true,
+    "stickyOrHeaderQuotePreserves": true,
+    "comparisonImages3Decoded": true,
+    "steps4": true
+  },
+  {
+    "width": 360,
+    "slug": "tui-giay",
+    "initialHeight": 633.90625,
+    "compact": true,
+    "optionsRetained": true,
+    "fileStates3": true,
+    "stickyOrHeaderQuotePreserves": true,
+    "comparisonImages3Decoded": true,
+    "steps4": true
+  },
+  {
+    "width": 390,
+    "slug": "card-visit",
+    "initialHeight": 633.90625,
+    "compact": true,
+    "optionsRetained": true,
+    "fileStates3": true,
+    "stickyOrHeaderQuotePreserves": true,
+    "comparisonImages3Decoded": true,
+    "steps4": true
+  },
+  {
+    "width": 390,
+    "slug": "tui-giay",
+    "initialHeight": 633.90625,
+    "compact": true,
+    "optionsRetained": true,
+    "fileStates3": true,
+    "stickyOrHeaderQuotePreserves": true,
+    "comparisonImages3Decoded": true,
+    "steps4": true
+  },
+  {
+    "width": 768,
+    "slug": "card-visit",
+    "initialHeight": 553.03125,
+    "compact": true,
+    "optionsRetained": true,
+    "fileStates3": true,
+    "stickyOrHeaderQuotePreserves": true,
+    "comparisonImages3Decoded": true,
+    "steps4": true
+  },
+  {
+    "width": 768,
+    "slug": "tui-giay",
+    "initialHeight": 553.03125,
+    "compact": true,
+    "optionsRetained": true,
+    "fileStates3": true,
+    "stickyOrHeaderQuotePreserves": true,
+    "comparisonImages3Decoded": true,
+    "steps4": true
+  },
+  {
+    "width": 1440,
+    "slug": "card-visit",
+    "initialHeight": 525.234375,
+    "compact": true,
+    "optionsRetained": true,
+    "fileStates3": true,
+    "stickyOrHeaderQuotePreserves": true,
+    "comparisonImages3Decoded": true,
+    "steps4": true
+  },
+  {
+    "width": 1440,
+    "slug": "tui-giay",
+    "initialHeight": 525.234375,
+    "compact": true,
+    "optionsRetained": true,
+    "fileStates3": true,
+    "stickyOrHeaderQuotePreserves": true,
+    "comparisonImages3Decoded": true,
+    "steps4": true
+  }
+]

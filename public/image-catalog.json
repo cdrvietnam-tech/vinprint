@@ -1549,6 +1549,51 @@
       ]
     },
     {
+      "path": "/images/print-comparisons-tet/can-mang.webp",
+      "title": "Can Mang",
+      "category": "print-comparisons",
+      "categoryLabel": "So sánh giấy & gia công · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 80318,
+      "usages": [
+        {
+          "href": "/dich-vu-in/card-visit#so-sanh-hoan-thien",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-comparisons-tet/ep-kim.webp",
+      "title": "Ep Kim",
+      "category": "print-comparisons",
+      "categoryLabel": "So sánh giấy & gia công · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 95938,
+      "usages": [
+        {
+          "href": "/dich-vu-in/card-visit#so-sanh-hoan-thien",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-comparisons-tet/giay.webp",
+      "title": "Giay",
+      "category": "print-comparisons",
+      "categoryLabel": "So sánh giấy & gia công · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 105306,
+      "usages": [
+        {
+          "href": "/dich-vu-in/card-visit#so-sanh-hoan-thien",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/print-services-tet/bao-thu.webp",
       "title": "Bao Thu",
       "category": "print-services",

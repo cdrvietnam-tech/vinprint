@@ -17,14 +17,14 @@ import {seasonalArtwork,croppedSeasonalArtwork} from "../../lib/seasonal-themes"
 
 export function Icon({icon:Component}:{icon:LucideIcon}){return <i aria-hidden="true"><Component/></i>;}
 function Art({box}:{box:string}){const {seasonalThemes}=useSiteContent();const crop=croppedSeasonalArtwork(seasonalThemes.activeId,box);return <svg viewBox={box} preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href={crop?.src||seasonalArtwork(seasonalThemes.activeId,box,true)} x={crop?.x||0} y={crop?.y||0} width={crop?.width||1781} height={crop?.height||883}/></svg>;}
-type FrameProps={activePath?:string;product:Pick<Product,"name"|"slug">;children:(actions:{openQuote:()=>void;quoteProduct:(initial:Partial<QuoteDraft>)=>void;zalo:string;contact:ReturnType<typeof useSiteContent>["contact"]})=>ReactNode};
-export default function StorefrontFrame({product,children,activePath="/san-pham"}:FrameProps){
+type FrameProps={quoteFormId?:string;activePath?:string;product:Pick<Product,"name"|"slug">;children:(actions:{openQuote:()=>void;quoteProduct:(initial:Partial<QuoteDraft>)=>void;zalo:string;contact:ReturnType<typeof useSiteContent>["contact"]})=>ReactNode};
+export default function StorefrontFrame({product,children,quoteFormId,activePath="/san-pham"}:FrameProps){
  const content=useSiteContent();const contact=content.contact;const zalo=safePublicHref(contact.zaloUrl);
  const [request,setRequest]=useState<Partial<QuoteDraft>|null>(null);
  const [menu,setMenu]=useState(false);
  useEffect(()=>{if(!menu)return;const close=(event:KeyboardEvent)=>{if(event.key==="Escape")setMenu(false);};document.addEventListener("keydown",close);return ()=>document.removeEventListener("keydown",close);},[menu]);
  function quoteProduct(initial:Partial<QuoteDraft>){setMenu(false);setRequest({sampleCode:"",sampleTitle:"",sampleImage:"",size:"",sizeUnknown:false,note:"",product:product.name,material:quoteMaterialForProductSlug(product.slug),...initial});}
- function openQuote(){quoteProduct({product:product.name});}
+ function openQuote(){if(quoteFormId){const form=document.getElementById(quoteFormId);if(form instanceof HTMLFormElement){form.requestSubmit();return;}}quoteProduct({product:product.name});}
  const isCurrent=(href:string)=>product.slug?href.endsWith("/"+product.slug):href===activePath;
  const navItems:[string,string,LucideIcon][]=[["Trang chủ","/",Home],["Tất cả sản phẩm","/san-pham",Layers],["In tem nhãn","/san-pham/tem-giay",Tag],["In decal sticker","/san-pham/sticker-trang-tri",Sticker],["Tem nhãn chống nước","/san-pham/tem-nhua-chong-nuoc",Droplets],["Tem bạc, tem ánh kim","/san-pham/tem-bac",BadgeCheck],["Ấn phẩm quảng cáo","/an-pham-quang-cao",FileText],["In khổ lớn & sự kiện","/in-kho-lon",Package],["Tem dán hộp & túi giấy","/nganh/sticker-hop-qua-tet",Gift],["In bao lì xì","/in-bao-li-xi",Gift],["Kho mẫu tham khảo","/mau-tem-moi",ImageIcon]];
  return <div className="vinprint-storefront vp-product-storefront">

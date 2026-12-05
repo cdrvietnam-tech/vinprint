@@ -76,11 +76,22 @@ export const PRINT_SERVICES: PrintService[] = [
 export const printServiceBySlug: Record<string,PrintService|undefined> = Object.assign(Object.create(null), Object.fromEntries(PRINT_SERVICES.map(s=>[s.slug,s])));
 export const printServicePath = (service: PrintService) => "/dich-vu-in/" + service.slug;
 export const printServiceImage = (service: PrintService) => "/images/print-services-tet/" + service.slug + ".webp";
-export type PrintServiceOptions = {size?:string; paper?:string; finish?:string; sides?:string; quantity?:string; detail?:string};
+export const PRINT_FILE_STATES = [
+ {id:"ready",label:"Đã có file",guide:"Gửi file PDF hoặc file thiết kế kèm ảnh xem trước qua Zalo sau khi xem lại yêu cầu. Xưởng kiểm kích thước, chữ và phần gia công trước khi báo giá."},
+ {id:"design",label:"Chưa có thiết kế",guide:"Chuẩn bị logo, nội dung đã chốt và ảnh tham khảo. Xưởng trao đổi phạm vi thiết kế và chi phí nếu có trước khi thực hiện."},
+ {id:"reprint",label:"In lại mẫu cũ",guide:"Gửi mã đơn hoặc file/mẫu đã duyệt trước đây. Ghi rõ phần thay đổi; xưởng xác nhận lại file, giấy và giá trước khi in lại."}
+] as const;
+export {PRINT_QUOTE_FORM_ID} from "./print-service-navigation";
+export const PRINT_COMPARISONS = [
+ {id:"giay",title:"Kraft và couche",left:"Giấy kraft",right:"Giấy couche",leftText:"Nền nâu, bề mặt có vân giấy; cần tính đến màu nền khi thiết kế.",rightText:"Bề mặt tráng phủ mịn; phù hợp bố cục có nhiều hình và mảng màu.",note:"Màu giấy, độ dày và độ cứng cần đối chiếu mẫu giấy thực tế."},
+ {id:"can-mang",title:"Cán mờ và cán bóng",left:"Cán mờ",right:"Cán bóng",leftText:"Phản chiếu dịu, tạo cảm giác bề mặt trầm hơn.",rightText:"Phản chiếu rõ khi nghiêng dưới ánh sáng; cân nhắc vị trí chữ và mã QR.",note:"Vùng cần viết tay, ký hoặc đóng dấu cần được kiểm tra riêng; không mặc định cán màng sẽ viết được."},
+ {id:"ep-kim",title:"In thường và ép kim",left:"In màu vàng",right:"Ép kim vàng",leftText:"Màu vàng tạo bằng mực in, không có phản xạ kim loại như nhũ ép.",rightText:"Lớp nhũ phản chiếu theo góc nhìn; cần file và phương án gia công riêng.",note:"Ảnh chỉ minh họa hiệu ứng. Loại nhũ, giấy và chi tiết có thể thực hiện được xưởng xác nhận trước khi chốt."}
+] as const;
+export type PrintServiceOptions = {fileState?:string;size?:string; paper?:string; finish?:string; sides?:string; quantity?:string; detail?:string};
 export function printServiceQuote(service:PrintService, options:PrintServiceOptions = {}):Partial<QuoteDraft> {
   const selected = (value:string|undefined, allowed:string[]) => value && allowed.includes(value) ? value : MATERIAL_ADVICE;
   const size = selected(options.size, service.sizes);
   return {product:service.name, material:service.group === "packaging" ? "Giấy bao bì" : "Giấy in ấn", size:size===MATERIAL_ADVICE ? "" : size, sizeUnknown:size===MATERIAL_ADVICE,
     quantity:options.quantity?.trim() || "", sampleCode:"", sampleTitle:"", sampleImage:"",
-    note:["Giấy: " + selected(options.paper,service.papers), "Gia công: " + selected(options.finish,service.finishes), "Số mặt/nội dung: " + selected(options.sides,["1 mặt","2 mặt","Bìa và ruột theo file"]), options.detail?.trim(), "Nhờ xưởng kiểm tra quy cách, xác nhận vật liệu, giá và thời gian trước khi đặt in."].filter(Boolean).join("\n")};
+    note:["Giấy: " + selected(options.paper,service.papers), "Gia công: " + selected(options.finish,service.finishes), "Số mặt/nội dung: " + selected(options.sides,["1 mặt","2 mặt","Bìa và ruột theo file"]), "Tình trạng file: " + (PRINT_FILE_STATES.find(s=>s.id===options.fileState)?.label || "Chưa rõ, nhờ xưởng tư vấn"), options.detail?.trim(), "Nhờ xưởng kiểm tra quy cách, xác nhận vật liệu, giá và thời gian trước khi đặt in."].filter(Boolean).join("\n")};
 }

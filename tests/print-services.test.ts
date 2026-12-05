@@ -1,3 +1,4 @@
+import {printServiceNavigation} from "../app/lib/print-service-navigation";
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -30,4 +31,17 @@ test("tìm không dấu và các tên gọi cùng dịch vụ",()=>{
  for(const [query,slug] of [["danh thiep","card-visit"],["catalogue","catalog"],["phieu qua tang","voucher"],["phong bi","bao-thu"],["bia kep","folder"],["tui kraft","tui-giay"],["hop bao bi","hop-giay"],["tag san pham","the-treo"]]){
  const service=printServiceBySlug[slug]!;assert.ok(matchesCatalogText(service.name+" "+service.aliases,query));
  }
+});
+
+test("tình trạng file đi vào yêu cầu và không tự nhận trạng thái lạ",()=>{
+ const service=PRINT_SERVICES[0];
+ for(const [id,label] of [["ready","Đã có file"],["design","Chưa có thiết kế"],["reprint","In lại mẫu cũ"]]){
+  const draft=printServiceQuote(service,{fileState:id});assert.ok(draft.note?.includes("Tình trạng file: "+label));
+ }
+ assert.ok(printServiceQuote(service,{fileState:"<script>"}).note?.includes("Tình trạng file: Chưa rõ"));
+});
+
+test("thanh cố định dùng đúng tên dịch vụ, không nhận URL hay khóa lạ",()=>{
+ for(const service of PRINT_SERVICES)assert.deepEqual(printServiceNavigation(printServicePath(service)),{slug:service.slug,shortName:service.shortName});
+ for(const path of ["/san-pham","/dich-vu-in/constructor","/dich-vu-in/card-visit/khac","/dich-vu-in/toString"])assert.equal(printServiceNavigation(path),undefined);
 });
