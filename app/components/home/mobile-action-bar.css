@@ -8,3 +8,10 @@
  body:has(.vp-mobile-contact){padding-bottom:calc(72px + env(safe-area-inset-bottom))}
  .vp-mobile-contact a:focus-visible{outline:3px solid #b90020;outline-offset:2px}
 }
+
+@media(max-width:767px){
+ .vp-mobile-contact-service>div{grid-template-columns:80px minmax(0,1fr)}
+ .vp-mobile-contact-service button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:0;border-radius:12px;background:#b90020;color:#fff;padding:9px 12px;font-size:13px;font-weight:750;line-height:1.5;cursor:pointer}
+ .vp-mobile-contact-service button:focus-visible{outline:3px solid #b90020;outline-offset:2px}
+ .vp-mobile-contact-service a:last-child{background:transparent;color:#9f0920}
+}

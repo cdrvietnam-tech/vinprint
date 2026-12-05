@@ -1,0 +1,62 @@
+.vinprint-storefront .vp-print-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.vinprint-storefront .vp-print-grid>article{min-width:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.vinprint-storefront .vp-print-grid-photo{display:block;aspect-ratio:3/2;background:#fff8ef;overflow:hidden}
+.vinprint-storefront .vp-print-grid-photo img{display:block;width:100%;height:100%;object-fit:contain}
+.vinprint-storefront .vp-print-grid>article>div{padding:14px}
+.vinprint-storefront .vp-print-grid h3{font-size:17px;line-height:1.45;margin:0 0 8px;color:var(--red);font-weight:800}
+.vinprint-storefront .vp-print-grid p{font-size:12px;line-height:1.7;color:var(--muted);margin:0 0 10px}
+.vinprint-storefront .vp-print-grid-link{display:flex;align-items:center;min-height:44px;font-weight:700;color:var(--red);font-size:12px}
+.vinprint-storefront .vp-print-page .vp-print-hero-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none}
+.vinprint-storefront .vp-print-page .vp-print-hero-note{font-size:12px;margin:12px 0 0}
+.vinprint-storefront .vp-print-form{padding:26px;background:#fff;border:1px solid var(--line);border-radius:18px}
+.vinprint-storefront .vp-print-form-top{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;margin-bottom:18px}
+.vinprint-storefront .vp-print-form-top>span{border-radius:30px;padding:8px 12px;background:#fff2d5;color:#83510a;white-space:nowrap;font-size:12px;font-weight:700}
+.vinprint-storefront .vp-print-form-top h2{margin:0 0 8px}
+.vinprint-storefront .vp-print-form p{max-width:75ch;font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+.vinprint-storefront .vp-print-form-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}
+.vinprint-storefront .vp-print-form label{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:650;min-width:0}
+.vinprint-storefront .vp-print-form :is(input,select,textarea){box-sizing:border-box;width:100%;min-width:0;min-height:46px;border:1px solid var(--line);border-radius:9px;padding:10px 12px;background:#fffdfb;color:var(--ink);font:inherit;font-size:14px;font-weight:400}
+.vinprint-storefront .vp-print-form textarea{resize:vertical;line-height:1.7}
+.vinprint-storefront .vp-print-form :is(input,select,textarea):focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.vinprint-storefront .vp-print-form>button{min-height:48px;margin:18px 0 10px;padding:12px 24px;font-weight:700}
+.vinprint-storefront .vp-print-form .vp-print-form-note{font-size:11px}
+.vinprint-storefront .vp-print-faq{display:grid;gap:22px;margin:18px 0 0}
+.vinprint-storefront .vp-print-faq dt{font-size:15px;font-weight:750;line-height:1.6;color:var(--red);margin:0 0 8px}
+.vinprint-storefront .vp-print-faq dd{font-size:14px;line-height:1.8;margin:0;color:var(--muted)}
+.vinprint-storefront .vp-print-page :is(section[id]){scroll-margin-top:90px}
+.vinprint-storefront .vp-catalog-print{margin-top:28px}
+@media(max-width:1100px){.vinprint-storefront .vp-print-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.vinprint-storefront .vp-print-grid{gap:12px 10px}.vinprint-storefront .vp-print-grid>article>div{padding:11px}.vinprint-storefront .vp-print-grid h3{font-size:15px}.vinprint-storefront .vp-print-grid p{font-size:11px}.vinprint-storefront .vp-print-form{padding:18px 14px}.vinprint-storefront .vp-print-form-top{display:block}.vinprint-storefront .vp-print-form-top>span{display:inline-block;margin-top:12px}.vinprint-storefront .vp-print-form-fields{grid-template-columns:1fr;gap:14px}.vinprint-storefront .vp-print-form>button,.vinprint-storefront .vp-print-page .vp-print-hero-cta{width:100%}.vinprint-storefront .vp-print-form :is(input,select,textarea){font-size:16px}}
+
+.vinprint-storefront .vp-print-form small{font-size:11px;line-height:1.7;color:var(--muted);font-weight:400}
+.vinprint-storefront .vp-print-file-state{border:0;padding:0;margin:20px 0;min-width:0}
+.vinprint-storefront .vp-print-file-state legend{font-size:14px;font-weight:750;padding:0;margin-bottom:10px}
+.vinprint-storefront .vp-print-file-state>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.vinprint-storefront .vp-print-file-state label{flex-direction:row;align-items:center;min-height:50px;padding:12px;border:1px solid var(--line);border-radius:10px;cursor:pointer}
+.vinprint-storefront .vp-print-file-state input{width:18px;height:18px;min-height:18px;flex-shrink:0;padding:0;accent-color:var(--red)}
+.vinprint-storefront .vp-print-file-state label:has(:checked){background:#fff3e4;border-color:#c90025;color:var(--red)}
+.vinprint-storefront .vp-print-file-state>p{font-size:12px;margin-top:10px;min-height:44px}
+.vinprint-storefront .vp-print-options{margin-top:14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.vinprint-storefront .vp-print-options summary{padding:16px 0;font-size:14px;line-height:1.7;font-weight:750;cursor:pointer;color:var(--red);min-height:48px}
+.vinprint-storefront .vp-print-options summary>span{font-size:11px;color:var(--muted);font-weight:400;margin-left:12px}
+.vinprint-storefront .vp-print-options>div{padding-bottom:20px}
+.vinprint-storefront .vp-print-comparison{padding:22px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.vinprint-storefront .vp-print-comparison-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.vinprint-storefront .vp-print-comparison-tabs button{min-height:44px;padding:9px 15px;font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:30px;background:#fffaf5;color:var(--red)}
+.vinprint-storefront .vp-print-comparison-tabs button[aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}
+.vinprint-storefront .vp-print-comparison figure{margin:0 auto;max-width:1000px}
+.vinprint-storefront .vp-print-comparison figure img{display:block;width:100%;height:auto;max-height:480px;object-fit:contain;border-radius:12px;background:#fff9f0}
+.vinprint-storefront .vp-print-comparison figcaption{font-size:11px;line-height:1.7;color:var(--muted);margin:8px 0 16px}
+.vinprint-storefront .vp-print-comparison-captions{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:1000px;margin:auto}
+.vinprint-storefront .vp-print-comparison h3{font-size:17px;font-weight:800;color:var(--red);margin:0 0 8px}
+.vinprint-storefront .vp-print-comparison p{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+.vinprint-storefront .vp-print-comparison .vp-print-comparison-note{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:12px}
+.vinprint-storefront .vp-print-next ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0;margin:18px 0;gap:16px;list-style:none}
+.vinprint-storefront .vp-print-next li{display:flex;gap:12px;padding:16px 0;border-top:2px solid #edcfb3}
+.vinprint-storefront .vp-print-next li>span{display:grid;place-items:center;flex-shrink:0;width:28px;height:28px;border-radius:50%;background:#fff0dd;color:var(--red);font-size:13px;font-weight:800}
+.vinprint-storefront .vp-print-next h3{font-size:15px;color:var(--red);font-weight:800;margin:2px 0 8px}
+.vinprint-storefront .vp-print-next p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+.vinprint-storefront .vp-print-page>.vp-catalog-fine{font-size:11px;line-height:1.8;color:var(--muted)}
+@media(max-width:700px){.vinprint-storefront .vp-print-file-state>div{gap:6px}.vinprint-storefront .vp-print-file-state label{padding:10px 6px;font-size:12px;gap:5px;min-height:58px}.vinprint-storefront .vp-print-options summary>span{display:block;margin-left:16px}.vinprint-storefront .vp-print-comparison{padding:14px}.vinprint-storefront .vp-print-comparison-tabs{display:grid;grid-template-columns:1fr;gap:7px}.vinprint-storefront .vp-print-comparison-tabs button{font-size:12px}.vinprint-storefront .vp-print-comparison-captions{gap:14px}.vinprint-storefront .vp-print-comparison h3{font-size:15px}.vinprint-storefront .vp-print-comparison p{font-size:12px}.vinprint-storefront .vp-print-next ol{grid-template-columns:1fr;gap:0}.vinprint-storefront .vp-print-next li{padding:14px 0;border-top:1px solid var(--line)}}
+
+.vinprint-storefront .vp-print-form-top{margin-bottom:14px}.vinprint-storefront .vp-print-file-state{margin:14px 0}

@@ -1549,6 +1549,171 @@
       ]
     },
     {
+      "path": "/images/print-comparisons-tet/can-mang.webp",
+      "title": "Can Mang",
+      "category": "print-comparisons",
+      "categoryLabel": "So sánh giấy & gia công · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 80318,
+      "usages": [
+        {
+          "href": "/dich-vu-in/card-visit#so-sanh-hoan-thien",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-comparisons-tet/ep-kim.webp",
+      "title": "Ep Kim",
+      "category": "print-comparisons",
+      "categoryLabel": "So sánh giấy & gia công · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 95938,
+      "usages": [
+        {
+          "href": "/dich-vu-in/card-visit#so-sanh-hoan-thien",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-comparisons-tet/giay.webp",
+      "title": "Giay",
+      "category": "print-comparisons",
+      "categoryLabel": "So sánh giấy & gia công · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 105306,
+      "usages": [
+        {
+          "href": "/dich-vu-in/card-visit#so-sanh-hoan-thien",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-services-tet/bao-thu.webp",
+      "title": "Bao Thu",
+      "category": "print-services",
+      "categoryLabel": "Văn phòng & bao bì · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 63352,
+      "usages": [
+        {
+          "href": "/dich-vu-in/bao-thu",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-services-tet/card-visit.webp",
+      "title": "Card Visit",
+      "category": "print-services",
+      "categoryLabel": "Văn phòng & bao bì · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 60198,
+      "usages": [
+        {
+          "href": "/dich-vu-in/card-visit",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-services-tet/catalog.webp",
+      "title": "Catalog",
+      "category": "print-services",
+      "categoryLabel": "Văn phòng & bao bì · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 61622,
+      "usages": [
+        {
+          "href": "/dich-vu-in/catalog",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-services-tet/folder.webp",
+      "title": "Folder",
+      "category": "print-services",
+      "categoryLabel": "Văn phòng & bao bì · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 47204,
+      "usages": [
+        {
+          "href": "/dich-vu-in/folder",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-services-tet/hop-giay.webp",
+      "title": "Hop Giay",
+      "category": "print-services",
+      "categoryLabel": "Văn phòng & bao bì · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 58952,
+      "usages": [
+        {
+          "href": "/dich-vu-in/hop-giay",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-services-tet/the-treo.webp",
+      "title": "The Treo",
+      "category": "print-services",
+      "categoryLabel": "Văn phòng & bao bì · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 96090,
+      "usages": [
+        {
+          "href": "/dich-vu-in/the-treo",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-services-tet/tui-giay.webp",
+      "title": "Tui Giay",
+      "category": "print-services",
+      "categoryLabel": "Văn phòng & bao bì · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 76236,
+      "usages": [
+        {
+          "href": "/dich-vu-in/tui-giay",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/print-services-tet/voucher.webp",
+      "title": "Voucher",
+      "category": "print-services",
+      "categoryLabel": "Văn phòng & bao bì · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 68620,
+      "usages": [
+        {
+          "href": "/dich-vu-in/voucher",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/product-applications-tet/brochure-application.webp",
       "title": "Brochure Application",
       "category": "advertising",

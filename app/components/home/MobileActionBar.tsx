@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import {printServiceNavigation,PRINT_QUOTE_FORM_ID} from "../../lib/print-service-navigation";
 import { usePathname } from "next/navigation";
 import "./mobile-action-bar.css";
 import { Phone, Tag } from "lucide-react";
@@ -17,6 +18,11 @@ export default function MobileActionBar() {
   const isEnvelope=pathname?.startsWith("/in-bao-li-xi");
   const isLarge=pathname?.startsWith("/in-kho-lon");
   const phoneHref = `tel:${contact.phone}`;
+  const service=printServiceNavigation(pathname||"");
+  if(service)return <nav aria-label="Liên hệ nhanh" className="vp-mobile-contact vp-mobile-contact-service"><div>
+    <a href={phoneHref} aria-label={`Gọi ngay ${contact.phoneDisplay}`} onClick={()=>trackEvent("click_phone",{position:"mobile_bar"})}><Phone aria-hidden="true"/>Gọi ngay</a>
+    <button type="submit" form={PRINT_QUOTE_FORM_ID} data-service-mobile-quote={service.slug}><ZaloIcon aria-hidden="true"/>Báo giá {service.shortName.toLowerCase()}</button>
+  </div></nav>;
   return (
     <nav
       aria-label="Liên hệ nhanh"

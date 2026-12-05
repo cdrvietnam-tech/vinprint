@@ -20,6 +20,8 @@ async function walk(directory, pattern) {
 }
 
 function categoryFor(publicPath) {
+  if(publicPath.includes("/print-comparisons-tet/"))return {id:"print-comparisons",label:"So sánh giấy & gia công · Minh họa AI",route:"/dich-vu-in/card-visit#so-sanh-hoan-thien"};
+  if(publicPath.includes("/print-services-tet/"))return {id:"print-services",label:"Văn phòng & bao bì · Minh họa AI",route:"/dich-vu-in/"+path.basename(publicPath,".webp")};
   if(publicPath.includes("/lucky-envelopes-tet/"))return {id:"lucky-envelopes",label:"Bao lì xì Tết · Minh họa AI",route:"/in-bao-li-xi"};
   if(publicPath.includes("/tools-demo-tet/"))return {id:"tools-artwork",label:"Công cụ · Ảnh minh họa Tết",route:"/cong-cu-mien-phi"};
   if(publicPath.includes("/product-applications-tet/")&&/\/(brochure|poster|menu|warranty-card|flyer)-application\.webp$/.test(publicPath))return {id:"advertising",label:"Ấn phẩm quảng cáo · Minh họa AI",route:"/an-pham-quang-cao"};
