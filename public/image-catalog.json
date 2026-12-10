@@ -873,6 +873,66 @@
       ]
     },
     {
+      "path": "/images/desk-calendar-tet/doanh-nghiep.webp",
+      "title": "Doanh Nghiep",
+      "category": "desk-calendars",
+      "categoryLabel": "Lịch để bàn Tết · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 89568,
+      "usages": [
+        {
+          "href": "/in-lich-de-ban/doanh-nghiep",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/desk-calendar-tet/hero.webp",
+      "title": "Hero",
+      "category": "desk-calendars",
+      "categoryLabel": "Lịch để bàn Tết · Minh họa AI",
+      "width": 1800,
+      "height": 600,
+      "bytes": 106340,
+      "usages": [
+        {
+          "href": "/in-lich-de-ban",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/desk-calendar-tet/phong-canh.webp",
+      "title": "Phong Canh",
+      "category": "desk-calendars",
+      "categoryLabel": "Lịch để bàn Tết · Minh họa AI",
+      "width": 1200,
+      "height": 675,
+      "bytes": 77642,
+      "usages": [
+        {
+          "href": "/in-lich-de-ban/phong-canh",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/desk-calendar-tet/toi-gian.webp",
+      "title": "Toi Gian",
+      "category": "desk-calendars",
+      "categoryLabel": "Lịch để bàn Tết · Minh họa AI",
+      "width": 1200,
+      "height": 800,
+      "bytes": 69664,
+      "usages": [
+        {
+          "href": "/in-lich-de-ban/toi-gian",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/guides/approved-sizing-cutting.webp",
       "title": "Approved Sizing Cutting",
       "category": "other",

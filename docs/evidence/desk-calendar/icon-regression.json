@@ -1,0 +1,14 @@
+{
+  "green": {
+    "button": 44,
+    "icon": 18
+  },
+  "red": {
+    "button": 179.984375,
+    "icon": 157.984375
+  },
+  "restored": {
+    "button": 44,
+    "icon": 18
+  }
+}

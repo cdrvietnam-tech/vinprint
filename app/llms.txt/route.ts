@@ -35,6 +35,13 @@ ${productLinks}
 
 ${PRINT_SERVICES.map(service=>`- [${service.name}](https://vinprint.vn${printServicePath(service)}): ${service.description}`).join("\n")}
 
+## Lịch để bàn lò xo
+
+- [In lịch để bàn](https://vinprint.vn/in-lich-de-ban): mẫu, quy cách, file và báo giá theo yêu cầu.
+- [Lịch phong cảnh](https://vinprint.vn/in-lich-de-ban/phong-canh)
+- [Lịch doanh nghiệp](https://vinprint.vn/in-lich-de-ban/doanh-nghiep)
+- [Lịch tối giản](https://vinprint.vn/in-lich-de-ban/toi-gian)
+
 ## Nội dung tư vấn
 
 - https://vinprint.vn/nganh/tem-nhan-tet

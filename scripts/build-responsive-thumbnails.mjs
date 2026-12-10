@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
-const roots=["tet-2027/products","tet-2027/materials","sample-gallery-ai","large-format-tet","lucky-envelopes-tet","print-services-tet","print-comparisons-tet","blog"];
+const roots=["tet-2027/products","tet-2027/materials","sample-gallery-ai","large-format-tet","lucky-envelopes-tet","print-services-tet","print-comparisons-tet","desk-calendar-tet","blog"];
 const manifest={};let originalBytes=0,previewBytes=0,count=0;
 for(const root of roots){for(const file of (await fs.readdir(path.join("public/images",root))).sort()){
  if(!file.endsWith(".webp"))continue;
