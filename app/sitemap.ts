@@ -1,3 +1,4 @@
+import {CALENDAR_SAMPLES,CALENDAR_PATH,calendarSamplePath,calendarImage} from "./lib/desk-calendars";
 import {PRINT_SERVICES,printServicePath} from "./lib/print-services";
 import type { MetadataRoute } from "next";
 import { products } from "./lib/products";
@@ -38,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {url:`${baseUrl}/cong-cu-mien-phi`,lastModified:new Date("2026-11-27T00:00:00+07:00"),changeFrequency:"monthly",priority:0.7},
     ...["/in-kho-lon",...LARGE_FORMAT_SERVICES.map(s=>"/in-kho-lon/"+s.slug)].map(route=>({url:baseUrl+route,lastModified:new Date("2026-12-01T00:00:00+07:00"),changeFrequency:"monthly" as const,priority:.75})),
     ...PRINT_SERVICES.map(s=>({url:baseUrl+printServicePath(s),lastModified:new Date("2026-12-04T00:00:00+07:00"),changeFrequency:"monthly" as const,priority:.75,images:[baseUrl+"/images/print-services-tet/"+s.slug+".webp"]})),
+    ...[undefined,...CALENDAR_SAMPLES].map(sample=>({url:baseUrl+(sample?calendarSamplePath(sample):CALENDAR_PATH),lastModified:new Date("2026-12-10T00:00:00+07:00"),changeFrequency:"monthly" as const,priority:.75,images:[baseUrl+calendarImage(sample)]})),
     ...products.map((product) => ({
       url: `${baseUrl}/san-pham/${product.slug}`,
       lastModified: productOrderContext[product.slug] ? new Date(`${productOrderUpdatedAt}T00:00:00+07:00`) : lastModified,

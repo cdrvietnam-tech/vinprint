@@ -52,6 +52,7 @@ const groups = [
     tone: "from-blue-100 to-cyan-50 text-blue-800",
     items: [
       ["In catalog", "/dich-vu-in/catalog"],
+      ["In lịch để bàn", "/in-lich-de-ban"],
       ["In card visit", "/dich-vu-in/card-visit"],
       ["In voucher", "/dich-vu-in/voucher"],
       ["In bao thư", "/dich-vu-in/bao-thu"],

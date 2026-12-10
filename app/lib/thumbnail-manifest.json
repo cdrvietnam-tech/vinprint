@@ -1079,6 +1079,102 @@
       }
     ]
   },
+  "/images/desk-calendar-tet/doanh-nghiep.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 5834
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 15566
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 28870
+      }
+    ]
+  },
+  "/images/desk-calendar-tet/hero.webp": {
+    "width": 1800,
+    "height": 600,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 80,
+        "bytes": 3562
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 160,
+        "bytes": 10490
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 256,
+        "bytes": 21352
+      }
+    ]
+  },
+  "/images/desk-calendar-tet/phong-canh.webp": {
+    "width": 1200,
+    "height": 675,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 135,
+        "bytes": 5180
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 270,
+        "bytes": 14524
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 432,
+        "bytes": 27728
+      }
+    ]
+  },
+  "/images/desk-calendar-tet/toi-gian.webp": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "slot": 240,
+        "width": 240,
+        "height": 160,
+        "bytes": 5394
+      },
+      {
+        "slot": 480,
+        "width": 480,
+        "height": 320,
+        "bytes": 14232
+      },
+      {
+        "slot": 768,
+        "width": 768,
+        "height": 512,
+        "bytes": 26164
+      }
+    ]
+  },
   "/images/blog/cach-chon-kich-thuoc-tem.webp": {
     "width": 768,
     "height": 768,
