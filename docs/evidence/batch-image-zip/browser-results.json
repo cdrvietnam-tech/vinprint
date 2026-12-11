@@ -1,0 +1,68 @@
+{
+  "browser": "159.0.8154.58",
+  "rows": [
+    {
+      "width": 1440,
+      "mime": "image/jpeg",
+      "fault": "both",
+      "results": 7,
+      "zipButtons2": true,
+      "crcAndAllImageHashes": true,
+      "uniqueNames": true,
+      "singleDownload": true,
+      "noFileUploadOrServerCall": true,
+      "theme": "tet",
+      "inputBytes": [
+        4016623,
+        1572930,
+        4031530,
+        4029302,
+        4031616,
+        4030556,
+        4032559
+      ]
+    },
+    {
+      "width": 390,
+      "mime": "image/webp",
+      "fault": "retry",
+      "results": 7,
+      "zipButtons2": true,
+      "crcAndAllImageHashes": true,
+      "uniqueNames": true,
+      "singleDownload": true,
+      "noFileUploadOrServerCall": true,
+      "theme": "tet",
+      "inputBytes": [
+        4016623,
+        1572930,
+        4031530,
+        4029302,
+        4031616,
+        4030556,
+        4032559
+      ]
+    },
+    {
+      "width": 1440,
+      "mime": "image/png",
+      "fault": "cancel",
+      "results": 7,
+      "zipButtons2": true,
+      "crcAndAllImageHashes": true,
+      "uniqueNames": true,
+      "singleDownload": true,
+      "noFileUploadOrServerCall": true,
+      "theme": "tet",
+      "inputBytes": [
+        4016623,
+        1572930,
+        4031530,
+        4029302,
+        4031616,
+        4030556,
+        4032559
+      ]
+    }
+  ]
+}
