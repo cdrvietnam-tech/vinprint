@@ -1,4 +1,5 @@
 # Bài học VinPrint
+- 2026-12-11 ZIP thật, byteảnh và têntrùng → 2026-12-11-batch-image-zip.md
 - 2026-12-10 Khóa icon hành động trang lịch trên mobile → 2026-11-28-storefront-svg-scope.md
 - 2026-12-05 Báo giá cùng form và đo độ gọn mobile → 2026-12-05-mobile-print-quote.md
 - 2026-12-04 Nhãn exact cho form dịch vụ mới → 2026-12-02-tools-control-labels.md

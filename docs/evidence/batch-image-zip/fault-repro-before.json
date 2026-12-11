@@ -1,0 +1,10 @@
+[
+  {
+    "fault": "lazy-chunk",
+    "error": "Chưa tải được ZIP. Anh thử tải từng file nhé."
+  },
+  {
+    "fault": "file-reader",
+    "error": "Chưa tải được ZIP. Anh thử tải từng file nhé."
+  }
+]
