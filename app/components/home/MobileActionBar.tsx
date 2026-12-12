@@ -8,6 +8,7 @@ import { Phone, Tag } from "lucide-react";
 import { ZaloIcon } from "../icons";
 import { trackEvent } from "../../lib/analytics";
 import { useSiteContent } from "../SiteContentProvider";
+import {SHOP_ORDER_FORM_ID} from "../../lib/shopee-catalog";
 
 export default function MobileActionBar() {
   const { contact } = useSiteContent();
@@ -19,6 +20,7 @@ export default function MobileActionBar() {
   const isLarge=pathname?.startsWith("/in-kho-lon");
   const phoneHref = `tel:${contact.phone}`;
   const service=printServiceNavigation(pathname||"");
+  if(/^\/mau-co-san\/\d+$/.test(pathname||""))return <nav aria-label="Liên hệ nhanh" className="vp-mobile-contact vp-mobile-contact-service"><div><a href={phoneHref} aria-label={`Gọi ngay ${contact.phoneDisplay}`} onClick={()=>trackEvent("click_phone",{position:"mobile_bar"})}><Phone aria-hidden="true"/>Gọi ngay</a><button type="submit" form={SHOP_ORDER_FORM_ID} data-shop-mobile-order><ZaloIcon aria-hidden="true"/>Đặt mẫu đã chọn</button></div></nav>;
   if(service)return <nav aria-label="Liên hệ nhanh" className="vp-mobile-contact vp-mobile-contact-service"><div>
     <a href={phoneHref} aria-label={`Gọi ngay ${contact.phoneDisplay}`} onClick={()=>trackEvent("click_phone",{position:"mobile_bar"})}><Phone aria-hidden="true"/>Gọi ngay</a>
     <button type="submit" form={PRINT_QUOTE_FORM_ID} data-service-mobile-quote={service.slug}><ZaloIcon aria-hidden="true"/>Báo giá {service.shortName.toLowerCase()}</button>

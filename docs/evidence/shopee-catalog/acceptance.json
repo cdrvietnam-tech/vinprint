@@ -1,0 +1,38 @@
+{
+  "products": 241,
+  "variantParity": 841,
+  "allProductRoutes200": 241,
+  "sitemapProductUrls": 241,
+  "adminOriginalImages": 1479,
+  "unknown404": true,
+  "results": [
+    {
+      "width": 390,
+      "search": true,
+      "filters": true,
+      "more": true,
+      "sorting": true,
+      "images": true,
+      "quoteVariantPriceQuantity": true,
+      "staleContextPrevented": true,
+      "overflow": false,
+      "theme": "tet",
+      "errors": [],
+      "posts": []
+    },
+    {
+      "width": 1440,
+      "search": true,
+      "filters": true,
+      "more": true,
+      "sorting": true,
+      "images": true,
+      "quoteVariantPriceQuantity": true,
+      "staleContextPrevented": true,
+      "overflow": false,
+      "theme": "tet",
+      "errors": [],
+      "posts": []
+    }
+  ]
+}

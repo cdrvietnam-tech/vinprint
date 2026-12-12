@@ -1,0 +1,25 @@
+{
+  "build": "pass",
+  "typescript": "pass",
+  "lint": {
+    "errors": 0,
+    "warnings": 3,
+    "reason": "native image elements use preoptimized local WebP variants"
+  },
+  "unit": {
+    "tests": 140,
+    "pass": 140,
+    "fail": 0
+  },
+  "html_facebook": {
+    "tests": 55,
+    "pass": 55,
+    "fail": 0
+  },
+  "operator": 6,
+  "approval_boundary": 4,
+  "importer_python": 4,
+  "content_articles": 31,
+  "browser_acceptance": "acceptance.json",
+  "published": false
+}

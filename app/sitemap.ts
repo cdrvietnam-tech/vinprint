@@ -2,6 +2,8 @@ import {CALENDAR_SAMPLES,CALENDAR_PATH,calendarSamplePath,calendarImage} from ".
 import {PRINT_SERVICES,printServicePath} from "./lib/print-services";
 import type { MetadataRoute } from "next";
 import { products } from "./lib/products";
+import {shopProducts} from "./lib/shopee-catalog-data";
+import {shopPath} from "./lib/shopee-catalog";
 import {LARGE_FORMAT_SERVICES} from "./lib/large-format";
 import { companyPages, guidePages, industryPages } from "./lib/content-pages";
 import { blogCategories, blogPosts } from "./lib/blog-posts";
@@ -22,6 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   return [
+    {url:baseUrl+"/mau-co-san",lastModified:new Date("2026-12-12T17:49:36+07:00"),changeFrequency:"weekly",priority:0.8},
+    ...shopProducts.map(product=>({url:baseUrl+shopPath(product.id),lastModified:new Date("2026-12-12T17:49:36+07:00"),changeFrequency:"monthly" as const,priority:0.7,images:[baseUrl+product.images[0].src]})),
     {
       url: baseUrl,
       lastModified,
