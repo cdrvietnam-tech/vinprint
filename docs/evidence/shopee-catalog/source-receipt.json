@@ -1,0 +1,28 @@
+{
+  "products": 241,
+  "variants": 841,
+  "unique_image_sources": 1479,
+  "local_webp_assets": 2958,
+  "theme": "tet",
+  "source_snapshots": "12/12/2026; stock not live",
+  "sources": [
+    {
+      "name": "Xuat_file_san_pham_ngay_2026-12-12_16-36-23.csv",
+      "sha256": "84a5560885d3b23bf50e203e1b4f6f0d131eedcc2767eb17fe8d6e3d08c51b27"
+    },
+    {
+      "name": "mass_update_media_info_234032873_20261212174418.xlsx",
+      "sha256": "5b67b4e4ed5652e1f0871c1989504b447713896eef27c663bdadb2f2463686c9"
+    },
+    {
+      "name": "mass_update_basic_info_234032873_20261212174649.xlsx",
+      "sha256": "757864c3bedc32f66092be3c6fc656c30630f2d376773d7307ca0faf12360553"
+    },
+    {
+      "name": "mass_update_sales_info_234032873_20261212174936.xlsx",
+      "sha256": "5394b6cba27e4a28242a8a52aae61c4fa7770955b17fdd7da5b713c03394cebd"
+    }
+  ],
+  "owner_local_approved": true,
+  "published": false
+}

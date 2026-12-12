@@ -7,6 +7,9 @@ const publicImages = path.join(root, "public", "images");
 const sourceRoot = path.join(root, "app");
 const imagePattern = /\.(?:png|jpe?g|webp|avif)$/i;
 const sourcePattern = /\.(?:ts|tsx|js|jsx|mjs)$/i;
+const shopCatalog=JSON.parse(await readFile(path.join(root,"app/lib/shopee-catalog.json"),"utf8"));
+const shopImages=new Map();
+for(const product of shopCatalog){for(const [index,image] of product.images.entries()){if(!shopImages.has(image.src))shopImages.set(image.src,{title:product.name+" · Ảnh "+(index+1),route:"/mau-co-san/"+product.id});}for(const option of product.options){if(option.image&&!shopImages.has(option.image.src))shopImages.set(option.image.src,{title:product.name+" · "+option.name,route:"/mau-co-san/"+product.id});}}
 
 async function walk(directory, pattern) {
   const entries = await readdir(directory, { withFileTypes: true });
@@ -20,6 +23,7 @@ async function walk(directory, pattern) {
 }
 
 function categoryFor(publicPath) {
+  if(publicPath.includes("/shopee-catalog/"))return {id:"shop-catalog",label:"Sản phẩm cửa hàng VinPrint",route:shopImages.get(publicPath)?.route||"/mau-co-san"};
   if(publicPath.includes("/desk-calendar-tet/"))return {id:"desk-calendars",label:"Lịch để bàn Tết · Minh họa AI",route:"/in-lich-de-ban"+(path.basename(publicPath,".webp")==="hero"?"":"/"+path.basename(publicPath,".webp"))};
   if(publicPath.includes("/print-comparisons-tet/"))return {id:"print-comparisons",label:"So sánh giấy & gia công · Minh họa AI",route:"/dich-vu-in/card-visit#so-sanh-hoan-thien"};
   if(publicPath.includes("/print-services-tet/"))return {id:"print-services",label:"Văn phòng & bao bì · Minh họa AI",route:"/dich-vu-in/"+path.basename(publicPath,".webp")};
@@ -54,6 +58,7 @@ function routeForSource(relativeSource, fallbackRoute) {
 }
 
 function titleFor(publicPath) {
+  if(shopImages.has(publicPath))return shopImages.get(publicPath).title;
   if (/\/tet-2027\/artwork\.(png|webp)$/.test(publicPath)) return "Nền giao diện Tết đã duyệt — giữ kích thước 1781 × 883";
   if (/\/tet-2027\/reference-products\.(png|webp)$/.test(publicPath)) return "Bố cục minh họa sản phẩm Tết";
   const filename = path.basename(publicPath, path.extname(publicPath));
@@ -76,6 +81,7 @@ for (const file of imageFiles.sort((a, b) => a.localeCompare(b))) {
   const publicPath = `/${relative}`;
   // Derived previews are not independent editable price posters.
   if (publicPath.startsWith("/images/pricing/thumbs/")) continue;
+  if(/^\/images\/shopee-catalog\/[a-f0-9]{20}-400\.webp$/.test(publicPath))continue;
   const category = categoryFor(publicPath);
   const buffer = await readFile(file);
   const dimensions = imageSize(buffer);

@@ -11,6 +11,8 @@ export function thumbnailVariants(src:string){
 }
 /** Only known build derivatives may resolve to their original admin slot. */
 export function thumbnailOriginalPath(pathname:string){
+ const shop=/^\/images\/shopee-catalog\/([a-f0-9]{20})-400\.webp$/.exec(pathname);
+ if(shop)return "/images/shopee-catalog/"+shop[1]+".webp";
  const m=/^\/images\/previews\/(240|480|768)(\/[^?]+\.webp)$/.exec(pathname);if(!m||pathname.includes(".."))return null;
  const original="/images"+m[2],entry=sources[original];
  return entry?.variants.some(v=>v.slot===Number(m[1]))?original:null;
