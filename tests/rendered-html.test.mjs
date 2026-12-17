@@ -318,14 +318,14 @@ test("image library is available locally and protected in production", async () 
   assert.equal(productionResponse.status, 401);
 });
 
-test("homepage renders local review avatars and the Zalo QR image", async () => {
+test("homepage links to review sources without illustrated customer identities", async () => {
   const response = await render();
   const html = await response.text();
 
   assert.equal(response.status, 200);
-  assert.match(html, /review-hong\.webp/);
-  assert.match(html, /review-tuan\.webp/);
-  assert.match(html, /review-yen\.webp/);
+  assert.doesNotMatch(html, /review-(?:hong|tuan|yen)\.webp|hero-customer-4\.webp/);
+  assert.match(html, /Đánh giá trên Shopee/);
+  assert.match(html, /Xem trên Google/);
   assert.match(html, /zalo-qr\.png/);
   assert.match(html, /alt="Mã QR Zalo VinPrint"/);
 });
@@ -376,7 +376,7 @@ test("homepage publishes four detailed pricing posters with a wholesale path", a
   // Một khối chọn chất liệu: 4 thẻ có ảnh và 6 nút gọn cho các loại còn lại.
   assert.equal((html.match(/data-catalog-product=/g) || []).length, 6);
   assert.doesNotMatch(html, /id="danh-muc-san-pham"/);
-  assert.match(html, /So sánh cả 10 loại/);
+  assert.match(html, /So sánh 10 chất liệu/);
 });
 
 test("mobile-first homepage: one combined sample/material picker before pricing", async () => {
@@ -393,18 +393,16 @@ test("mobile-first homepage: one combined sample/material picker before pricing"
   assert.match(html, /<h1[^>]*><span class="eyebrow">[^<]+<\/span><span class="vp-hero-headline">/);
 });
 
-test("final quote CTA renders customer avatars instead of numeric placeholders", async () => {
+test("final quote CTA asks for print specifications without illustrated social proof", async () => {
   const response = await render();
   const html = await response.text();
   const ctaStart = html.indexOf("Bạn đã có file thiết kế?");
   const finalCta = html.slice(ctaStart, ctaStart + 8000);
 
   assert.notEqual(ctaStart, -1);
-  assert.match(finalCta, /review-hong\.webp/);
-  assert.match(finalCta, /review-tuan\.webp/);
-  assert.match(finalCta, /review-yen\.webp/);
-  assert.match(finalCta, /hero-customer-4\.webp/);
-  assert.doesNotMatch(finalCta, />[2-5]<\/span>/);
+  assert.doesNotMatch(finalCta, /review-(?:hong|tuan|yen)\.webp|hero-customer-4\.webp|Avatar minh họa/);
+  assert.match(finalCta, /Chuẩn bị kích thước, số lượng, chất liệu/);
+  assert.match(finalCta, /Chuẩn bị yêu cầu báo giá/);
 });
 
 test("homepage keeps the workshop map collapsed and the footer customer-facing", async () => {
@@ -802,7 +800,7 @@ test("box and bag page has four visual samples, canonical and matching article/F
 
 test("all product tabs expose application photos and advertising is a crawlable visual category",async()=>{
  const prices={"tem-uv-dtf":25000,"tem-giay":10000,"tem-nhua-chong-nuoc":15000,"tem-phu-san-pham":180};const products=["tem-uv-dtf","tem-giay","tem-nhua-chong-nuoc","tem-nhua-trong","tem-bac","tem-vang","tem-7-mau","tem-bao-hanh","tem-phu-san-pham","sticker-trang-tri"].map(slug=>({slug,price:prices[slug]}));
- for(const p of products){const res=await render("/san-pham/"+p.slug,"https://vinprint.vn");assert.equal(res.status,200);const html=await res.text();assert.equal((html.match(/<h1\b/g)||[]).length,1);assert.ok(html.includes('id="mau-ung-dung"'));assert.ok(html.includes('data-visual-sample="'+'UD-'+String(products.indexOf(p)+1).padStart(2,'0')+'"'));assert.ok(html.includes('data-product-hero-quote="'+p.slug+'"'));const schema=structuredData(html).find(s=>s.url==="https://vinprint.vn/san-pham/"+p.slug&&["Product","Service"].includes(s["@type"]));assert.ok(schema);assert.equal(schema.image.length,2);if(p.price)assert.equal(schema.offers.price,p.price);else assert.equal(schema.offers,undefined);assert.ok(html.includes("Giá tham khảo, xác nhận theo quy cách."));}
+ for(const p of products){const res=await render("/san-pham/"+p.slug,"https://vinprint.vn");assert.equal(res.status,200);const html=await res.text();assert.equal((html.match(/<h1\b/g)||[]).length,1);assert.ok(html.includes('id="mau-ung-dung"'));assert.ok(html.includes('data-visual-sample="'+'UD-'+String(products.indexOf(p)+1).padStart(2,'0')+'"'));assert.ok(html.includes('data-product-hero-quote="'+p.slug+'"'));assert.ok(html.includes('data-product-gallery'));assert.ok(html.includes('aria-label="Góc xem sản phẩm"'));assert.ok(html.includes('>Tổng thể</button>')||html.includes('>Tổng thể</span>'));assert.ok(html.includes('>Chi tiết</button>')||html.includes('>Chi tiết</span>'));assert.ok(html.includes('>Ứng dụng</button>')||html.includes('>Ứng dụng</span>'));assert.ok(html.includes('aria-label="Thông tin đặt in"'));assert.ok(html.includes('Ghi ngang × cao hoặc đường kính.'));const schema=structuredData(html).find(s=>s.url==="https://vinprint.vn/san-pham/"+p.slug&&["Product","Service"].includes(s["@type"]));assert.ok(schema);assert.equal(schema.image.length,2);if(p.price)assert.equal(schema.offers.price,p.price);else assert.equal(schema.offers,undefined);assert.ok(html.includes("Giá tham khảo, xác nhận theo quy cách."));}
  const res=await render("/an-pham-quang-cao","https://vinprint.vn"),html=await res.text();assert.equal(res.status,200);assert.equal((html.match(/data-visual-sample=/g)||[]).length,6);assert.equal((html.match(/data-visual-quote=/g)||[]).length,6);assert.match(html,/<link[^>]+rel="canonical"[^>]+href="https:\/\/vinprint.vn\/an-pham-quang-cao"/);assert.ok(html.includes("phiếu bảo hành dạng thẻ khác tem dán"));assert.doesNotMatch(html,/"@type":"Offer"/);
 });
 
@@ -831,4 +829,24 @@ test("trang bao lì xì có nội dung, canonical, ảnh mẫu và FAQ khớp ph
  for(const name of ["In bao lì xì Tết","Đỏ ép kim sang trọng","Hoa mai đón lộc","Tối giản theo thương hiệu","Giá xác nhận theo số lượng, giấy và gia công.","FAQPage"])assert.ok(html.includes(name),name);
  for(const asset of ["hero","red","mai","brand","foil"])assert.ok(html.includes("/images/lucky-envelopes-tet/"+asset+".webp"));
  assert.match(html,/Chưa có thiết kế, có thể gửi yêu cầu không/);
+});
+
+test("approved UV article keeps FAQ and preparation content crawlable inside native controls", async () => {
+  const html = await (await render("/san-pham/tem-uv-dtf")).text();
+  const body = html.split("data-approved-uv-article")[1]?.split("</article>")[0];
+  assert.ok(body);
+  assert.equal((body.match(/<h1\b/g)||[]).length, 0);
+  assert.match(body, /id="order-checklist-title"/);
+  assert.match(body, /class="uv-article-photo"/);
+  assert.match(body, /Ảnh minh họa AI/);
+  const faq = structuredData(html).find(item => item["@type"] === "FAQPage");
+  assert.equal(faq.mainEntity.length, 3);
+  const escapeHtml = text => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#x27;");
+  for (const entry of faq.mainEntity) {
+    assert.ok(body.includes(escapeHtml(entry.name)));
+    assert.ok(body.includes(escapeHtml(entry.acceptedAnswer.text)));
+  }
+  assert.match(body, /<details[^>]*open/);
+  assert.match(body, /href="\/huong-dan\/ky-thuat-in-tem"/);
+  assert.match(body, /href="\/blog\/chuan-bi-file-in-tem-khong-bi-mo"/);
 });

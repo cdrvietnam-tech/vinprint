@@ -13,6 +13,7 @@ import GoogleAnalytics from "./components/GoogleAnalytics";
 import MetaPixel from "./components/MetaPixel";
 import MobileActionBar from "./components/home/MobileActionBar";
 import SiteContentProvider from "./components/SiteContentProvider";
+import "./components/storefront/storefront-refinement.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://vinprint.vn"),
@@ -93,7 +94,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="vi" data-scroll-behavior="smooth">
-      <body>
+      <body className="vp-refined-layout">
         <a className="skip-link" href="#main-content">Bỏ qua điều hướng</a>
         <SmoothScroll />
         <GoogleAnalytics />

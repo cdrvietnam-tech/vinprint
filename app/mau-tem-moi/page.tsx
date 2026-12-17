@@ -34,7 +34,7 @@ export default async function LatestLabelsPage({searchParams}:{searchParams:Prom
             Chọn mẫu tem, bao lì xì hoặc ấn phẩm trưng bày. Xem ảnh lớn, lưu mẫu và nhận báo giá theo nhu cầu.
           </p>
 
-          <p className="my-6"><Link className="inline-flex min-h-11 items-center rounded-full border border-red-200 bg-red-50 px-5 py-3 font-bold text-red-700" href="/mau-co-san">Xem 241 sản phẩm từ cửa hàng VinPrint →</Link></p>
+          <p className="vp-library-shop-entry"><Link className="vp-library-shop-link" href="/mau-co-san">Xem 241 mẫu sticker & sản phẩm cửa hàng</Link></p>
           <SampleLibraryHub initialGroup={nhom} initialKind={loai}/>
           {facebookPosts.length ? (
             <details className="vp-facebook-samples"><summary>Xem thêm từ fanpage VinPrint ({facebookPosts.length} bài)</summary><div className="vp-facebook-sample-grid">
