@@ -560,8 +560,9 @@ test("product pages render the buying guide, FAQ schema and related articles", a
   const html = await response.text();
 
   assert.equal(response.status, 200);
-  assert.match(html, /khi nào nên chọn\?/);
-  assert.match(html, /Câu hỏi thường gặp về tem nhựa chống nước/);
+  assert.match(html, /khi nào nên chọn\?|Có phù hợp với sản phẩm của bạn\?/);
+  assert.match(html, /id="product-faq-heading"/);
+  assert.match(html, /Tem nhựa chống nước khác tem giấy thế nào\?/);
   assert.match(html, /"@type":"FAQPage"/);
   assert.match(html, /href="\/blog\/tem-ly-ca-phe-chong-nuoc"/);
 });
@@ -849,4 +850,23 @@ test("approved UV article keeps FAQ and preparation content crawlable inside nat
   assert.match(body, /<details[^>]*open/);
   assert.match(body, /href="\/huong-dan\/ky-thuat-in-tem"/);
   assert.match(body, /href="\/blog\/chuan-bi-file-in-tem-khong-bi-mo"/);
+});
+
+
+test("nine family pages publish their own image, quote path and FAQ content without UV fallback", async () => {
+  const slugs=["tem-giay","tem-nhua-chong-nuoc","tem-nhua-trong","tem-bac","tem-vang","tem-7-mau","tem-bao-hanh","tem-phu-san-pham","sticker-trang-tri"];
+  const escapeHtml=text=>text.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#x27;");
+  for(const slug of slugs){
+    const response=await render("/san-pham/"+slug);assert.equal(response.status,200);
+    const html=await response.text();assert.ok(html.includes('data-product-family-showcase="'+slug+'"'));
+    const body=html.split('data-product-family-article="'+slug+'"')[1]?.split('</article>')[0];assert.ok(body);
+    assert.equal((html.match(/<h1\b/g)||[]).length,1);
+    assert.ok(html.includes('/images/product-family-tet/'+slug+'.webp'));
+    assert.ok(!html.includes('data-approved-uv-demo'));
+    const faq=structuredData(html).find(item=>item["@type"]==="FAQPage");assert.equal(faq.mainEntity.length,3);
+    for(const entry of faq.mainEntity){assert.ok(body.includes(escapeHtml(entry.name)));assert.ok(body.includes(escapeHtml(entry.acceptedAnswer.text)));}
+    assert.ok(html.includes('data-product-hero-quote="'+slug+'"'));
+    assert.ok(body.includes('id="order-checklist-title"'));
+  }
+  const uv=await(await render("/san-pham/tem-uv-dtf")).text();assert.ok(uv.includes('data-approved-uv-demo'));assert.ok(!uv.includes('data-product-family-showcase'));
 });

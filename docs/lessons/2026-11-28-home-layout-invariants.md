@@ -40,3 +40,8 @@
 - Nguyên nhân nghiệm thu chưa đạt: thẻ aside trong nội dung bị CSS sidebar toàn trang dịch ra ngoài màn hình; breakpoint theo viewport chưa tính chiều rộng còn lại khi sidebar vẫn hiện ở768px.
 - Sửa: khối tư vấn dùng role=complementary với class riêng, CSS chỉ dưới .uv-article; intro/FAQ chuyển1cột ở≤1000px.
 - Chặn: verify-lower.cjs kiểm boundingbox khối Zalo nằm trong viewport, ảnh có kích thước thật và không tràn ngang tại360/390/768/1440; lock-upper.cjs so geometry/text/ảnh header/sidebar/showcase/theme trước-sau. Native FAQ vẫn đủ nội dung khớp schema, kiểm bằng rendered-html.test.mjs.
+
+## 19/12 — cửa sổ ảnh từ demo phải nghiệm thu bằng hình (#62)
+- Kiểm crop nằm trong kích thước nguồn chưa đủ: ảnh bài viết tem vàng có biểu tượng UI trong chính artboard demo.
+- Thu ngắn khung crop để bỏ biểu tượng, giữ nguyên ảnh nguồn và tỷ lệ; xem lại ảnh trình duyệt sau build và kiểm bốn kích thước màn hình.
+- Khi nhân bố cục qua nhiều sản phẩm, so contact sheet của ảnh đầu trang, ứng dụng và bài viết từng sản phẩm; kiểm giá và ngữ cảnh báo giá riêng, không chỉ HTTP200 hoặc ảnh decode.
