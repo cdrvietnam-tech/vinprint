@@ -1999,6 +1999,141 @@
       ]
     },
     {
+      "path": "/images/product-family-tet/sticker-trang-tri.webp",
+      "title": "Ảnh demo sticker-trang-tri — giữ nguyên kích thước khung đã duyệt",
+      "category": "product-family",
+      "categoryLabel": "Các loại tem · Minh họa Tết",
+      "width": 819,
+      "height": 1920,
+      "bytes": 1436436,
+      "usages": [
+        {
+          "href": "/san-pham/sticker-trang-tri",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-family-tet/tem-7-mau.webp",
+      "title": "Ảnh demo tem-7-mau — giữ nguyên kích thước khung đã duyệt",
+      "category": "product-family",
+      "categoryLabel": "Các loại tem · Minh họa Tết",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1449448,
+      "usages": [
+        {
+          "href": "/san-pham/tem-7-mau",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-family-tet/tem-bac.webp",
+      "title": "Ảnh demo tem-bac — giữ nguyên kích thước khung đã duyệt",
+      "category": "product-family",
+      "categoryLabel": "Các loại tem · Minh họa Tết",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1440376,
+      "usages": [
+        {
+          "href": "/san-pham/tem-bac",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-family-tet/tem-bao-hanh.webp",
+      "title": "Ảnh demo tem-bao-hanh — giữ nguyên kích thước khung đã duyệt",
+      "category": "product-family",
+      "categoryLabel": "Các loại tem · Minh họa Tết",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1437066,
+      "usages": [
+        {
+          "href": "/san-pham/tem-bao-hanh",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-family-tet/tem-giay.webp",
+      "title": "Ảnh demo tem-giay — giữ nguyên kích thước khung đã duyệt",
+      "category": "product-family",
+      "categoryLabel": "Các loại tem · Minh họa Tết",
+      "width": 819,
+      "height": 1920,
+      "bytes": 1364816,
+      "usages": [
+        {
+          "href": "/san-pham/tem-giay",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-family-tet/tem-nhua-chong-nuoc.webp",
+      "title": "Ảnh demo tem-nhua-chong-nuoc — giữ nguyên kích thước khung đã duyệt",
+      "category": "product-family",
+      "categoryLabel": "Các loại tem · Minh họa Tết",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1478658,
+      "usages": [
+        {
+          "href": "/san-pham/tem-nhua-chong-nuoc",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-family-tet/tem-nhua-trong.webp",
+      "title": "Ảnh demo tem-nhua-trong — giữ nguyên kích thước khung đã duyệt",
+      "category": "product-family",
+      "categoryLabel": "Các loại tem · Minh họa Tết",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1419492,
+      "usages": [
+        {
+          "href": "/san-pham/tem-nhua-trong",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-family-tet/tem-phu-san-pham.webp",
+      "title": "Ảnh demo tem-phu-san-pham — giữ nguyên kích thước khung đã duyệt",
+      "category": "product-family",
+      "categoryLabel": "Các loại tem · Minh họa Tết",
+      "width": 819,
+      "height": 1920,
+      "bytes": 1388124,
+      "usages": [
+        {
+          "href": "/san-pham/tem-phu-san-pham",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/product-family-tet/tem-vang.webp",
+      "title": "Ảnh demo tem-vang — giữ nguyên kích thước khung đã duyệt",
+      "category": "product-family",
+      "categoryLabel": "Các loại tem · Minh họa Tết",
+      "width": 819,
+      "height": 1920,
+      "bytes": 1475592,
+      "usages": [
+        {
+          "href": "/san-pham/tem-vang",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/products/sticker-trang-tri.webp",
       "title": "Sticker Trang Tri",
       "category": "archive",
