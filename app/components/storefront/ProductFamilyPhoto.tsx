@@ -1,10 +1,14 @@
 "use client";
+/* eslint-disable @next/next/no-img-element -- Serve prepared local photo bytes directly; the adapter emits misleading srcset widths for unoptimized images. */
 import Image from "next/image";
 import type {CSSProperties} from "react";
 import {familyHeroFrame,type FamilyRect,type ProductFamilyVisual} from "../../lib/product-family-visuals";
 export type FamilyPhotoView="overview"|"detail"|"application"|"surface"|"article"|"flowers";
 export default function ProductFamilyPhoto({visual,view,alt,className=""}:{visual:ProductFamilyVisual;view:FamilyPhotoView;alt:string;className?:string}){
  const rect:FamilyRect=view==="overview"?familyHeroFrame(visual):visual.rects[view];
+ const direct=view==="detail"||view==="application"||view==="surface";
+ const slug=visual.asset.split("/").at(-1)!.replace(/\.webp$/,"");
+ if(direct){const width=view==="detail"?1254:rect[2],height=view==="detail"?1254:rect[3];return <span className={"family-board-photo family-direct-photo uv-crop "+className} style={{aspectRatio:width+" / "+height}}><img src={"/images/product-family-photos/"+slug+"-"+view+".webp"} width={width} height={height} alt={alt} loading="lazy" decoding="async"/></span>;}
  const[x,y,w,h]=rect;
  const style:CSSProperties={aspectRatio:w+" / "+h,"--family-photo-width":visual.sourceWidth/w*100+"%","--family-photo-left":-x/w*100+"%","--family-photo-top":-y/w*100+"%"} as CSSProperties;
  if(view==="overview"){

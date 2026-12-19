@@ -1,4 +1,5 @@
 .vp-mobile-contact{display:none}
+
 @media(max-width:767px){
  .vp-mobile-contact{position:fixed;bottom:0;left:0;right:0;z-index:50;display:block;background:#fffaf6;border-top:1px solid #edc6bd;box-shadow:0 -4px 16px #4d142310;padding-bottom:env(safe-area-inset-bottom)}
  .vp-mobile-contact>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:8px 12px}
@@ -14,4 +15,11 @@
  .vp-mobile-contact-service button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:0;border-radius:12px;background:#b90020;color:#fff;padding:9px 12px;font-size:13px;font-weight:750;line-height:1.5;cursor:pointer}
  .vp-mobile-contact-service button:focus-visible{outline:3px solid #b90020;outline-offset:2px}
  .vp-mobile-contact-service a:last-child{background:transparent;color:#9f0920}
+}
+
+@media(max-width:767px){
+ .vp-mobile-contact-family>div{grid-template-columns:70px minmax(0,1fr) 90px}
+ .vp-mobile-contact-family button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;min-height:48px;border:0;border-radius:12px;background:#b90020;color:#fff;font-family:inherit;font-weight:700;font-size:12px;line-height:1.35;cursor:pointer}
+ .vp-mobile-contact-family button:focus-visible{outline:3px solid #b90020;outline-offset:2px}
+ .vp-mobile-contact-family a:last-child{background:transparent;color:#9f0920}
 }

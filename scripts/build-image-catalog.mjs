@@ -23,6 +23,7 @@ async function walk(directory, pattern) {
 }
 
 function categoryFor(publicPath) {
+  if(publicPath.includes("/product-family-photos/"))return {id:"product-family-photos",label:"Các loại tem · Ảnh ứng dụng & cận cảnh",route:"/san-pham/"+path.basename(publicPath,".webp").replace(/-(?:main|detail|application|surface)$/,"")};
   if(publicPath.includes("/product-family-tet/"))return {id:"product-family",label:"Các loại tem · Minh họa Tết",route:"/san-pham/"+path.basename(publicPath,".webp")};
   if(publicPath.includes("/approved-demos/"))return {id:"uv-dtf-approved",label:"Tem UV DTF · Minh họa Tết",route:"/san-pham/tem-uv-dtf"};
   if(publicPath.includes("/shopee-catalog/"))return {id:"shop-catalog",label:"Sản phẩm cửa hàng VinPrint",route:shopImages.get(publicPath)?.route||"/mau-co-san"};
@@ -60,6 +61,7 @@ function routeForSource(relativeSource, fallbackRoute) {
 }
 
 function titleFor(publicPath) {
+  if(publicPath.includes("/product-family-photos/"))return "Ảnh riêng "+path.basename(publicPath,".webp")+" · Minh họa AI";
   if(publicPath.includes("/product-family-tet/"))return "Ảnh demo "+path.basename(publicPath,".webp")+" — giữ nguyên kích thước khung đã duyệt";
   if(publicPath.endsWith("/approved-demos/uv-dtf-tet.webp"))return "Ảnh UV DTF đã duyệt — giữ kích thước 1536 × 1024";
   if(publicPath.endsWith("/approved-demos/uv-dtf-lower.webp"))return "Ảnh tư vấn UV DTF đã duyệt — giữ kích thước 1024 × 1536";

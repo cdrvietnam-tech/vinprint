@@ -9,10 +9,12 @@ import { ZaloIcon } from "../icons";
 import { trackEvent } from "../../lib/analytics";
 import { useSiteContent } from "../SiteContentProvider";
 import {SHOP_ORDER_FORM_ID} from "../../lib/shopee-catalog";
+import {familyProductSlug,PRODUCT_FAMILY_QUOTE_EVENT} from "../../lib/product-family-order";
 
 export default function MobileActionBar() {
-  const { contact } = useSiteContent();
+  const { contact,seasonalThemes } = useSiteContent();
   const pathname = usePathname();
+  const familySlug=seasonalThemes.activeId==="tet"?familyProductSlug(pathname||""):undefined;
   const zaloUrl = contact.zaloUrl;
   if (pathname?.startsWith("/admin")) return null;
   const isTools=pathname?.startsWith("/cong-cu-mien-phi");
@@ -20,6 +22,7 @@ export default function MobileActionBar() {
   const isLarge=pathname?.startsWith("/in-kho-lon");
   const phoneHref = `tel:${contact.phone}`;
   const service=printServiceNavigation(pathname||"");
+  if(familySlug)return <nav aria-label="Liên hệ nhanh" className="vp-mobile-contact vp-mobile-contact-family"><div className="grid grid-cols-3 gap-2 px-3 py-2"><a href={phoneHref} aria-label={`Gọi ngay ${contact.phoneDisplay}`} onClick={()=>trackEvent("click_phone",{position:"mobile_bar"})}><Phone aria-hidden="true"/>Gọi ngay</a><button type="button" data-family-mobile-quote={familySlug} onClick={()=>window.dispatchEvent(new CustomEvent(PRODUCT_FAMILY_QUOTE_EVENT,{detail:{slug:familySlug}}))}><Tag aria-hidden="true"/>Báo giá mẫu này</button><a href={zaloUrl} target="_blank" rel="noopener noreferrer" onClick={()=>trackEvent("click_zalo",{position:"mobile_bar"})}><ZaloIcon aria-hidden="true"/>Tư vấn Zalo</a></div></nav>;
   if(/^\/mau-co-san\/\d+$/.test(pathname||""))return <nav aria-label="Liên hệ nhanh" className="vp-mobile-contact vp-mobile-contact-service"><div><a href={phoneHref} aria-label={`Gọi ngay ${contact.phoneDisplay}`} onClick={()=>trackEvent("click_phone",{position:"mobile_bar"})}><Phone aria-hidden="true"/>Gọi ngay</a><button type="submit" form={SHOP_ORDER_FORM_ID} data-shop-mobile-order><ZaloIcon aria-hidden="true"/>Đặt mẫu đã chọn</button></div></nav>;
   if(service)return <nav aria-label="Liên hệ nhanh" className="vp-mobile-contact vp-mobile-contact-service"><div>
     <a href={phoneHref} aria-label={`Gọi ngay ${contact.phoneDisplay}`} onClick={()=>trackEvent("click_phone",{position:"mobile_bar"})}><Phone aria-hidden="true"/>Gọi ngay</a>
