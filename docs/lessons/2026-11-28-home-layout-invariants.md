@@ -45,3 +45,9 @@
 - Kiểm crop nằm trong kích thước nguồn chưa đủ: ảnh bài viết tem vàng có biểu tượng UI trong chính artboard demo.
 - Thu ngắn khung crop để bỏ biểu tượng, giữ nguyên ảnh nguồn và tỷ lệ; xem lại ảnh trình duyệt sau build và kiểm bốn kích thước màn hình.
 - Khi nhân bố cục qua nhiều sản phẩm, so contact sheet của ảnh đầu trang, ứng dụng và bài viết từng sản phẩm; kiểm giá và ngữ cảnh báo giá riêng, không chỉ HTTP200 hoặc ảnh decode.
+
+## 19/12 — ảnh chi tiết và hành động mobile phải giữ đúng ngữ cảnh (#65)
+- QA64 phát hiện thanh Giá in dùng nhánh mặc định về trang chủ; hai ảnh ứng dụng không có hành động nhìn thấy và không cùng cách tương tác. Nhánh chín trang Tết mở form cùng trang; chọn mẫu A/B và xem lớn tách biệt. `tests/product-family-order.test.ts` kiểm whitelist route, mã/ảnh riêng A/B, reset quy cách; browser `verify-final.cjs` kiểm báo giá giữ mẫu, phóng ảnh không đổi mẫu, bấm báo giá chính reset SP. `client-nav.cjs` kiểm đổi trang không mang mẫu cũ.
+- Ép chiều cao thumbnail từ artboard nhưng vẫn dùng tọa độ theo chiều rộng làm lộ chữ bên dưới ảnh; crop chi tiết chỉ khoảng128px không đủ phóng lớn. Dùng ảnh riêng đúng khung cho ứng dụng và ảnh cận cảnh nguồn1254px, nghiệm thu bằng ảnh trình duyệt.
+- Adapter ảnh tạo `srcset` nhiều width cùng một URL dù `unoptimized`; kiểm thực tế thấy file1254px nhưng browser báo naturalWidth220px. Ảnh riêng dùng native img với kích thước thật. SSR test kiểm không có srcset sai cho macro; unit kiểm nguồn≥1000px, browser kiểm ảnh nhận1254px.
+- Giữ nguyên thư mục build trong suốt lượt nghiệm thu trình duyệt: build lại có thể xóa bundle/CSS mà preview đang giữ manifest cũ. Sau thay đổi phải hoàn tất build, khởi động lại đúng preview rồi mới chạy nghiệm thu; không dựng lại trong lúc browser đang đọc build đó.
