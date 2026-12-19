@@ -1,0 +1,107 @@
+/* Scope every rule to the approved lower article; the product showcase is frozen. */
+body.vp-refined-layout .vinprint-storefront .uv-article {color:#202530;margin:30px 0 32px;font-size:16px;line-height:1.75;min-width:0;}
+body.vp-refined-layout .vinprint-storefront .uv-article * {min-width:0;}
+body.vp-refined-layout .vinprint-storefront .uv-article svg {display:block;width:24px;height:24px;max-width:24px;flex:none;color:#ad751d;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-title,
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-heading {font-family:inherit;font-weight:750;letter-spacing:-.7px;line-height:1.35;color:#171e2a;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-title {font-size:36px;margin:0 0 24px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-title:after {content:'';display:block;width:64px;height:5px;border-top:2px solid #b38427;border-radius:50%;margin-top:12px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-heading {font-size:30px;margin:0 0 24px;}
+body.vp-refined-layout .vinprint-storefront .uv-article section {scroll-margin-top:100px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-intro-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-prose p {font-size:16px;line-height:1.85;color:#323238;margin:0 0 20px;max-width:65ch;}
+body.vp-refined-layout .vinprint-storefront .uv-article figure {margin:0;}
+body.vp-refined-layout .vinprint-storefront .uv-article figcaption {font-size:12px;line-height:1.6;font-style:italic;text-align:center;color:#746357;margin-top:8px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-photo,
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-decoration {display:block;position:relative;overflow:hidden;width:100%;border-radius:12px;background:#fff4e8;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-photo>img,
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-decoration>img {display:block;position:absolute;top:0;left:var(--crop-left);width:var(--crop-width);height:auto;max-width:none;margin:0;margin-top:var(--crop-top);border-radius:0;object-fit:initial;transform:none;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-uses {list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-uses li {display:flex;align-items:center;flex-direction:column;gap:10px;padding:0 12px;border-right:1px solid #e0d3c7;text-align:center;font-weight:600;font-size:15px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-uses li:last-child {border-right:0;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-uses svg {width:34px;height:34px;max-width:none;stroke-width:1.5;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-comparison,
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-preparation,
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-questions,
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-reading {border-top:1px solid #cfa450;margin-top:34px;padding-top:24px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-columns {display:grid;grid-template-columns:1fr 1fr;gap:32px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-columns>div+div {border-left:1px solid #e6d6c8;padding-left:32px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-columns h3 {font-size:24px;font-weight:700;color:#202530;line-height:1.4;margin:0 0 14px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-columns ul {list-style:none;padding:0;margin:0;display:grid;gap:12px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-columns li {display:flex;align-items:flex-start;gap:13px;font-size:15px;line-height:1.75;color:#413b36;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-columns li svg {margin-top:2px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-note {display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.7;font-style:italic;color:#746357;margin:20px 0 0;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-note svg {color:#837162;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-prep-list {display:grid;grid-template-columns:1fr 1fr 1fr;list-style:none;padding:0;margin:0 0 14px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-prep-list li {display:flex;align-items:center;gap:14px;font-size:15px;font-weight:600;padding:0 20px;border-left:1px solid #e0d3c7;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-prep-list li:first-child {border-left:0;padding-left:0;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-prep-list svg {width:36px;height:36px;max-width:none;stroke-width:1.5;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-link {display:inline-flex;align-items:center;gap:12px;min-height:44px;font-size:15px;font-weight:600;color:var(--red);text-decoration:underline;text-underline-offset:5px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-link svg {color:var(--red);width:20px;height:20px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-extra {margin-top:8px;color:#66574b;font-size:14px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-extra summary {cursor:pointer;min-height:44px;padding:9px 0;font-weight:500;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-extra dl {margin:8px 0 16px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-extra dl>div {padding:10px 0;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-extra dt {font-weight:650;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-extra dd {margin:3px 0 0;line-height:1.8;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-extra nav {display:flex;flex-wrap:wrap;gap:4px 24px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-extra nav a {display:inline-flex;align-items:center;min-height:44px;color:var(--red);text-decoration:underline;text-underline-offset:4px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq-layout {display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq {display:grid;gap:12px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq details {border:1px solid #ead7c8;border-radius:12px;background:#fffdfa;overflow:hidden;box-shadow:0 2px 5px #6b3c1510;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq summary {display:flex;justify-content:space-between;align-items:center;gap:16px;list-style:none;cursor:pointer;padding:14px 17px;min-height:50px;font-size:16px;font-weight:650;line-height:1.55;color:#202530;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq summary::-webkit-details-marker {display:none;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq summary>span {width:20px;flex:none;font-size:24px;line-height:1;text-align:center;font-weight:400;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq summary>span:before {content:'+';}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq details[open] summary {background:#fff3eb;color:var(--red);}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq details[open] summary>span:before {content:'−';}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq p {padding:13px 17px 16px;margin:0;font-size:15px;line-height:1.8;color:#4d433a;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult {position:relative;overflow:hidden;display:block;padding:68px 24px 24px;background:#fff3e7;border-radius:13px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult .uv-article-decoration {position:absolute;right:0;top:0;width:100%;border-radius:0;pointer-events:none;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult h3 {position:relative;font-size:26px;font-weight:750;color:#202530;line-height:1.35;margin:0 0 14px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult h3:after {content:'';display:block;width:55px;height:5px;border-top:2px solid #b38427;border-radius:50%;margin-top:8px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult p {font-size:16px;line-height:1.7;color:#403b36;margin:0 0 18px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult a {display:flex;justify-content:center;align-items:center;gap:10px;min-height:50px;background:var(--red);color:#fff;border-radius:6px;padding:11px 14px;font-size:17px;font-weight:650;text-decoration:none;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult a svg {color:#fff;width:26px;height:26px;max-width:none;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-reading-links {display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-reading-links a {display:flex;gap:14px;align-items:center;min-height:48px;font-size:15px;font-weight:600;color:var(--red);text-decoration:underline;text-underline-offset:5px;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-reading-links a>svg {width:30px;height:30px;max-width:none;}
+body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-reading-links a>span>svg {display:inline-block;width:18px;height:18px;color:var(--red);vertical-align:middle;margin-left:5px;}
+@media(max-width:1000px){
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-intro-grid {gap:26px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq-layout {grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult {padding:58px 18px 20px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult h3 {font-size:22px;}
+}
+@media(max-width:700px){
+ body.vp-refined-layout .vinprint-storefront .uv-article {margin-top:24px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-title {font-size:27px;letter-spacing:-.5px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-heading {font-size:24px;margin-bottom:20px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-intro-grid,
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-columns,
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq-layout,
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-reading-links {grid-template-columns:1fr;gap:22px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-prose p {font-size:15px;line-height:1.8;margin-bottom:16px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-uses {margin-top:22px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-uses li {font-size:13px;padding:0 8px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-uses svg {width:30px;height:30px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-columns>div+div {border-left:0;padding:20px 0 0;border-top:1px solid #e6d6c8;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-columns h3 {font-size:21px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-prep-list {grid-template-columns:1fr;gap:18px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-prep-list li {padding:0;border-left:0;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-prep-list svg {width:30px;height:30px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq summary {font-size:15px;padding:13px 14px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq p {padding:12px 14px 15px;font-size:14px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult {padding:70px 22px 24px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult h3 {font-size:25px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-reading-links {gap:10px;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-comparison,
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-preparation,
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-questions,
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-reading {margin-top:28px;padding-top:22px;}
+}
+@media(min-width:701px) and (max-width:1000px){
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-intro-grid,
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-faq-layout {grid-template-columns:1fr;}
+ body.vp-refined-layout .vinprint-storefront .uv-article .uv-article-consult {padding-top:80px;}
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-17",
+  "issue": "https://github.com/cdrvietnam-tech/vinprint/issues/60",
+  "base": "59a23ca8602e35a83bb83d0d12eaf45a7b5540d0",
+  "published": false,
+  "tests": {
+    "htmlAndFacebook": 56,
+    "unit": 140,
+    "operator": 6,
+    "reviewGate": 4,
+    "contentArticlesWithExternalLinks": 31
+  },
+  "browser": {
+    "widths": [
+      360,
+      390,
+      768,
+      1440
+    ],
+    "productViews": 12,
+    "homeQuoteLibraryViews": 4,
+    "catalogPages200": 241,
+    "variantParity": 841,
+    "screenshots": 8,
+    "lowerFaqAndZaloWidths": 4,
+    "noMessagesSent": true
+  },
+  "preservation": {
+    "upperBeforeSha256": "64bb6ff8d3bb1811f7f15f67191c915263ba0e5576953e4d5f7689e570c32a34",
+    "upperAfterSha256": "64bb6ff8d3bb1811f7f15f67191c915263ba0e5576953e4d5f7689e570c32a34",
+    "imagePathNormalization": "approved-demos/uv-dtf-tet.webp -> .png only; decoded pixels verified identical",
+    "logoSidebarHeaderHomeHeroAndTet": true
+  },
+  "losslessAssets": [
+    {
+      "stem": "uv-dtf-tet",
+      "pngBytes": 1986555,
+      "webpBytes": 1430352,
+      "pixelsIdentical": true,
+      "rawSha256": "649150767afb804b9928f2fbe677134cd554389948a4cc2e4fa4edd7483d60e0"
+    },
+    {
+      "stem": "uv-dtf-lower",
+      "pngBytes": 1766084,
+      "webpBytes": 1234672,
+      "pixelsIdentical": true,
+      "rawSha256": "409f84d76390fb8d19754772f989560c7a7ce493ec48b848c54857bd3874aef4"
+    }
+  ]
+}

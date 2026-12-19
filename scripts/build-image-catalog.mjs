@@ -23,6 +23,7 @@ async function walk(directory, pattern) {
 }
 
 function categoryFor(publicPath) {
+  if(publicPath.includes("/approved-demos/"))return {id:"uv-dtf-approved",label:"Tem UV DTF · Minh họa Tết",route:"/san-pham/tem-uv-dtf"};
   if(publicPath.includes("/shopee-catalog/"))return {id:"shop-catalog",label:"Sản phẩm cửa hàng VinPrint",route:shopImages.get(publicPath)?.route||"/mau-co-san"};
   if(publicPath.includes("/desk-calendar-tet/"))return {id:"desk-calendars",label:"Lịch để bàn Tết · Minh họa AI",route:"/in-lich-de-ban"+(path.basename(publicPath,".webp")==="hero"?"":"/"+path.basename(publicPath,".webp"))};
   if(publicPath.includes("/print-comparisons-tet/"))return {id:"print-comparisons",label:"So sánh giấy & gia công · Minh họa AI",route:"/dich-vu-in/card-visit#so-sanh-hoan-thien"};
@@ -58,6 +59,8 @@ function routeForSource(relativeSource, fallbackRoute) {
 }
 
 function titleFor(publicPath) {
+  if(publicPath.endsWith("/approved-demos/uv-dtf-tet.webp"))return "Ảnh UV DTF đã duyệt — giữ kích thước 1536 × 1024";
+  if(publicPath.endsWith("/approved-demos/uv-dtf-lower.webp"))return "Ảnh tư vấn UV DTF đã duyệt — giữ kích thước 1024 × 1536";
   if(shopImages.has(publicPath))return shopImages.get(publicPath).title;
   if (/\/tet-2027\/artwork\.(png|webp)$/.test(publicPath)) return "Nền giao diện Tết đã duyệt — giữ kích thước 1781 × 883";
   if (/\/tet-2027\/reference-products\.(png|webp)$/.test(publicPath)) return "Bố cục minh họa sản phẩm Tết";

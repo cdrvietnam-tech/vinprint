@@ -152,6 +152,36 @@
       ]
     },
     {
+      "path": "/images/approved-demos/uv-dtf-lower.webp",
+      "title": "Ảnh tư vấn UV DTF đã duyệt — giữ kích thước 1024 × 1536",
+      "category": "uv-dtf-approved",
+      "categoryLabel": "Tem UV DTF · Minh họa Tết",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1234672,
+      "usages": [
+        {
+          "href": "/san-pham/tem-uv-dtf",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
+      "path": "/images/approved-demos/uv-dtf-tet.webp",
+      "title": "Ảnh UV DTF đã duyệt — giữ kích thước 1536 × 1024",
+      "category": "uv-dtf-approved",
+      "categoryLabel": "Tem UV DTF · Minh họa Tết",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1430352,
+      "usages": [
+        {
+          "href": "/san-pham/tem-uv-dtf",
+          "label": "Trang liên quan"
+        }
+      ]
+    },
+    {
       "path": "/images/avatars/hero-customer-4.webp",
       "title": "Hero Customer 4",
       "category": "reviews",

@@ -16,3 +16,27 @@
 - Mẫu cần đi cùng mã, ảnh và material khi mở form; giữ quantity/size của khách nhưng thay đúng sample identity. Chặn bằng tests/home-label-picker.test.ts và verify-unified-picker.cjs.
 - Giữ anchor #mau-thuc-te và truy cập thư viện đầy đủ. Homepage không lấy collection gallery nữa; thư viện quản trị không bị xóa/ghi đè.
 - Đã đo online trước sửa: ảnh chất liệu y3159 tại390px; sau gộp y1065. Giữ nguyên markup hero/theme/giá. Browser đạt7viewport, cả390×430: khóa cuộn nền và nút đóng còn thấy khi cuộn form.
+
+## 16/12/2026 — CSS tải sau ghi đè tinh chỉnh (VinPrint #60)
+- Nguyên nhân: stylesheet dùng chung có specificity bằng CSS component tải sau, khiến công cụ vẫn 6 cột và tab còn nền đỏ dù mã tinh chỉnh đã có.
+- Chặn bằng: scope body.vp-refined-layout và kiểm computed grid trong .preview/visual-refine/verify-flows.cjs: 2 cột tại 360/390/768, 3 cột tại 1440. Kiểm ảnh thực tế và khóa geometry logo/sidebar/header/hero bằng capture.cjs.
+- Preview packaged Worker cần static asset dispatch cho /images/?vinprint_asset=1; thiếu dispatch dẫn tới fetch fallback lỗi dù file vẫn tồn tại. Kiểm giải mã ảnh và verify-shopee-catalog.cjs đạt sau sửa harness.
+
+## 17/12/2026 — tinh gọn hình thức chưa đủ (#60)
+- Phản hồi: giao diện vẫn tạo cảm giác AI dù đã giảm khung/gradient.
+- Nguyên nhân: cấu trúc bốn promo giống nhau và ảnh khách minh họa vẫn tạo cảm giác mẫu dựng sẵn; CSS đơn thuần không giải quyết nội dung chứng thực.
+- Sửa: nhóm chất liệu thành ảnh/thông tin cạnh nhau; thay chứng thực minh họa bằng liên kết nguồn, bỏ avatar và số liệu không kèm nguồn. Không xóa cấu hình quản trị.
+- Chặn: tests/rendered-html.test.mjs kiểm homepage/final CTA không dùng avatar minh họa, có liên kết nguồn và hướng dẫn quy cách; browser kiểm ảnh và luồng báo giá.
+
+## 17/12 — phản hồi bố cục sản phẩm chưa đẹp (#60)
+- Nguyên nhân: đưa toàn bộ quy cách dạng bảng vào vùng mua hàng khiến phần đầu quá nặng và CTA xuống thấp; pass chức năng không chứng minh bố cục đạt thẩm mỹ.
+- Sửa: rail ảnh phụ dọc, cân lại ảnh/thông tin, quy cách mở theo nhu cầu. Browser verify-dossier.cjs kiểm mở details và luồng báo giá ở4widths; chụp trước khi báo chủ, không tuyên bố đã được duyệt.
+
+## 17/12 — khóa geometry ảnh và SVG ở component demo (#60)
+- CSS cũ tác động aspect-ratio và mọi span trong nút ảnh; ảnh có thể decode thành công nhưng khung ảnh co0. SVG có width/height attribute vẫn bị selector toàn trang kéo100%.
+- Sửa: scope uv-showcase, đặt rõ kích thước icon bằng CSS, grid/crop sizing độc lập. Chặn verify-dossier.cjs: ảnh hero và crop có kích thước thật, đúng tỉ lệ714/462 và SVG≤24px, cộng ảnh chụp thực tế ở390/1440. Không dùng decode hay HTTP200 làm bằng chứng đủ về hiển thị.
+
+## Phần tư vấn dưới UV DTF — khóa phạm vi CSS (#60)
+- Nguyên nhân nghiệm thu chưa đạt: thẻ aside trong nội dung bị CSS sidebar toàn trang dịch ra ngoài màn hình; breakpoint theo viewport chưa tính chiều rộng còn lại khi sidebar vẫn hiện ở768px.
+- Sửa: khối tư vấn dùng role=complementary với class riêng, CSS chỉ dưới .uv-article; intro/FAQ chuyển1cột ở≤1000px.
+- Chặn: verify-lower.cjs kiểm boundingbox khối Zalo nằm trong viewport, ảnh có kích thước thật và không tràn ngang tại360/390/768/1440; lock-upper.cjs so geometry/text/ảnh header/sidebar/showcase/theme trước-sau. Native FAQ vẫn đủ nội dung khớp schema, kiểm bằng rendered-html.test.mjs.
