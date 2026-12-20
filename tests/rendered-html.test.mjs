@@ -268,6 +268,17 @@ test("homepage includes JSON-LD structured data", async () => {
   assert.match(html, /"areaServed"/);
 });
 
+test("approved December homepage keeps six product routes, compact tools and complete native details",async()=>{
+ const html=await(await render()).text();assert.ok(html.includes('data-home-layout="approved-2026-12-20"'));
+ assert.equal((html.match(/data-home-material=/g)||[]).length,6);
+ for(const slug of["tem-giay","tem-nhua-chong-nuoc","tem-nhua-trong","tem-vang","tem-7-mau","tem-uv-dtf"])assert.ok(html.includes('href="/san-pham/'+slug+'"'));
+ const tools=html.match(/<div class="ah-tool-grid">[\s\S]*?<\/div>/)?.[0];assert.ok(tools);assert.equal((tools.match(/<a\b/g)||[]).length,4);
+ for(const id of["compress","remove-bg","pts","cdr"])assert.ok(tools.includes('tool='+id));
+ assert.ok(html.includes('class="ah-pricing-more"'));assert.ok(html.includes('class="ah-more-tools"'));assert.ok(html.includes('class="ah-footer-links"'));
+ assert.equal((html.match(/data-pricing-poster/g)||[]).length,4);
+ assert.ok(html.indexOf('id="san-pham-tet"')<html.indexOf('id="bang-gia"'));assert.ok(html.indexOf('id="bang-gia"')<html.indexOf('id="cong-cu-mien-phi"'));
+});
+
 test("public HTML responses include production security headers", async () => {
   const response = await render();
 
@@ -305,8 +316,8 @@ test("homepage preserves the approved seasonal composition with live semantic co
   assert.match(hero, /Nâng tầm thương hiệu/);
   assert.match(hero, /href="#nhan-bao-gia"/);
   assert.doesNotMatch(html, /class="collection"/);
-  assert.equal((html.match(/data-home-material=/g)||[]).length,4);
-  assert.match(html,/vp-home-service-strip/);
+  assert.equal((html.match(/data-home-material=/g)||[]).length,6);
+  assert.match(html,/data-home-layout="approved-2026-12-20"/);
   assert.doesNotMatch(html, /4\.949 Xu|Tài khoản khách hàng|data-hero-carousel/);
 });
 test("image library is available locally and protected in production", async () => {
@@ -373,8 +384,8 @@ test("homepage publishes four detailed pricing posters with a wholesale path", a
   assert.doesNotMatch(html, /Trước khi dán tem/i);
   assert.doesNotMatch(html, /Các loại tem nhãn phổ biến/i);
   assert.doesNotMatch(html, /id="(?:hot-title|san-pham-noi-bat)"/);
-  // Một khối chọn chất liệu: 4 thẻ có ảnh và 6 nút gọn cho các loại còn lại.
-  assert.equal((html.match(/data-catalog-product=/g) || []).length, 6);
+  // Một khối chọn chất liệu:6 thẻ ảnh và4 liên kết cho các loại còn lại.
+  assert.equal((html.match(/data-catalog-product=/g) || []).length, 4);
   assert.doesNotMatch(html, /id="danh-muc-san-pham"/);
   assert.match(html, /So sánh 10 chất liệu/);
 });
@@ -386,9 +397,9 @@ test("mobile-first homepage: one combined sample/material picker before pricing"
   assert.ok(at(/id="san-pham-tet"/) < at(/id="bang-gia"/));
   assert.equal((html.match(/data-home-label-picker/g)||[]).length,1);
   assert.doesNotMatch(html,/vp-samples-home/);
-  assert.match(html,/Chọn mẫu &amp; báo giá|Chọn mẫu & báo giá/);
+  assert.match(html,/Xem mẫu &amp; báo giá|Xem mẫu & báo giá/);
   assert.ok(at(/id="san-pham-tet"/) < at(/id="cong-cu-mien-phi"/));
-  assert.equal((html.match(/role="tabpanel"/g) || []).length, 4);
+  assert.equal((html.match(/data-pricing-poster/g) || []).length, 4);
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
   assert.match(html, /<h1[^>]*><span class="eyebrow">[^<]+<\/span><span class="vp-hero-headline">/);
 });
