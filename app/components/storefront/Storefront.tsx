@@ -1,5 +1,6 @@
 "use client";
 import AdvertisingSamples from "./AdvertisingSamples";
+import ApprovedHomeContent,{ApprovedHomeFooter} from "./ApprovedHomeContent";
 import HeaderToolsLink from "./HeaderToolsLink";
 import "./audit-polish.css";
 
@@ -51,6 +52,7 @@ export default function Storefront(){
   const content=useSiteContent();
   const {contact,tetHome,pricing,process,faq,footer,finalCta}=content;
   const [filter,setFilter]=useState<StorefrontFilter>("all");
+  const [filterEpoch,setFilterEpoch]=useState(0);
   const [menuOpen,setMenuOpen]=useState(false);
   const [modal,setModal]=useState<Modal>(null);
   const [selectedProduct,setSelectedProduct]=useState("Tem nhãn Tết");
@@ -78,7 +80,7 @@ export default function Storefront(){
   },[modal]);
   function openQuote(name:string,extra:Partial<QuoteDraft>={}){setSelectedProduct(name);setQuoteExtra(newQuoteContext(extra));setModal({kind:"quote"});setMenuOpen(false);}
   function selectHomeLabel(pick:HomeLabelPick){openQuote(pick.name,homeLabelQuote(pick,content.seasonalThemes.activeId==="tet"));}
-  function chooseFilter(value:StorefrontFilter){setFilter(value);setMenuOpen(false);}
+  function chooseFilter(value:StorefrontFilter){setFilter(value);setFilterEpoch(n=>n+1);setMenuOpen(false);}
   function quoteCta(event:MouseEvent<HTMLAnchorElement>,href:string,name="Tem nhãn Tết"){
     if(href==="#nhan-bao-gia"){event.preventDefault();openQuote(name);}
   }
@@ -86,7 +88,7 @@ export default function Storefront(){
   const navFilter=(name:string,icon:string,value:StorefrontFilter)=><Link prefetch={false} className={"vp-nav vp-action "+(filter===value?"active":"")} href="#san-pham-tet" onClick={()=>chooseFilter(value)}><Icon name={icon}/>{name}</Link>;
   const navLink=(name:string,icon:string,href:string)=><Link prefetch={false} className="vp-nav vp-action" href={safePublicHref(href)} onClick={()=>setMenuOpen(false)}><Icon name={icon}/>{name}</Link>;
 
-  return <div className="vinprint-storefront vp-home-rearranged">
+  return <div className={"vinprint-storefront vp-home-rearranged"+(content.seasonalThemes.activeId==="tet"?" vp-home-demo-approved":"")}>
     <aside id="sidebar" className={menuOpen?"open":""}>
       <Link prefetch={false} className="logo" href="/" aria-label="VinPrint — Trang chủ"><Artwork box="18 0 178 77" reference /></Link>
       <nav aria-label="Danh mục dịch vụ">
@@ -152,9 +154,10 @@ export default function Storefront(){
           <div className="benefits">{tetHome.features.slice(0,4).map((feature,index)=><span key={index}>{feature}</span>)}</div>
         </section>
 
+        {content.seasonalThemes.activeId==="tet"?<ApprovedHomeContent filter={filter} filterEpoch={filterEpoch} onSelect={selectHomeLabel} onPreview={pick=>setModal({kind:"sample",pick})} onQuote={openQuote} onPoster={index=>setModal({kind:"poster",index})}/>:<>
         <div className="vp-home-service-strip" aria-label="Dịch vụ VinPrint">{[{icon:"headset",title:"Tư vấn chất liệu",detail:"Gợi ý đúng nhu cầu sử dụng"},{icon:"image",title:"Duyệt mẫu trước in",detail:"Xác nhận nội dung và quy cách"},{icon:"grid",title:"Linh hoạt số lượng",detail:"Trao đổi theo từng mẫu in"},{icon:"box",title:"Giao hàng toàn quốc",detail:"Xác nhận lịch và vận chuyển"}].map(item=><div key={item.title}><Icon name={item.icon}/><div><strong>{item.title}</strong><span>{item.detail}</span></div></div>)}</div>
 
-        <TetDeadlineBanner guides compact countdown={content.seasonalThemes.activeId==="tet"}/>
+        <TetDeadlineBanner guides compact/>
         <section id="san-pham-tet" aria-labelledby="product-title">
           <span className="vp-picker-anchor" id="mau-thuc-te" aria-hidden="true"/>
           <div className="vp-home-products-heading"><h2 id="product-title">{filter==="print"?"Ấn phẩm quảng cáo":"Chọn mẫu tem phù hợp"}</h2><nav aria-label="Lọc sản phẩm">{([{id:"all",label:"Mẫu & chất liệu"},{id:"print",label:"Quảng cáo"}] as const).map(item=><button key={item.id} aria-pressed={item.id==="all"?filter!=="print":filter==="print"} onClick={()=>chooseFilter(item.id)}>{item.label}</button>)}</nav><Link href="/san-pham">Xem tất cả →</Link></div>
@@ -167,7 +170,7 @@ export default function Storefront(){
           <div className="vp-pricing-options">
           {roundPrices.length>0&&<RoundLabelCalculator prices={roundPrices} onQuote={quote=>openQuote(quote.product,quote)}/>}
           <div className="vp-pricing-reference">
-          <figure className="vp-pricing-photo"><Image unoptimized src={content.seasonalThemes.activeId==="tet"?"/images/tet-2027/pricing/peel-label.webp":"/images/tet-2027/crops/home-tem-giay.webp"} alt="Bóc tem tròn từ lớp đế chung — ảnh minh họa" width={1200} height={400} loading="lazy"/><figcaption>Ảnh minh họa AI · Xưởng xác nhận mẫu trước khi in.</figcaption></figure>
+          <figure className="vp-pricing-photo"><Image unoptimized src="/images/tet-2027/crops/home-tem-giay.webp" alt="Bóc tem tròn từ lớp đế chung — ảnh minh họa" width={1200} height={400} loading="lazy"/><figcaption>Ảnh minh họa AI · Xưởng xác nhận mẫu trước khi in.</figcaption></figure>
           <h3 className="vp-pricing-reference-title">Xem bảng giá theo sản phẩm</h3>
           <div className="vp-price-tabs" role="tablist" aria-label="Chọn bảng giá">{pricing.posters.map((poster,index)=><button key={index} role="tab" id={"price-tab-"+index} aria-controls={"price-panel-"+index} aria-selected={priceTab===index} tabIndex={priceTab===index?0:-1} onClick={()=>{setPriceTab(index);setPriceDetailsOpen(true);}} onKeyDown={e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const next=(index+(e.key==="ArrowRight"?1:pricing.posters.length-1))%pricing.posters.length;setPriceTab(next);setPriceDetailsOpen(true);document.getElementById("price-tab-"+next)?.focus();}}}><Icon name="file"/><span>{priceTabLabel(poster.title)}</span><span aria-hidden="true">→</span></button>)}</div>
           {pricing.posters.map((poster,index)=><article className="vp-price-item vp-price-panel" key={index} role="tabpanel" id={"price-panel-"+index} aria-labelledby={"price-tab-"+index} hidden={priceTab!==index}>
@@ -215,11 +218,13 @@ export default function Storefront(){
           </div>
         </section>
 
-        <footer className="vp-footer">
+        </>}
+
+        {content.seasonalThemes.activeId==="tet"?<ApprovedHomeFooter/>:<footer className="vp-footer">
           <div><h2>VinPrint</h2><p>{footer.about}</p></div>
           <nav aria-label="Liên kết pháp lý">{footer.companyLinks.map(item=><Link prefetch={false} key={item.href} href={safePublicHref(item.href)}>{item.label}</Link>)}</nav>
           <nav className="vp-site-links" aria-label="Điều hướng VinPrint">{content.header.menu.map(item=><Link prefetch={false} key={item.href} href={safePublicHref(item.href)}>{item.label}</Link>)}</nav><nav className="vp-footer-social" aria-label="Mạng xã hội VinPrint"><a href={FACEBOOK_PAGE_URL} target="_blank" rel="noreferrer">Fanpage Facebook</a><a href={MESSENGER_URL} target="_blank" rel="noreferrer" onClick={()=>trackEvent("click_messenger",{position:"footer"})}>Nhắn Messenger</a><a href={SHOPEE_SHOP_URL} target="_blank" rel="noreferrer">Shop Shopee</a></nav><div className="vp-footer-bottom"><span>{footer.copyright}</span><Link prefetch={false} href="/san-pham">Tất cả sản phẩm</Link><Link prefetch={false} href={callUrl}>{contact.phoneDisplay}</Link></div>
-        </footer>
+        </footer>}
       </main>
     </div>
 
